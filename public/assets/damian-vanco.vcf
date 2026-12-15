@@ -2,6 +2,8 @@ BEGIN:VCARD
 VERSION:3.0
 N:Vanco;Damian;;;
 FN:Damian Vanco
-EMAIL:damian.vanco7@gmail.com
+TEL;TYPE=CELL,VOICE:+421904026262
+EMAIL;TYPE=INTERNET,PREF:damian.vanco7@gmail.com
+URL:https://damianvanco.com/
 URL:https://www.linkedin.com/in/damian-van%C4%8Do-6208551b3/
 END:VCARD

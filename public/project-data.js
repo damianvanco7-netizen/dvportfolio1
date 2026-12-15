@@ -70,7 +70,7 @@ const projectData = Object.freeze({
         const poster = (images.find(image => image.width >= 960) || images.at(-1))?.url || '';
         const type = file.type?.startsWith('video/') ? 'video' : file.type?.startsWith('image/') && file.type !== 'image/svg+xml' ? 'image' : 'file';
         const width = Number(optimized.width), height = Number(optimized.height);
-        return [{ key: file.key, name: file.name, type, original: source,
+        return [{ key: file.key, name: file.name, type, original: source, alt: file.alt,
           preview: type === 'video' ? this.mediaURL(optimized.video?.gallery?.url) || source : poster || source,
           display: type === 'video' ? this.mediaURL(optimized.video?.display?.url) || source : source,
           poster: type === 'video' ? poster : '',

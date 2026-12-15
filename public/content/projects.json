@@ -19,21 +19,139 @@
       },
       "files": [
         {
+          "name": "fridhaim-id-motion.mp4",
+          "type": "video/mp4",
+          "url": "/media/dv/fridhaim-id-motion.mp4",
+          "id": "df82b7f8225f5dafb29216a241a4f560",
+          "size": 4306090,
+          "alt": {
+            "en": "Four-point symbol unfolding into the Fridhaim Studio wordmark",
+            "sk": "Štvorcípy symbol sa rozvinie do loga Fridhaim Studio"
+          }
+        },
+        {
+          "name": "fridhaim-sign.jpg",
+          "type": "image/jpeg",
+          "url": "/media/dv/fridhaim-sign.jpg",
+          "id": "463edd974dfec8ea28946e5bb6a04468",
+          "size": 865918,
+          "alt": {
+            "en": "Dimensional Fridhaim lettering mounted on concrete",
+            "sk": "Priestorové logo Fridhaim na betónovej stene"
+          }
+        },
+        {
+          "name": "fridhaim-geometry.png",
+          "type": "image/png",
+          "url": "/media/dv/fridhaim-geometry.png",
+          "id": "49d2c21dca22f0aa853b703fe03021cf",
+          "size": 72452,
+          "alt": {
+            "en": "Symbol construction and reversed versions of the wordmark",
+            "sk": "Konštrukcia symbolu a dve farebné verzie loga"
+          }
+        },
+        {
+          "name": "fridhaim-cards.jpg",
+          "type": "image/jpeg",
+          "url": "/media/dv/fridhaim-cards.jpg",
+          "id": "5a5548cee940592f70de66bc5d6ae2fa",
+          "size": 674165,
+          "alt": {
+            "en": "Front and back of the graphite and sage business cards",
+            "sk": "Predná a zadná strana vizitiek v grafitovej a šalviovej farbe"
+          }
+        },
+        {
+          "name": "fridhaim-type.png",
+          "type": "image/png",
+          "url": "/media/dv/fridhaim-type.png",
+          "id": "dabfc5497c71a4c79ea3ea704a4e5d39",
+          "size": 166927,
+          "alt": {
+            "en": "Inter Medium specimen and five brand colours",
+            "sk": "Ukážka písma Inter Medium a piatich farieb značky"
+          }
+        },
+        {
+          "name": "fridhaim-books.jpg",
+          "type": "image/jpeg",
+          "url": "/media/dv/fridhaim-books.jpg",
+          "id": "2b2d6f55e23cd277ab7aa827ed7e6b12",
+          "size": 623999,
+          "alt": {
+            "en": "Brand guidelines and studio publication covers",
+            "sk": "Obálky dizajn manuálu a publikácie o štúdiu"
+          }
+        },
+        {
+          "name": "fridhaim-illustrations.mp4",
+          "type": "video/mp4",
+          "url": "/media/dv/fridhaim-illustrations.mp4",
+          "id": "00a7a46e61aa0c7261095eeced34358b",
+          "size": 5677939,
+          "alt": {
+            "en": "Three moving wireframes from the services section",
+            "sk": "Tri pohyblivé drôtené ilustrácie zo sekcie služieb"
+          }
+        },
+        {
+          "name": "fridhaim-posters.jpg",
+          "type": "image/jpeg",
+          "url": "/media/dv/fridhaim-posters.jpg",
+          "id": "5c2f58752ee790a969d8c0afe7267396",
+          "size": 474918,
+          "alt": {
+            "en": "Three illuminated posters using the service illustrations",
+            "sk": "Tri podsvietené plagáty s ilustráciami služieb"
+          }
+        },
+        {
           "name": "fridhaim-intro.mp4",
           "type": "video/mp4",
           "url": "/media/dv/fridhaim-intro.mp4",
           "id": "e636b68e609d87bfd2491f0068e649df",
-          "size": 382621
+          "size": 382621,
+          "alt": {
+            "en": "Opening animation of the Fridhaim website",
+            "sk": "Úvodná animácia webu Fridhaim"
+          }
+        },
+        {
+          "name": "fridhaim-mobile.jpg",
+          "type": "image/jpeg",
+          "url": "/media/dv/fridhaim-mobile.jpg",
+          "id": "35e85819d030ffe373292b5ad65938cd",
+          "size": 710081,
+          "alt": {
+            "en": "Services, homepage and contact on mobile",
+            "sk": "Služby, úvodná stránka a kontakt na mobile"
+          }
         },
         {
           "name": "fridhaim-motion.mp4",
           "type": "video/mp4",
           "url": "/media/dv/fridhaim-motion.mp4",
           "id": "b691e3920b3bbea867b27ce82986e483",
-          "size": 620130
+          "size": 620130,
+          "alt": {
+            "en": "Homepage interactions and animated graphics",
+            "sk": "Interakcie a animovaná grafika úvodnej stránky"
+          }
+        },
+        {
+          "name": "fridhaim-emblem.jpg",
+          "type": "image/jpeg",
+          "url": "/media/dv/fridhaim-emblem.jpg",
+          "id": "b1ca0b4f150c646b66e38ed1bf5e6274",
+          "size": 478281,
+          "alt": {
+            "en": "Close-up of the four-point symbol in brushed metal",
+            "sk": "Detail štvorcípeho symbolu z brúseného kovu"
+          }
         }
       ],
-      "description": "I led the creative direction, designed the Fridhaim Studio logo and built the website. The wordmark and its four-point symbol set the tone for the typography and motion. I designed and built the animations for the site, from the opening sequence to the crosshair cursor and the wireframe graphics that respond as you explore the homepage.",
+      "description": "I designed the logo, visual identity and website for Fridhaim Studio. The four-point mark sits beside the wordmark, reappears as a cursor and sets the opening animation in motion. I drew a different wireframe for each service. The print and signage concepts below explore how those shapes could work off screen.",
       "descriptions": {
         "en": [
           {
@@ -48,7 +166,7 @@
             "type": "paragraph",
             "children": [
               {
-                "text": "I led the creative direction, designed the Fridhaim Studio logo and built the website. The wordmark and its four-point symbol set the tone for the typography and motion. I designed and built the animations for the site, from the opening sequence to the crosshair cursor and the wireframe graphics that respond as you explore the homepage."
+                "text": "I designed the logo, visual identity and website for Fridhaim Studio. The four-point mark sits beside the wordmark, reappears as a cursor and sets the opening animation in motion. I drew a different wireframe for each service. The print and signage concepts below explore how those shapes could work off screen."
               }
             ]
           },
@@ -75,7 +193,7 @@
             "type": "paragraph",
             "children": [
               {
-                "text": "Pre Fridhaim Studio som viedol kreatívne smerovanie, navrhol logo a vytvoril web. Typografia a pohyb na stránke vychádzajú z logotypu a jeho štvorcípeho symbolu. Animácie som navrhol a vytvoril na mieru, od úvodnej sekvencie cez kurzor v tvare zameriavača až po drôtené grafiky, ktoré reagujú na pohyb po úvodnej stránke."
+                "text": "Pre Fridhaim Studio som navrhol logo, vizuálnu identitu a web, ktorý som aj naprogramoval. Štvorcípy znak z loga sa na webe mení na kurzor a otvára úvodnú animáciu. Každá služba má vlastnú drôtenú ilustráciu. Na návrhoch tlačovín, plagátov a označenia štúdia ukazujem, ako by tieto tvary fungovali aj mimo obrazovky."
               }
             ]
           },
@@ -92,7 +210,17 @@
       },
       "mediaLinks": {
         "file:e636b68e609d87bfd2491f0068e649df": 1,
-        "file:b691e3920b3bbea867b27ce82986e483": 2
+        "file:b691e3920b3bbea867b27ce82986e483": 2,
+        "file:df82b7f8225f5dafb29216a241a4f560": 3,
+        "file:463edd974dfec8ea28946e5bb6a04468": 4,
+        "file:49d2c21dca22f0aa853b703fe03021cf": 5,
+        "file:5a5548cee940592f70de66bc5d6ae2fa": 6,
+        "file:dabfc5497c71a4c79ea3ea704a4e5d39": 7,
+        "file:2b2d6f55e23cd277ab7aa827ed7e6b12": 8,
+        "file:00a7a46e61aa0c7261095eeced34358b": 9,
+        "file:5c2f58752ee790a969d8c0afe7267396": 10,
+        "file:35e85819d030ffe373292b5ad65938cd": 11,
+        "file:b1ca0b4f150c646b66e38ed1bf5e6274": 12
       }
     },
     {
@@ -413,31 +541,91 @@
           "type": "image/png",
           "url": "/media/dv/norriv-1.png",
           "id": "8d2dd54d16d330695154454fb409344b",
-          "size": 1550656
+          "size": 1550656,
+          "alt": {
+            "en": "Norriv website design",
+            "sk": "Dizajn webu Norriv"
+          }
         },
         {
           "name": "norriv-video.mp4",
           "type": "video/mp4",
           "url": "/media/dv/norriv-video.mp4",
           "id": "b8e1843957528e33301ae7958db6c1f4",
-          "size": 16969849
+          "size": 16969849,
+          "alt": {
+            "en": "Homepage in motion",
+            "sk": "Úvodná stránka v pohybe"
+          }
+        },
+        {
+          "name": "norriv-web-phones.jpg",
+          "type": "image/jpeg",
+          "url": "/media/dv/norriv-web-phones.jpg",
+          "id": "4bdbabdf53aff6f75359c5822ef90e76",
+          "size": 423841,
+          "alt": {
+            "en": "Homepage and Hologram Box S on mobile",
+            "sk": "Úvodná stránka a Hologram Box S na mobile"
+          }
+        },
+        {
+          "name": "norriv-web-display.jpg",
+          "type": "image/jpeg",
+          "url": "/media/dv/norriv-web-display.jpg",
+          "id": "be006cbca1fa18fa95d645d8f56086b1",
+          "size": 310797,
+          "alt": {
+            "en": "Hologram Box product page on a desktop monitor",
+            "sk": "Detail Hologram Boxu na monitore"
+          }
         },
         {
           "name": "norriv-video-2.mp4",
           "type": "video/mp4",
           "url": "/media/dv/norriv-video-2.mp4",
           "id": "dca782854823afa5ac7fe4d34fefcedf",
-          "size": 5400286
+          "size": 5400286,
+          "alt": {
+            "en": "Norriv website interactions",
+            "sk": "Interakcie webu Norriv"
+          }
+        },
+        {
+          "name": "norriv-web-tablet.jpg",
+          "type": "image/jpeg",
+          "url": "/media/dv/norriv-web-tablet.jpg",
+          "id": "bbbebf153901a11388bf275ba199942d",
+          "size": 384682,
+          "alt": {
+            "en": "Product page typography on a tablet",
+            "sk": "Typografia produktovej stránky na tablete"
+          }
         },
         {
           "name": "norriv-4.png",
           "type": "image/png",
           "url": "/media/dv/norriv-4.png",
           "id": "0021ae53abc08f0da98f7b2ee331fbe8",
-          "size": 133345
+          "size": 133345,
+          "alt": {
+            "en": "Norriv web layouts",
+            "sk": "Rozloženie stránok webu Norriv"
+          }
+        },
+        {
+          "name": "norriv-web-trio.jpg",
+          "type": "image/jpeg",
+          "url": "/media/dv/norriv-web-trio.jpg",
+          "id": "3772d1b263182ec289c69214ed4a6f68",
+          "size": 431784,
+          "alt": {
+            "en": "Products, Box S and case studies on mobile",
+            "sk": "Produkty, Box S a prípadové štúdie na mobile"
+          }
         }
       ],
-      "description": "This project was a web design for norriv, a company creating hologram boxes, 3D visualizations, and immersive presentation solutions. The goal was to translate a highly technical and futuristic product into a clear, premium website that explains the offer, builds trust, and presents the brand as an innovative partner for events, exhibitions, and product showcases.",
+      "description": "How do you show a hologram on a flat screen? For Norriv, I designed a website that puts the hologram in motion first. Visitors can then compare the size and features of each box and see how it looks at a real event. The layouts below follow that journey from desktop to mobile.",
       "descriptions": {
         "en": [
           {
@@ -452,7 +640,7 @@
             "type": "paragraph",
             "children": [
               {
-                "text": "This project was a web design for norriv, a company creating hologram boxes, 3D visualizations, and immersive presentation solutions. The goal was to translate a highly technical and futuristic product into a clear, premium website that explains the offer, builds trust, and presents the brand as an innovative partner for events, exhibitions, and product showcases."
+                "text": "How do you show a hologram on a flat screen? For Norriv, I designed a website that puts the hologram in motion first. Visitors can then compare the size and features of each box and see how it looks at a real event. The layouts below follow that journey from desktop to mobile."
               }
             ]
           },
@@ -479,7 +667,7 @@
             "type": "paragraph",
             "children": [
               {
-                "text": "Tento projekt bol webdizajn pre norriv, spoločnosť vytvárajúcu hologramové boxy, 3D vizualizácie a immerzívne prezentačné riešenia. Cieľom bolo preložiť vysoko technický a futuristický produkt do jasného, prémiového webu, ktorý vysvetľuje ponuku, buduje dôveru a prezentuje značku ako inovatívneho partnera pre eventy, výstavy a prezentácie produktov."
+                "text": "Ako ukázať hologram na plochej obrazovke? Pre Norriv som navrhol web, na ktorom návštevník najskôr vidí hologram v pohybe. Potom si môže porovnať rozmery a funkcie jednotlivých boxov a pozrieť si ich priamo na podujatiach. Tu je ukážka toho, ako som stránky rozvrhol na počítači, tablete a mobile."
               }
             ]
           },
@@ -498,7 +686,11 @@
         "file:8d2dd54d16d330695154454fb409344b": 1,
         "file:b8e1843957528e33301ae7958db6c1f4": 2,
         "file:dca782854823afa5ac7fe4d34fefcedf": 3,
-        "file:0021ae53abc08f0da98f7b2ee331fbe8": 4
+        "file:0021ae53abc08f0da98f7b2ee331fbe8": 4,
+        "file:4bdbabdf53aff6f75359c5822ef90e76": 5,
+        "file:be006cbca1fa18fa95d645d8f56086b1": 6,
+        "file:bbbebf153901a11388bf275ba199942d": 7,
+        "file:3772d1b263182ec289c69214ed4a6f68": 8
       }
     },
     {
@@ -3389,6 +3581,146 @@
         {
           "width": 1920,
           "url": "/media/dv/epic-barbers-20.png"
+        }
+      ]
+    },
+    "/media/dv/fridhaim-id-motion.mp4": {
+      "width": 1800,
+      "height": 1260,
+      "images": [
+        {
+          "width": 1800,
+          "url": "/media/dv/fridhaim-id-motion.jpg"
+        }
+      ]
+    },
+    "/media/dv/fridhaim-sign.jpg": {
+      "width": 2160,
+      "height": 1220,
+      "images": [
+        {
+          "width": 2160,
+          "url": "/media/dv/fridhaim-sign.jpg"
+        }
+      ]
+    },
+    "/media/dv/fridhaim-geometry.png": {
+      "width": 2400,
+      "height": 1020,
+      "images": [
+        {
+          "width": 2400,
+          "url": "/media/dv/fridhaim-geometry.png"
+        }
+      ]
+    },
+    "/media/dv/fridhaim-cards.jpg": {
+      "width": 2100,
+      "height": 1370,
+      "images": [
+        {
+          "width": 2100,
+          "url": "/media/dv/fridhaim-cards.jpg"
+        }
+      ]
+    },
+    "/media/dv/fridhaim-type.png": {
+      "width": 2400,
+      "height": 1380,
+      "images": [
+        {
+          "width": 2400,
+          "url": "/media/dv/fridhaim-type.png"
+        }
+      ]
+    },
+    "/media/dv/fridhaim-books.jpg": {
+      "width": 2100,
+      "height": 1530,
+      "images": [
+        {
+          "width": 2100,
+          "url": "/media/dv/fridhaim-books.jpg"
+        }
+      ]
+    },
+    "/media/dv/fridhaim-illustrations.mp4": {
+      "width": 1920,
+      "height": 730,
+      "images": [
+        {
+          "width": 1920,
+          "url": "/media/dv/fridhaim-illustrations.jpg"
+        }
+      ]
+    },
+    "/media/dv/fridhaim-posters.jpg": {
+      "width": 2160,
+      "height": 1240,
+      "images": [
+        {
+          "width": 2160,
+          "url": "/media/dv/fridhaim-posters.jpg"
+        }
+      ]
+    },
+    "/media/dv/fridhaim-mobile.jpg": {
+      "width": 2160,
+      "height": 1512,
+      "images": [
+        {
+          "width": 2160,
+          "url": "/media/dv/fridhaim-mobile.jpg"
+        }
+      ]
+    },
+    "/media/dv/fridhaim-emblem.jpg": {
+      "width": 2160,
+      "height": 1192,
+      "images": [
+        {
+          "width": 2160,
+          "url": "/media/dv/fridhaim-emblem.jpg"
+        }
+      ]
+    },
+    "/media/dv/norriv-web-phones.jpg": {
+      "width": 2048,
+      "height": 1434,
+      "images": [
+        {
+          "width": 2048,
+          "url": "/media/dv/norriv-web-phones.jpg"
+        }
+      ]
+    },
+    "/media/dv/norriv-web-display.jpg": {
+      "width": 2048,
+      "height": 1434,
+      "images": [
+        {
+          "width": 2048,
+          "url": "/media/dv/norriv-web-display.jpg"
+        }
+      ]
+    },
+    "/media/dv/norriv-web-tablet.jpg": {
+      "width": 2048,
+      "height": 1434,
+      "images": [
+        {
+          "width": 2048,
+          "url": "/media/dv/norriv-web-tablet.jpg"
+        }
+      ]
+    },
+    "/media/dv/norriv-web-trio.jpg": {
+      "width": 2048,
+      "height": 1434,
+      "images": [
+        {
+          "width": 2048,
+          "url": "/media/dv/norriv-web-trio.jpg"
         }
       ]
     }

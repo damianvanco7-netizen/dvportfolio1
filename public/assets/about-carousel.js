@@ -241,6 +241,12 @@ const aboutCarousel = (() => {
   return Object.freeze({
     get entering() { return Boolean(entrance); },
     step,
+    stepBack() {
+      // The first horizontal return stops on the portrait until another
+      // gesture. Use the requested face even if its turn is still in motion.
+      if (target > 0) goTo(target - 1, { manual: true });
+      else page.dispatchEvent(new CustomEvent('dv:about-back'));
+    },
     settleEntrance() {
       if (entrance?.playing) goTo(entryPage, { immediate: true, announce: false });
     },

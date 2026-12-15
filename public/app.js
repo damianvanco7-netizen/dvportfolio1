@@ -879,18 +879,21 @@ function turnSection({ fromLogo = false } = {}) {
   else closeAbout();
 }
 
-// Keep at most one intentional follow-up while the shared 3D faces are
-// mounted in the section turn. Momentum packets never reach this queue.
+// The shared faces must be restored before moving the About carousel.
+// Preserve distinct follow-up gestures in order. Wheel inertia is filtered
+// before this point and never enters the queue.
 function navigateGesture(axis, direction) {
   if (siteLoader.active || caseOpening || !casePage.hidden || document.querySelector('dialog[open]')) return;
   if (aboutTransition) {
-    aboutTransition.nextGesture = { axis, direction };
+    aboutTransition.gestures.push({ axis, direction });
     return;
   }
   if (galleryEntrance) finishGalleryEntrance();
   aboutCarousel.settleEntrance();
-  if (axis === 'x') turnSection();
-  else if (!aboutPage.hidden) aboutCarousel.step(direction);
+  if (!aboutPage.hidden) {
+    if (axis === 'x') aboutCarousel.stepBack();
+    else aboutCarousel.step(direction);
+  } else if (axis === 'x') turnSection();
   else stepProject(direction);
 }
 
@@ -984,7 +987,7 @@ function resetGestureInput() {
   wheelGesture.reset();
   touchGesture = null;
   suppressClickUntil = 0;
-  if (aboutTransition) delete aboutTransition.nextGesture;
+  if (aboutTransition) aboutTransition.gestures.length = 0;
 }
 window.addEventListener('blur', resetGestureInput);
 document.addEventListener('visibilitychange', resetGestureInput);
@@ -2041,6 +2044,15 @@ function renderCaseDescription() {
   if (!project) return;
   const select = caseInfo.querySelector('[name="language"]');
   const { language, blocks } = projectData.description(project, select.value);
+  for (const [index, file] of project.caseMedia.filter(item => item.type !== 'file').entries()) {
+    const alt = file.alt?.[language];
+    if (!alt) continue;
+    const element = caseContent.children[index]?.querySelector(':scope > img, :scope > video');
+    if (element) {
+      element.lang = language;
+      element.setAttribute(file.type === 'image' ? 'alt' : 'aria-label', alt);
+    }
+  }
   const description = caseInfo.querySelector('.case-description');
   description.lang = language;
   select.value = language;
@@ -2144,7 +2156,8 @@ function openProject(index = activeProject, { navigate = true, restoreScroll = f
     const carried = index === 0 && caseOpening && file.key === project.cover?.key ? caseOpening.media : null;
     if (carried) delete caseOpening.face.dataset.projectIndex;
     const decoded = !carried && file.type === 'image' ? caseAssets.take(file, entryWidth) : null;
-    const element = createMedia(file, `${project.title} — ${index + 1}`, true, carried || decoded);
+    const label = file.alt?.[sitePreferences.get().language] || `${project.title} — ${index + 1}`;
+    const element = createMedia(file, label, true, carried || decoded);
     if (decoded) casePreparedImages.push({ element, file });
     figure.dataset.mediaKey = file.key;
     const mediaNumber = project.mediaLinks[file.key];
@@ -2572,9 +2585,8 @@ function finishAboutTransition({ focus = true, returnToGallery = true } = {}) {
     syncPreviewVideos();
   }
   if (reloadQueued && !loadingProjects) { reloadQueued = false; loadProjects(); }
-  if (focus && returnToGallery && transition.nextGesture) {
-    const { axis, direction } = transition.nextGesture;
-    navigateGesture(axis, direction);
+  if (focus && returnToGallery) {
+    for (const { axis, direction } of transition.gestures) navigateGesture(axis, direction);
   }
 }
 
@@ -2696,7 +2708,7 @@ function animateAboutTransition({ closing = false } = {}) {
     ? document.querySelector('.instruments').getBoundingClientRect().right - coordinatesRect.right : 0;
   const previewTransform = getComputedStyle(preview).transform;
   const turn = createAboutTurn();
-  const transition = aboutTransition = { closing, turn, projectId: projects[activeProject]?.id, animations: [], frame: 0 };
+  const transition = aboutTransition = { closing, turn, projectId: projects[activeProject]?.id, animations: [], gestures: [], frame: 0 };
   const duration = 620 + Math.max(0, (turn?.totalTurns ?? 1) - 1) * 240;
   const animate = (element, frames, options) => {
     transition.animations.push(element.animate(frames, { fill: 'both', ...options }));
