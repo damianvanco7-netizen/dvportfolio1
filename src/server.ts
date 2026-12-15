@@ -1,4 +1,5 @@
 import "./lib/error-capture";
+import portfolio from "./portfolio.html?raw";
 
 import { consumeLastCapturedError } from "./lib/error-capture";
 import { renderErrorPage } from "./lib/error-page";
@@ -66,9 +67,28 @@ async function normalizeCatastrophicSsrResponse(response: Response): Promise<Res
   return brandedErrorResponse();
 }
 
+// Render the same standalone document on deep links, including hard refreshes.
+// Keep TanStack available for the privacy policy and other existing routes.
+function portfolioResponse(request: Request) {
+  if (request.method !== "GET" && request.method !== "HEAD") return;
+  const url = new URL(request.url);
+  const legacy = url.pathname.match(/^\/projects(?:\/([a-z0-9-]+))?\/?$/);
+  if (legacy) {
+    url.pathname = legacy[1] ? `/work/${legacy[1]}/` : "/";
+    return Response.redirect(url.href, 302);
+  }
+  if (/^\/(?:about\/?|work(?:\/[a-z0-9-]+)?\/?)?$/.test(url.pathname)) {
+    return new Response(request.method === "HEAD" ? null : portfolio, {
+      headers: { "content-type": "text/html; charset=utf-8", "cache-control": "no-cache" },
+    });
+  }
+}
+
 export default {
   async fetch(request: Request, env: unknown, ctx: unknown) {
     try {
+      const page = portfolioResponse(request);
+      if (page) return page;
       const handler = await getServerEntry();
       const response = await handler.fetch(request, env, ctx);
       return await normalizeCatastrophicSsrResponse(response);

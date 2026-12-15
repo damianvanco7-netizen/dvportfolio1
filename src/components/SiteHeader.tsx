@@ -30,7 +30,7 @@ export function SiteHeader() {
   return (
     <header className="sticky top-0 z-50 bg-white">
       <div className="flex h-16 items-center justify-between px-5 md:px-6">
-        <Link to="/" className="flex items-center gap-2 text-foreground" onClick={() => setOpen(false)}>
+        <Link reloadDocument to="/" className="flex items-center gap-2 text-foreground" onClick={() => setOpen(false)}>
           <img src={symbol} alt="" aria-hidden="true" className="h-[18px] w-auto" />
 
           <span className="text-[15px] font-medium tracking-tight">
@@ -40,7 +40,7 @@ export function SiteHeader() {
 
         <nav className="hidden items-center gap-8 md:flex">
           {navItems.map((item) => (
-            <Link
+            <Link reloadDocument
               key={item.to}
               to={item.to}
               className="text-[15px] text-muted-foreground transition-colors duration-500 hover:text-foreground"
@@ -110,7 +110,7 @@ export function SiteHeader() {
                   animate={{ opacity: 1, y: 0 }}
                   transition={{ duration: 0.7, delay: 0.08 + i * 0.06, ease: [0.22, 1, 0.36, 1] }}
                 >
-                  <Link
+                  <Link reloadDocument
                     to={item.to}
                     onClick={() => setOpen(false)}
                     className="block font-medium leading-[1] tracking-[-0.03em] text-black"

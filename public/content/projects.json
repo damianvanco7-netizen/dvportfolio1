@@ -1,0 +1,3397 @@
+{
+  "projects": [
+    {
+      "id": "5130ae1278ca2399a1db6a435331fee0",
+      "slug": "fridhaim",
+      "title": "Fridhaim Studio",
+      "year": "2026",
+      "categories": [
+        "Web design and development",
+        "Visual identity",
+        "Creative direction"
+      ],
+      "cover": {
+        "name": "fridhaim-cover.jpg",
+        "type": "image/jpeg",
+        "url": "/media/dv/fridhaim-cover.jpg",
+        "id": "195d1d74b51f2092ff1c40f6c96a04d3",
+        "size": 116977
+      },
+      "files": [
+        {
+          "name": "fridhaim-intro.mp4",
+          "type": "video/mp4",
+          "url": "/media/dv/fridhaim-intro.mp4",
+          "id": "e636b68e609d87bfd2491f0068e649df",
+          "size": 382621
+        },
+        {
+          "name": "fridhaim-motion.mp4",
+          "type": "video/mp4",
+          "url": "/media/dv/fridhaim-motion.mp4",
+          "id": "b691e3920b3bbea867b27ce82986e483",
+          "size": 620130
+        }
+      ],
+      "description": "I led the creative direction, designed the Fridhaim Studio logo and built the website. The wordmark and its four-point symbol set the tone for the typography and motion. I designed and built the animations for the site, from the opening sequence to the crosshair cursor and the wireframe graphics that respond as you explore the homepage.",
+      "descriptions": {
+        "en": [
+          {
+            "type": "client",
+            "children": [
+              {
+                "text": "Client: Fridhaim Studio"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "children": [
+              {
+                "text": "I led the creative direction, designed the Fridhaim Studio logo and built the website. The wordmark and its four-point symbol set the tone for the typography and motion. I designed and built the animations for the site, from the opening sequence to the crosshair cursor and the wireframe graphics that respond as you explore the homepage."
+              }
+            ]
+          },
+          {
+            "type": "website",
+            "children": [
+              {
+                "text": "www.fridhaim.com",
+                "href": "https://www.fridhaim.com/"
+              }
+            ]
+          }
+        ],
+        "sk": [
+          {
+            "type": "client",
+            "children": [
+              {
+                "text": "Klient: Fridhaim Studio"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "children": [
+              {
+                "text": "Pre Fridhaim Studio som viedol kreatívne smerovanie, navrhol logo a vytvoril web. Typografia a pohyb na stránke vychádzajú z logotypu a jeho štvorcípeho symbolu. Animácie som navrhol a vytvoril na mieru, od úvodnej sekvencie cez kurzor v tvare zameriavača až po drôtené grafiky, ktoré reagujú na pohyb po úvodnej stránke."
+              }
+            ]
+          },
+          {
+            "type": "website",
+            "children": [
+              {
+                "text": "www.fridhaim.com",
+                "href": "https://www.fridhaim.com/"
+              }
+            ]
+          }
+        ]
+      },
+      "mediaLinks": {
+        "file:e636b68e609d87bfd2491f0068e649df": 1,
+        "file:b691e3920b3bbea867b27ce82986e483": 2
+      }
+    },
+    {
+      "id": "baba327d241746ee0829e7e88117d4d5",
+      "slug": "jay",
+      "title": "JAY - Booking System",
+      "year": "2026",
+      "categories": [
+        "UX/UI design",
+        "Web development",
+        "Visual identity"
+      ],
+      "cover": {
+        "name": "jay-macbook.mp4",
+        "type": "video/mp4",
+        "url": "/media/dv/jay-macbook.mp4",
+        "id": "c1baea556ecbc6c47c6e07f1d614c740",
+        "size": 1018168
+      },
+      "files": [
+        {
+          "name": "jay-services.mp4",
+          "type": "video/mp4",
+          "url": "/media/dv/jay-services.mp4",
+          "id": "8c325901efe8654295fe77f18d7f0ae8",
+          "size": 100597
+        },
+        {
+          "name": "jay-massage.mp4",
+          "type": "video/mp4",
+          "url": "/media/dv/jay-massage.mp4",
+          "id": "3559c6ddc41be8ed542359c945711638",
+          "size": 68941
+        }
+      ],
+      "description": "I designed and built a booking system for movement sessions and massage. Clients choose a service, specify the areas they want to focus on for a massage, pick an available time and send a booking request. I refined the logo and animated the service icons and transitions. I also built an installable admin app (PWA) for reviewing requests, confirming appointments and communicating with clients.",
+      "descriptions": {
+        "en": [
+          {
+            "type": "client",
+            "children": [
+              {
+                "text": "Client: J"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "children": [
+              {
+                "text": "I designed and built a booking system for movement sessions and massage. Clients choose a service, specify the areas they want to focus on for a massage, pick an available time and send a booking request. I refined the logo and animated the service icons and transitions. I also built an installable admin app (PWA) for reviewing requests, confirming appointments and communicating with clients."
+              }
+            ]
+          },
+          {
+            "type": "website",
+            "children": [
+              {
+                "text": "jayrezervacia.com",
+                "href": "https://jayrezervacia.com/"
+              }
+            ]
+          }
+        ],
+        "sk": [
+          {
+            "type": "client",
+            "children": [
+              {
+                "text": "Klient: J"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "children": [
+              {
+                "text": "Navrhol a vyvinul som rezervačný systém na pohybové cvičenia a masáže. Klienti si vyberú službu, pri masáži označia oblasti, ktorým sa chcú venovať, zvolia voľný termín a odošlú žiadosť o rezerváciu. Upravil som logo a animoval ikony služieb aj prechody medzi krokmi. Vytvoril som aj inštalovateľnú administráciu (PWA) na kontrolu žiadostí, potvrdzovanie termínov a komunikáciu s klientmi."
+              }
+            ]
+          },
+          {
+            "type": "website",
+            "children": [
+              {
+                "text": "jayrezervacia.com",
+                "href": "https://jayrezervacia.com/"
+              }
+            ]
+          }
+        ]
+      },
+      "mediaLinks": {
+        "file:8c325901efe8654295fe77f18d7f0ae8": 1,
+        "file:3559c6ddc41be8ed542359c945711638": 2
+      }
+    },
+    {
+      "id": "d0cec398a979f218e28d7e5a592cad5c",
+      "slug": "aurean-journeys",
+      "title": "Aurean Journeys",
+      "year": "2025, 3 months",
+      "categories": [
+        "Web design and development"
+      ],
+      "cover": {
+        "name": "aurean-journeys.mp4",
+        "type": "video/mp4",
+        "url": "/media/dv/aurean-journeys.mp4",
+        "id": "130271941f35b3b9511aba306604901f",
+        "size": 17533288
+      },
+      "files": [
+        {
+          "name": "aurean-journeys.mp4",
+          "type": "video/mp4",
+          "url": "/media/dv/aurean-journeys.mp4",
+          "id": "130271941f35b3b9511aba306604901f",
+          "size": 17533288
+        },
+        {
+          "name": "aurean-journeys-3.png",
+          "type": "image/png",
+          "url": "/media/dv/aurean-journeys-3.png",
+          "id": "1aa264790aea7b64b5029c05d8a47f8c",
+          "size": 808474
+        },
+        {
+          "name": "aurean-journeys-4.mp4",
+          "type": "video/mp4",
+          "url": "/media/dv/aurean-journeys-4.mp4",
+          "id": "45290e5cf122c1c69bc0b56f02885c16",
+          "size": 21129957
+        },
+        {
+          "name": "aurean-journeys-4.png",
+          "type": "image/png",
+          "url": "/media/dv/aurean-journeys-4.png",
+          "id": "4413d364b85c3de8252be40f607fb459",
+          "size": 598762
+        }
+      ],
+      "description": "This project was about translating the feeling of exclusivity and refined travel into a digital experience. I designed and developed the front-end of the website for a newly established luxury travel brand, shaping its online presence from the ground up. The focus was on creating an atmosphere of elegance and trust while ensuring the journey through the website feels as seamless and intentional as the voyages themselves. If you want to see more, visit Aurean Journeys website directly.",
+      "descriptions": {
+        "en": [
+          {
+            "type": "client",
+            "children": [
+              {
+                "text": "Client: Aurean Journeys"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "children": [
+              {
+                "text": "This project was about translating the feeling of exclusivity and refined travel into a digital experience. I designed and developed the front-end of the website for a newly established luxury travel brand, shaping its online presence from the ground up. The focus was on creating an atmosphere of elegance and trust while ensuring the journey through the website feels as seamless and intentional as the voyages themselves. If you want to see more, visit Aurean Journeys website directly."
+              }
+            ]
+          },
+          {
+            "type": "website",
+            "children": [
+              {
+                "text": "aureanjourneys.com",
+                "href": "https://aureanjourneys.com/"
+              }
+            ]
+          }
+        ],
+        "sk": [
+          {
+            "type": "client",
+            "children": [
+              {
+                "text": "Klient: Aurean Journeys"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "children": [
+              {
+                "text": "Tento projekt bol o preložení pocitu exkluzivity a vycibreného cestovania do digitálneho zážitku. Navrhol a vyvinul som front-end webu pre novovzniknutú značku luxusného cestovania a formoval jej online prezentáciu od základov. Dôraz bol kladený na atmosféru elegancie a dôvery, pričom prechod webom mal pôsobiť rovnako plynulo a premyslene ako samotné cesty. Ak chcete vidieť viac, navštívte web Aurean Journeys priamo."
+              }
+            ]
+          },
+          {
+            "type": "website",
+            "children": [
+              {
+                "text": "aureanjourneys.com",
+                "href": "https://aureanjourneys.com/"
+              }
+            ]
+          }
+        ]
+      },
+      "mediaLinks": {
+        "file:130271941f35b3b9511aba306604901f": 1,
+        "file:1aa264790aea7b64b5029c05d8a47f8c": 2,
+        "file:45290e5cf122c1c69bc0b56f02885c16": 3,
+        "file:4413d364b85c3de8252be40f607fb459": 4
+      }
+    },
+    {
+      "id": "2a8498c19613ed9697bc5a5853abb7d2",
+      "slug": "villa-poton",
+      "title": "Villa Potôn",
+      "year": "2024, 2 months",
+      "categories": [
+        "Web design and development"
+      ],
+      "cover": {
+        "name": "villa-poton-2.mp4",
+        "type": "video/mp4",
+        "url": "/media/dv/villa-poton-2.mp4",
+        "id": "ad1e0dec6e071926b813fd83ad13b177",
+        "size": 21498808
+      },
+      "files": [
+        {
+          "name": "villa-poton-2.mp4",
+          "type": "video/mp4",
+          "url": "/media/dv/villa-poton-2.mp4",
+          "id": "ad1e0dec6e071926b813fd83ad13b177",
+          "size": 21498808
+        },
+        {
+          "name": "villa-poton.jpg",
+          "type": "image/jpeg",
+          "url": "/media/dv/villa-poton.jpg",
+          "id": "c9acce5198f715877ab172bfb91fbbae",
+          "size": 129389
+        }
+      ],
+      "description": "A quiet, editorial site for a contemporary stone villa, letting architecture and natural light carry the story through generous whitespace and serif typography.",
+      "descriptions": {
+        "en": [
+          {
+            "type": "client",
+            "children": [
+              {
+                "text": "Client: Villa Potôn"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "children": [
+              {
+                "text": "A quiet, editorial site for a contemporary stone villa, letting architecture and natural light carry the story through generous whitespace and serif typography."
+              }
+            ]
+          },
+          {
+            "type": "website",
+            "children": [
+              {
+                "text": "villapoton.com",
+                "href": "https://villapoton.com/"
+              }
+            ]
+          }
+        ],
+        "sk": [
+          {
+            "type": "client",
+            "children": [
+              {
+                "text": "Klient: Villa Potôn"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "children": [
+              {
+                "text": "Tichý, editoriálny web pre súčasnú kamennú vilu, kde architektúra a prirodzené svetlo nesú príbeh prostredníctvom veľkorysého priestoru a serifovej typografie."
+              }
+            ]
+          },
+          {
+            "type": "website",
+            "children": [
+              {
+                "text": "villapoton.com",
+                "href": "https://villapoton.com/"
+              }
+            ]
+          }
+        ]
+      },
+      "mediaLinks": {
+        "file:ad1e0dec6e071926b813fd83ad13b177": 1,
+        "file:c9acce5198f715877ab172bfb91fbbae": 2
+      }
+    },
+    {
+      "id": "740e0033fcf088f73e184de2df63d743",
+      "slug": "norriv",
+      "title": "Norriv",
+      "year": "2024, 2 months",
+      "categories": [
+        "Web design"
+      ],
+      "cover": {
+        "name": "norriv-1.png",
+        "type": "image/png",
+        "url": "/media/dv/norriv-1.png",
+        "id": "8d2dd54d16d330695154454fb409344b",
+        "size": 1550656
+      },
+      "files": [
+        {
+          "name": "norriv-1.png",
+          "type": "image/png",
+          "url": "/media/dv/norriv-1.png",
+          "id": "8d2dd54d16d330695154454fb409344b",
+          "size": 1550656
+        },
+        {
+          "name": "norriv-video.mp4",
+          "type": "video/mp4",
+          "url": "/media/dv/norriv-video.mp4",
+          "id": "b8e1843957528e33301ae7958db6c1f4",
+          "size": 16969849
+        },
+        {
+          "name": "norriv-video-2.mp4",
+          "type": "video/mp4",
+          "url": "/media/dv/norriv-video-2.mp4",
+          "id": "dca782854823afa5ac7fe4d34fefcedf",
+          "size": 5400286
+        },
+        {
+          "name": "norriv-4.png",
+          "type": "image/png",
+          "url": "/media/dv/norriv-4.png",
+          "id": "0021ae53abc08f0da98f7b2ee331fbe8",
+          "size": 133345
+        }
+      ],
+      "description": "This project was a web design for norriv, a company creating hologram boxes, 3D visualizations, and immersive presentation solutions. The goal was to translate a highly technical and futuristic product into a clear, premium website that explains the offer, builds trust, and presents the brand as an innovative partner for events, exhibitions, and product showcases.",
+      "descriptions": {
+        "en": [
+          {
+            "type": "client",
+            "children": [
+              {
+                "text": "Client: Norriv"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "children": [
+              {
+                "text": "This project was a web design for norriv, a company creating hologram boxes, 3D visualizations, and immersive presentation solutions. The goal was to translate a highly technical and futuristic product into a clear, premium website that explains the offer, builds trust, and presents the brand as an innovative partner for events, exhibitions, and product showcases."
+              }
+            ]
+          },
+          {
+            "type": "website",
+            "children": [
+              {
+                "text": "www.norriv.com",
+                "href": "https://www.norriv.com/"
+              }
+            ]
+          }
+        ],
+        "sk": [
+          {
+            "type": "client",
+            "children": [
+              {
+                "text": "Klient: Norriv"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "children": [
+              {
+                "text": "Tento projekt bol webdizajn pre norriv, spoločnosť vytvárajúcu hologramové boxy, 3D vizualizácie a immerzívne prezentačné riešenia. Cieľom bolo preložiť vysoko technický a futuristický produkt do jasného, prémiového webu, ktorý vysvetľuje ponuku, buduje dôveru a prezentuje značku ako inovatívneho partnera pre eventy, výstavy a prezentácie produktov."
+              }
+            ]
+          },
+          {
+            "type": "website",
+            "children": [
+              {
+                "text": "www.norriv.com",
+                "href": "https://www.norriv.com/"
+              }
+            ]
+          }
+        ]
+      },
+      "mediaLinks": {
+        "file:8d2dd54d16d330695154454fb409344b": 1,
+        "file:b8e1843957528e33301ae7958db6c1f4": 2,
+        "file:dca782854823afa5ac7fe4d34fefcedf": 3,
+        "file:0021ae53abc08f0da98f7b2ee331fbe8": 4
+      }
+    },
+    {
+      "id": "83d563ab7b12755d24b7d065e9f4c008",
+      "slug": "velox",
+      "title": "Velox",
+      "year": "2026, 1 month",
+      "categories": [
+        "Web design and development"
+      ],
+      "cover": {
+        "name": "velox.jpg",
+        "type": "image/jpeg",
+        "url": "/media/dv/velox.jpg",
+        "id": "2800ccd7caa88cb4c24ed4b8d6fd0f5c",
+        "size": 724935
+      },
+      "files": [
+        {
+          "name": "velox.jpg",
+          "type": "image/jpeg",
+          "url": "/media/dv/velox.jpg",
+          "id": "2800ccd7caa88cb4c24ed4b8d6fd0f5c",
+          "size": 724935
+        },
+        {
+          "name": "velox-video.mp4",
+          "type": "video/mp4",
+          "url": "/media/dv/velox-video.mp4",
+          "id": "f2ca577632d583781e74b9d44422731f",
+          "size": 7220060
+        }
+      ],
+      "description": "This project was a website redesign for a long-established accounting company that wanted to modernize its online presence and communicate greater reliability and trust. The main goal was to improve the overall UX and navigation, making the site clearer and more intuitive. If you want to see more, visit Velox website directly.",
+      "descriptions": {
+        "en": [
+          {
+            "type": "client",
+            "children": [
+              {
+                "text": "Client: Velox"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "children": [
+              {
+                "text": "This project was a website redesign for a long-established accounting company that wanted to modernize its online presence and communicate greater reliability and trust. The main goal was to improve the overall UX and navigation, making the site clearer and more intuitive. If you want to see more, visit Velox website directly."
+              }
+            ]
+          },
+          {
+            "type": "website",
+            "children": [
+              {
+                "text": "veloxsro.sk",
+                "href": "https://veloxsro.sk/en/"
+              }
+            ]
+          }
+        ],
+        "sk": [
+          {
+            "type": "client",
+            "children": [
+              {
+                "text": "Klient: Velox"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "children": [
+              {
+                "text": "Tento projekt bol redizajn webu pre etablovanú účtovnícku spoločnosť, ktorá chcela zmodernizovať svoju online prezentáciu a komunikovať väčšiu spoľahlivosť a dôveru. Hlavným cieľom bolo zlepšiť celkovú UX a navigáciu, aby bol web zrozumiteľnejší a intuitívnejší. Ak chcete vidieť viac, navštívte web Velox priamo."
+              }
+            ]
+          },
+          {
+            "type": "website",
+            "children": [
+              {
+                "text": "veloxsro.sk",
+                "href": "https://veloxsro.sk/en/"
+              }
+            ]
+          }
+        ]
+      },
+      "mediaLinks": {
+        "file:2800ccd7caa88cb4c24ed4b8d6fd0f5c": 1,
+        "file:f2ca577632d583781e74b9d44422731f": 2
+      }
+    },
+    {
+      "id": "29cb2448018800ab65a9de297548b6e0",
+      "slug": "alfred",
+      "title": "Alfred",
+      "year": "2026, ongoing",
+      "categories": [
+        "Product design",
+        "UX/UI design",
+        "Web development"
+      ],
+      "cover": {
+        "name": "alfred-iphone-screen-mockup-v3.png",
+        "type": "image/png",
+        "url": "/media/dv/alfred-iphone-screen-mockup-v3.png",
+        "id": "74d74f90220961033706c84d961689a9",
+        "size": 898881
+      },
+      "files": [
+        {
+          "name": "alfred-iphone-screen-mockup-with-copy-v4.png",
+          "type": "image/png",
+          "url": "/media/dv/alfred-iphone-screen-mockup-with-copy-v4.png",
+          "id": "130909a29c72b7400e1deaf0a32cdc75",
+          "size": 2125930
+        },
+        {
+          "name": "alfred-app-icon-mockup-v3.png",
+          "type": "image/png",
+          "url": "/media/dv/alfred-app-icon-mockup-v3.png",
+          "id": "6299053bc42946a7bf1ca9a23ee1238b",
+          "size": 813753
+        },
+        {
+          "name": "alfred-editorial-screen-grid-v3.png",
+          "type": "image/png",
+          "url": "/media/dv/alfred-editorial-screen-grid-v3.png",
+          "id": "5eea195d1ae7712bfbed88df6a2dd105",
+          "size": 985471
+        },
+        {
+          "name": "alfred-three-iphone-mockup-v3.png",
+          "type": "image/png",
+          "url": "/media/dv/alfred-three-iphone-mockup-v3.png",
+          "id": "70733c859641f08045c6ba1f202a0a21",
+          "size": 1064445
+        }
+      ],
+      "description": "Alfred is a private, mobile-first finance companion I designed and built to replace fragmented project and income notes. It brings projects, invoices, partial payments, yearly history, forecasts and a regularly updated estimate of property value into one installable PWA. The experience was shaped around fast daily entry, a clear financial overview and privacy, with owner-only access and a second device-level lock.",
+      "descriptions": {
+        "en": [
+          {
+            "type": "client",
+            "children": [
+              {
+                "text": "Client: Personal project"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "children": [
+              {
+                "text": "Alfred is a private, mobile-first finance companion I designed and built to replace fragmented project and income notes. It brings projects, invoices, partial payments, yearly history, forecasts and a regularly updated estimate of property value into one installable PWA. The experience was shaped around fast daily entry, a clear financial overview and privacy, with owner-only access and a second device-level lock."
+              }
+            ]
+          }
+        ],
+        "sk": [
+          {
+            "type": "client",
+            "children": [
+              {
+                "text": "Klient: Osobný projekt"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "children": [
+              {
+                "text": "Alfred je súkromný finančný pomocník navrhnutý primárne pre mobil, ktorý som vytvoril ako náhradu za roztrúsené poznámky o projektoch a príjmoch. Spája projekty, fakturácie, čiastočné platby, históriu rokov, odhady príjmov a pravidelne aktualizovaný odhad hodnoty nehnuteľnosti do jednej inštalovateľnej PWA aplikácie. Celý zážitok je postavený na rýchlom každodennom zadávaní, jasnom finančnom prehľade a súkromí, s prístupom iba pre vlastníka a druhou vrstvou ochrany na úrovni zariadenia."
+              }
+            ]
+          }
+        ]
+      },
+      "mediaLinks": {
+        "file:130909a29c72b7400e1deaf0a32cdc75": 1,
+        "file:6299053bc42946a7bf1ca9a23ee1238b": 2,
+        "file:5eea195d1ae7712bfbed88df6a2dd105": 3,
+        "file:70733c859641f08045c6ba1f202a0a21": 4
+      }
+    },
+    {
+      "id": "b1bfd682690000024a4dd04bf4577f41",
+      "slug": "8bites",
+      "title": "8bites",
+      "year": "2024, 3 months",
+      "categories": [
+        "Visual Identity",
+        "Web design"
+      ],
+      "cover": {
+        "name": "8bites-cover.jpeg",
+        "type": "image/jpeg",
+        "url": "/media/dv/8bites-cover.jpeg",
+        "id": "cb481701f310cc0534a0be93371aaf2e",
+        "size": 607840
+      },
+      "files": [
+        {
+          "name": "8bites-cover.jpeg",
+          "type": "image/jpeg",
+          "url": "/media/dv/8bites-cover.jpeg",
+          "id": "cb481701f310cc0534a0be93371aaf2e",
+          "size": 607840
+        },
+        {
+          "name": "8bites-1.webp",
+          "type": "image/webp",
+          "url": "/media/dv/8bites-1.webp",
+          "id": "98a230bedd19341e507875010887f270",
+          "size": 21950
+        },
+        {
+          "name": "8bites-2.mp4",
+          "type": "video/mp4",
+          "url": "/media/dv/8bites-2.mp4",
+          "id": "4f36a99a9a8ec9fa9c78c0f458c20123",
+          "size": 2970355
+        },
+        {
+          "name": "8bites-3.webp",
+          "type": "image/webp",
+          "url": "/media/dv/8bites-3.webp",
+          "id": "7aaab1c92439254b92a4d6402549b55c",
+          "size": 182766
+        },
+        {
+          "name": "8bites-5.webp",
+          "type": "image/webp",
+          "url": "/media/dv/8bites-5.webp",
+          "id": "91608c18c0a65c38bd1b7cfca27e7545",
+          "size": 28024
+        },
+        {
+          "name": "8bites-6.webp",
+          "type": "image/webp",
+          "url": "/media/dv/8bites-6.webp",
+          "id": "00417f949e8ede6dff78b0491cbd1727",
+          "size": 17086
+        },
+        {
+          "name": "8bites-7.webp",
+          "type": "image/webp",
+          "url": "/media/dv/8bites-7.webp",
+          "id": "3080a5fe47d257b91f65a2ac0f8e1c61",
+          "size": 259476
+        },
+        {
+          "name": "8bites-8.mp4",
+          "type": "video/mp4",
+          "url": "/media/dv/8bites-8.mp4",
+          "id": "382b76086b037c08a88f79cc4c27ea41",
+          "size": 931440
+        },
+        {
+          "name": "8bites-9.webp",
+          "type": "image/webp",
+          "url": "/media/dv/8bites-9.webp",
+          "id": "1a52143fb9bee7fad06b2ec6cc904d31",
+          "size": 143240
+        },
+        {
+          "name": "8bites-10.webp",
+          "type": "image/webp",
+          "url": "/media/dv/8bites-10.webp",
+          "id": "7b1f4ed56a45adf46328c2efa018efae",
+          "size": 203592
+        },
+        {
+          "name": "8bites-11.webp",
+          "type": "image/webp",
+          "url": "/media/dv/8bites-11.webp",
+          "id": "b9f05b5aea91da6ca38743808404e23c",
+          "size": 191640
+        },
+        {
+          "name": "8bites-12.mp4",
+          "type": "video/mp4",
+          "url": "/media/dv/8bites-12.mp4",
+          "id": "15897ab5da098db2b0aa2b865708c504",
+          "size": 5080794
+        },
+        {
+          "name": "8bites-13.webp",
+          "type": "image/webp",
+          "url": "/media/dv/8bites-13.webp",
+          "id": "e30bb72bfbc9f96f4999f2a73de0938e",
+          "size": 107546
+        },
+        {
+          "name": "8bites-14.webp",
+          "type": "image/webp",
+          "url": "/media/dv/8bites-14.webp",
+          "id": "a77a5fdf689481886cd7a62e424762a0",
+          "size": 153264
+        },
+        {
+          "name": "8bites-15.webp",
+          "type": "image/webp",
+          "url": "/media/dv/8bites-15.webp",
+          "id": "abca9374b0a324b4eea45607b2b3e608",
+          "size": 87142
+        },
+        {
+          "name": "8bites-16.webp",
+          "type": "image/webp",
+          "url": "/media/dv/8bites-16.webp",
+          "id": "46417a9b9a46c08267304248e004570a",
+          "size": 191012
+        },
+        {
+          "name": "8bites-17.webp",
+          "type": "image/webp",
+          "url": "/media/dv/8bites-17.webp",
+          "id": "6c68dac11b39f680003aea35f8ca01a5",
+          "size": 210382
+        }
+      ],
+      "description": "8bites is a web development studio with a bold, pixel-inspired identity. The project covers the full brand system, from logo and iconography to web design and responsive layouts, built around a vibrant green and black palette that captures the studio's playful yet technical character.",
+      "descriptions": {
+        "en": [
+          {
+            "type": "client",
+            "children": [
+              {
+                "text": "Client: 8bites"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "children": [
+              {
+                "text": "8bites is a web development studio with a bold, pixel-inspired identity. The project covers the full brand system, from logo and iconography to web design and responsive layouts, built around a vibrant green and black palette that captures the studio's playful yet technical character."
+              }
+            ]
+          }
+        ],
+        "sk": [
+          {
+            "type": "client",
+            "children": [
+              {
+                "text": "Klient: 8bites"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "children": [
+              {
+                "text": "8bites je štúdio web developmentu s odvážnou identitou inšpirovanou pixelmi. Projekt pokrýva celý brand systém, od loga a ikonografie po webdizajn a responzívne layouty, postavený na výraznej zeleno-čiernej palete, ktorá zachytáva hravý a zároveň technický charakter štúdia."
+              }
+            ]
+          }
+        ]
+      },
+      "mediaLinks": {
+        "file:cb481701f310cc0534a0be93371aaf2e": 1,
+        "file:98a230bedd19341e507875010887f270": 2,
+        "file:4f36a99a9a8ec9fa9c78c0f458c20123": 3,
+        "file:7aaab1c92439254b92a4d6402549b55c": 4,
+        "file:91608c18c0a65c38bd1b7cfca27e7545": 5,
+        "file:00417f949e8ede6dff78b0491cbd1727": 6,
+        "file:3080a5fe47d257b91f65a2ac0f8e1c61": 7,
+        "file:382b76086b037c08a88f79cc4c27ea41": 8,
+        "file:1a52143fb9bee7fad06b2ec6cc904d31": 9,
+        "file:7b1f4ed56a45adf46328c2efa018efae": 10,
+        "file:b9f05b5aea91da6ca38743808404e23c": 11,
+        "file:15897ab5da098db2b0aa2b865708c504": 12,
+        "file:e30bb72bfbc9f96f4999f2a73de0938e": 13,
+        "file:a77a5fdf689481886cd7a62e424762a0": 14,
+        "file:abca9374b0a324b4eea45607b2b3e608": 15,
+        "file:46417a9b9a46c08267304248e004570a": 16,
+        "file:6c68dac11b39f680003aea35f8ca01a5": 17
+      }
+    },
+    {
+      "id": "c990027bc0bdd8cc65bfb8f754a66db5",
+      "slug": "ethereum-bratislava",
+      "title": "Ethereum Bratislava",
+      "year": "2025, 1 month",
+      "categories": [
+        "Visual Identity",
+        "Web design and development"
+      ],
+      "cover": {
+        "name": "ethereum-bratislava.jpg",
+        "type": "image/jpeg",
+        "url": "/media/dv/ethereum-bratislava.jpg",
+        "id": "67988fad52723d7a3e31e9bae13f6c60",
+        "size": 872967
+      },
+      "files": [
+        {
+          "name": "ethereum-bratislava-1.mp4",
+          "type": "video/mp4",
+          "url": "/media/dv/ethereum-bratislava-1.mp4",
+          "id": "8558142aba108e771f44dfa4f5eb4141",
+          "size": 1281206
+        },
+        {
+          "name": "ethereum-bratislava-2.mp4",
+          "type": "video/mp4",
+          "url": "/media/dv/ethereum-bratislava-2.mp4",
+          "id": "6b68c1812736d5c2f241be0c74633e05",
+          "size": 3718934
+        },
+        {
+          "name": "ethereum-bratislava-3.mp4",
+          "type": "video/mp4",
+          "url": "/media/dv/ethereum-bratislava-3.mp4",
+          "id": "4503bae1adf746d636cfef246f299958",
+          "size": 319064
+        },
+        {
+          "name": "ethereum-bratislava-4.mp4",
+          "type": "video/mp4",
+          "url": "/media/dv/ethereum-bratislava-4.mp4",
+          "id": "d61c485adf9e73c55be9be9f6f5442d5",
+          "size": 4587811
+        },
+        {
+          "name": "ethereum-bratislava-5.mp4",
+          "type": "video/mp4",
+          "url": "/media/dv/ethereum-bratislava-5.mp4",
+          "id": "ffa2f62c3dca5cc31ce217c58512fd32",
+          "size": 3184166
+        },
+        {
+          "name": "ethereum-bratislava-6.mp4",
+          "type": "video/mp4",
+          "url": "/media/dv/ethereum-bratislava-6.mp4",
+          "id": "b42562a3681bb34c78bb1e85971287c7",
+          "size": 4115582
+        }
+      ],
+      "description": "A complete web design and development project for Ethereum Bratislava, combining a refreshed visual identity with smooth interactive animations and a custom 3D logo animation. From concept and UI design through responsive development to motion details, I handled the entire process end-to-end. If you want to see more, visit the Ethereum Bratislava website directly.",
+      "descriptions": {
+        "en": [
+          {
+            "type": "client",
+            "children": [
+              {
+                "text": "Client: Ethereum Bratislava"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "children": [
+              {
+                "text": "This project is a fully custom-designed and developed website built from scratch using a vibe coding approach. From concept and UI design to responsive development and interactive details, I handled the entire process end-to-end, combining creative direction with AI-powered execution. If you want to see more, visit Ethereum Bratislava website directly."
+              }
+            ]
+          },
+          {
+            "type": "website",
+            "children": [
+              {
+                "text": "ethbratislava.com",
+                "href": "https://ethbratislava.com/"
+              }
+            ]
+          }
+        ],
+        "sk": [
+          {
+            "type": "client",
+            "children": [
+              {
+                "text": "Klient: Ethereum Bratislava"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "children": [
+              {
+                "text": "Tento projekt je úplne na mieru navrhnutý a vyvinutý web postavený od základov pomocou vibe coding prístupu. Od konceptu a UI dizajnu cez responzívny vývoj až po interaktívne detaily. Celý proces som zastrešil sám a skombinoval kreatívne smerovanie s AI-powered realizáciou. Ak chcete vidieť viac, navštívte web Ethereum Bratislava priamo."
+              }
+            ]
+          },
+          {
+            "type": "website",
+            "children": [
+              {
+                "text": "ethbratislava.com",
+                "href": "https://ethbratislava.com/"
+              }
+            ]
+          }
+        ]
+      },
+      "mediaLinks": {
+        "file:8558142aba108e771f44dfa4f5eb4141": 1,
+        "file:6b68c1812736d5c2f241be0c74633e05": 2,
+        "file:4503bae1adf746d636cfef246f299958": 3,
+        "file:d61c485adf9e73c55be9be9f6f5442d5": 4,
+        "file:ffa2f62c3dca5cc31ce217c58512fd32": 5,
+        "file:b42562a3681bb34c78bb1e85971287c7": 6
+      }
+    },
+    {
+      "id": "eeb5748d541bf3918ae412300561d193",
+      "slug": "stable-labs",
+      "title": "StableLabs",
+      "year": "2024, 6 months",
+      "categories": [
+        "Visual Identity",
+        "Web design"
+      ],
+      "cover": {
+        "name": "stable-labs.jpg",
+        "type": "image/jpeg",
+        "url": "/media/dv/stable-labs.jpg",
+        "id": "4495cccba923105ec68825086507c50e",
+        "size": 1797289
+      },
+      "files": [
+        {
+          "name": "stable-labs-1.webp",
+          "type": "image/webp",
+          "url": "/media/dv/stable-labs-1.webp",
+          "id": "7ff9b42416aa8c61f3d054db6f2f7ee2",
+          "size": 21942
+        },
+        {
+          "name": "stable-labs-2.webp",
+          "type": "image/webp",
+          "url": "/media/dv/stable-labs-2.webp",
+          "id": "df65ce6b585ad9eae71d160e32f5feba",
+          "size": 22916
+        },
+        {
+          "name": "stable-labs-3.mp4",
+          "type": "video/mp4",
+          "url": "/media/dv/stable-labs-3.mp4",
+          "id": "8c202828b035abc781ef09633350567a",
+          "size": 1420963
+        },
+        {
+          "name": "stable-labs-4.webp",
+          "type": "image/webp",
+          "url": "/media/dv/stable-labs-4.webp",
+          "id": "255b5f121fb3f19c912435ae7f71d4e7",
+          "size": 25844
+        },
+        {
+          "name": "stable-labs-5.webp",
+          "type": "image/webp",
+          "url": "/media/dv/stable-labs-5.webp",
+          "id": "eabe76298d0a646686a2eb9deafbe6cf",
+          "size": 277064
+        },
+        {
+          "name": "stable-labs-6.webp",
+          "type": "image/webp",
+          "url": "/media/dv/stable-labs-6.webp",
+          "id": "4d8c722c2500b72e7fa850528bceb73f",
+          "size": 320840
+        },
+        {
+          "name": "stable-labs-7.webp",
+          "type": "image/webp",
+          "url": "/media/dv/stable-labs-7.webp",
+          "id": "8e533394a0524412c2c3a6aaa4ce4214",
+          "size": 49806
+        },
+        {
+          "name": "stable-labs-8.webp",
+          "type": "image/webp",
+          "url": "/media/dv/stable-labs-8.webp",
+          "id": "1b7625c171ae6d8cb325b44af2aa4495",
+          "size": 487430
+        },
+        {
+          "name": "stable-labs-9.webp",
+          "type": "image/webp",
+          "url": "/media/dv/stable-labs-9.webp",
+          "id": "244e55c5a3cffaba3b7255a55db4c063",
+          "size": 150022
+        },
+        {
+          "name": "stable-labs-10.webp",
+          "type": "image/webp",
+          "url": "/media/dv/stable-labs-10.webp",
+          "id": "107c3a17f4e7ea5eb5aecf969272a384",
+          "size": 636252
+        },
+        {
+          "name": "stable-labs-11.webp",
+          "type": "image/webp",
+          "url": "/media/dv/stable-labs-11.webp",
+          "id": "c36a6b9b0fe6e519861c8ea4885f1745",
+          "size": 240272
+        },
+        {
+          "name": "stable-labs-12.mp4",
+          "type": "video/mp4",
+          "url": "/media/dv/stable-labs-12.mp4",
+          "id": "4466a482610ed352f0e4d608e5ffa5e6",
+          "size": 5045161
+        },
+        {
+          "name": "stable-labs-13.mp4",
+          "type": "video/mp4",
+          "url": "/media/dv/stable-labs-13.mp4",
+          "id": "47770e6fe83f0781a37d34df776b62c9",
+          "size": 1300048
+        },
+        {
+          "name": "stable-labs-14.webp",
+          "type": "image/webp",
+          "url": "/media/dv/stable-labs-14.webp",
+          "id": "9c1d1d1063e970781a6f95c50c3572c9",
+          "size": 75878
+        },
+        {
+          "name": "stable-labs-15.mp4",
+          "type": "video/mp4",
+          "url": "/media/dv/stable-labs-15.mp4",
+          "id": "c48ca531e12206ae1fd9948a72d066b8",
+          "size": 2997687
+        },
+        {
+          "name": "stable-labs-16.webp",
+          "type": "image/webp",
+          "url": "/media/dv/stable-labs-16.webp",
+          "id": "451c34318a58c1c987a718e169129504",
+          "size": 76402
+        },
+        {
+          "name": "stable-labs-17.mp4",
+          "type": "video/mp4",
+          "url": "/media/dv/stable-labs-17.mp4",
+          "id": "941669eea24abe404cd16f4775bb3982",
+          "size": 2280801
+        },
+        {
+          "name": "stable-labs-18.webp",
+          "type": "image/webp",
+          "url": "/media/dv/stable-labs-18.webp",
+          "id": "f95654ceca6d119086ac64044cf19126",
+          "size": 99494
+        },
+        {
+          "name": "stable-labs-19.mp4",
+          "type": "video/mp4",
+          "url": "/media/dv/stable-labs-19.mp4",
+          "id": "b4df6faa629a66a2f08d529acd0c67f2",
+          "size": 9991287
+        },
+        {
+          "name": "stable-labs-20.webp",
+          "type": "image/webp",
+          "url": "/media/dv/stable-labs-20.webp",
+          "id": "72a43fbf6f2acbd789de51109c27ceb7",
+          "size": 391422
+        }
+      ],
+      "description": "Stable Labs is a fintech project focused on bringing the Czech koruna and traditional assets onto the blockchain through a CZK stablecoin and a tokenization platform.",
+      "descriptions": {
+        "en": [
+          {
+            "type": "client",
+            "children": [
+              {
+                "text": "Client: StableLabs"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "children": [
+              {
+                "text": "Stable Labs is a fintech project focused on bringing the Czech koruna and traditional assets onto the blockchain through a CZK stablecoin and a tokenization platform."
+              }
+            ]
+          }
+        ],
+        "sk": [
+          {
+            "type": "client",
+            "children": [
+              {
+                "text": "Klient: StableLabs"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "children": [
+              {
+                "text": "Stable Labs je fintech projekt zameraný na prenesenie českej koruny a tradičných aktív na blockchain prostredníctvom CZK stablecoinu a tokenizačnej platformy."
+              }
+            ]
+          }
+        ]
+      },
+      "mediaLinks": {
+        "file:7ff9b42416aa8c61f3d054db6f2f7ee2": 1,
+        "file:df65ce6b585ad9eae71d160e32f5feba": 2,
+        "file:8c202828b035abc781ef09633350567a": 3,
+        "file:255b5f121fb3f19c912435ae7f71d4e7": 4,
+        "file:eabe76298d0a646686a2eb9deafbe6cf": 5,
+        "file:4d8c722c2500b72e7fa850528bceb73f": 6,
+        "file:8e533394a0524412c2c3a6aaa4ce4214": 7,
+        "file:1b7625c171ae6d8cb325b44af2aa4495": 8,
+        "file:244e55c5a3cffaba3b7255a55db4c063": 9,
+        "file:107c3a17f4e7ea5eb5aecf969272a384": 10,
+        "file:c36a6b9b0fe6e519861c8ea4885f1745": 11,
+        "file:4466a482610ed352f0e4d608e5ffa5e6": 12,
+        "file:47770e6fe83f0781a37d34df776b62c9": 13,
+        "file:9c1d1d1063e970781a6f95c50c3572c9": 14,
+        "file:c48ca531e12206ae1fd9948a72d066b8": 15,
+        "file:451c34318a58c1c987a718e169129504": 16,
+        "file:941669eea24abe404cd16f4775bb3982": 17,
+        "file:f95654ceca6d119086ac64044cf19126": 18,
+        "file:b4df6faa629a66a2f08d529acd0c67f2": 19,
+        "file:72a43fbf6f2acbd789de51109c27ceb7": 20
+      }
+    },
+    {
+      "id": "3d441c6dbca43eca583946e258ad37a5",
+      "slug": "lava-stone",
+      "title": "Lava Stone",
+      "year": "2023, 2 months",
+      "categories": [
+        "Visual Identity",
+        "Web design",
+        "Social media communication"
+      ],
+      "cover": {
+        "name": "lava-stone-13.webp",
+        "type": "image/webp",
+        "url": "/media/dv/lava-stone-13.webp",
+        "id": "8eeb4770b5c694a84d6f1c45199da727",
+        "size": 467312
+      },
+      "files": [
+        {
+          "name": "lava-stone-1.webp",
+          "type": "image/webp",
+          "url": "/media/dv/lava-stone-1.webp",
+          "id": "7aadfe5b03a9659a7c484bf07a27b13d",
+          "size": 226000
+        },
+        {
+          "name": "lava-stone-2.webp",
+          "type": "image/webp",
+          "url": "/media/dv/lava-stone-2.webp",
+          "id": "0c2b8b91814ac8ed14366c382770beb1",
+          "size": 55674
+        },
+        {
+          "name": "lava-stone-3.webp",
+          "type": "image/webp",
+          "url": "/media/dv/lava-stone-3.webp",
+          "id": "96b5c52fd9e9d4afdd0f71c6f08dd87b",
+          "size": 85730
+        },
+        {
+          "name": "lava-stone-4.webp",
+          "type": "image/webp",
+          "url": "/media/dv/lava-stone-4.webp",
+          "id": "94755392a14f76c2e30d7928f56a6ad1",
+          "size": 28874
+        },
+        {
+          "name": "lava-stone-5.webp",
+          "type": "image/webp",
+          "url": "/media/dv/lava-stone-5.webp",
+          "id": "4b66e47063620c30334516c68fcbb6b0",
+          "size": 80414
+        },
+        {
+          "name": "lava-stone-6.webp",
+          "type": "image/webp",
+          "url": "/media/dv/lava-stone-6.webp",
+          "id": "52bd5749a781b8b5ed30bfbe6c607c74",
+          "size": 26252
+        },
+        {
+          "name": "lava-stone-7.webp",
+          "type": "image/webp",
+          "url": "/media/dv/lava-stone-7.webp",
+          "id": "6d50b5ece31e68651d94659d0227614e",
+          "size": 143980
+        },
+        {
+          "name": "lava-stone-8.webp",
+          "type": "image/webp",
+          "url": "/media/dv/lava-stone-8.webp",
+          "id": "636d56d390c4bc9d0846900d0286e4af",
+          "size": 263250
+        },
+        {
+          "name": "lava-stone-9.webp",
+          "type": "image/webp",
+          "url": "/media/dv/lava-stone-9.webp",
+          "id": "d507110542bafb6d41af593fcfb54483",
+          "size": 231480
+        },
+        {
+          "name": "lava-stone-10.webp",
+          "type": "image/webp",
+          "url": "/media/dv/lava-stone-10.webp",
+          "id": "3c3976b1b5c24745437fb8617e3aea84",
+          "size": 184272
+        },
+        {
+          "name": "lava-stone-11.webp",
+          "type": "image/webp",
+          "url": "/media/dv/lava-stone-11.webp",
+          "id": "be14afd3b54ecbcfea5aea7699ec49b4",
+          "size": 544128
+        },
+        {
+          "name": "lava-stone-12.webp",
+          "type": "image/webp",
+          "url": "/media/dv/lava-stone-12.webp",
+          "id": "e723bf76ac420492df996bf413b2ab87",
+          "size": 447322
+        },
+        {
+          "name": "lava-stone-13.webp",
+          "type": "image/webp",
+          "url": "/media/dv/lava-stone-13.webp",
+          "id": "8eeb4770b5c694a84d6f1c45199da727",
+          "size": 467312
+        },
+        {
+          "name": "lava-stone-14.webp",
+          "type": "image/webp",
+          "url": "/media/dv/lava-stone-14.webp",
+          "id": "67515ff0bcb2a74b4ba05dbc00b69f8f",
+          "size": 362530
+        },
+        {
+          "name": "lava-stone-15.webp",
+          "type": "image/webp",
+          "url": "/media/dv/lava-stone-15.webp",
+          "id": "a717d457137ce0faed57bccf0b592117",
+          "size": 463912
+        }
+      ],
+      "description": "Lavastone carries lava stone products from two talented Sicilian makers - Pietracolata and Sansone. In addition to selling their works, they also provide design, consulting or complete realization.",
+      "descriptions": {
+        "en": [
+          {
+            "type": "client",
+            "children": [
+              {
+                "text": "Client: Lava Stone"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "children": [
+              {
+                "text": "Lavastone carries lava stone products from two talented Sicilian makers - Pietracolata and Sansone. In addition to selling their works, they also provide design, consulting or complete realization."
+              }
+            ]
+          }
+        ],
+        "sk": [
+          {
+            "type": "client",
+            "children": [
+              {
+                "text": "Klient: Lava Stone"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "children": [
+              {
+                "text": "Lavastone ponúka produkty z lávového kameňa od dvoch talentovaných sicílskych tvorcov, Pietracolata a Sansone. Okrem predaja ich diel poskytujú aj dizajn, poradenstvo či kompletnú realizáciu."
+              }
+            ]
+          }
+        ]
+      },
+      "mediaLinks": {
+        "file:7aadfe5b03a9659a7c484bf07a27b13d": 1,
+        "file:0c2b8b91814ac8ed14366c382770beb1": 2,
+        "file:96b5c52fd9e9d4afdd0f71c6f08dd87b": 3,
+        "file:94755392a14f76c2e30d7928f56a6ad1": 4,
+        "file:4b66e47063620c30334516c68fcbb6b0": 5,
+        "file:52bd5749a781b8b5ed30bfbe6c607c74": 6,
+        "file:6d50b5ece31e68651d94659d0227614e": 7,
+        "file:636d56d390c4bc9d0846900d0286e4af": 8,
+        "file:d507110542bafb6d41af593fcfb54483": 9,
+        "file:3c3976b1b5c24745437fb8617e3aea84": 10,
+        "file:be14afd3b54ecbcfea5aea7699ec49b4": 11,
+        "file:e723bf76ac420492df996bf413b2ab87": 12,
+        "file:8eeb4770b5c694a84d6f1c45199da727": 13,
+        "file:67515ff0bcb2a74b4ba05dbc00b69f8f": 14,
+        "file:a717d457137ce0faed57bccf0b592117": 15
+      }
+    },
+    {
+      "id": "67648c77f60864314be053665cd7cdfe",
+      "slug": "epic-barbers",
+      "title": "Epic Barbers & SAGA",
+      "year": "2025, 2 months",
+      "categories": [
+        "Visual identity",
+        "Web design"
+      ],
+      "cover": {
+        "name": "epic-barbers-1.png",
+        "type": "image/png",
+        "url": "/media/dv/epic-barbers-1.png",
+        "id": "8eff7579196f02461d23825df7f7f596",
+        "size": 2453482
+      },
+      "files": [
+        {
+          "name": "epic-barbers-1.png",
+          "type": "image/png",
+          "url": "/media/dv/epic-barbers-1.png",
+          "id": "8eff7579196f02461d23825df7f7f596",
+          "size": 2453482
+        },
+        {
+          "name": "epic-barbers-2.png",
+          "type": "image/png",
+          "url": "/media/dv/epic-barbers-2.png",
+          "id": "844540d17cf805b16800028544c19a71",
+          "size": 1409614
+        },
+        {
+          "name": "epic-barbers-3.png",
+          "type": "image/png",
+          "url": "/media/dv/epic-barbers-3.png",
+          "id": "6d3b2186713755d2f2c40190628a2732",
+          "size": 37937
+        },
+        {
+          "name": "epic-barbers-4.png",
+          "type": "image/png",
+          "url": "/media/dv/epic-barbers-4.png",
+          "id": "a6c0bcdcd7a9000b3e688e3f7bd867e7",
+          "size": 53956
+        },
+        {
+          "name": "epic-barbers-5.png",
+          "type": "image/png",
+          "url": "/media/dv/epic-barbers-5.png",
+          "id": "cd2e91f74e4b28bd5852b8d76a3a2bea",
+          "size": 1652168
+        },
+        {
+          "name": "epic-barbers-6.png",
+          "type": "image/png",
+          "url": "/media/dv/epic-barbers-6.png",
+          "id": "b7ed1dd1cd9dd6699ef6f869a67685ad",
+          "size": 95194
+        },
+        {
+          "name": "epic-barbers-7.png",
+          "type": "image/png",
+          "url": "/media/dv/epic-barbers-7.png",
+          "id": "7a7e58f7bf8da74e9ea4d47412e94cfa",
+          "size": 41437
+        },
+        {
+          "name": "epic-barbers-8.png",
+          "type": "image/png",
+          "url": "/media/dv/epic-barbers-8.png",
+          "id": "8aa2fae6b813485fced8109d1e660a5c",
+          "size": 1175172
+        },
+        {
+          "name": "epic-barbers-9.png",
+          "type": "image/png",
+          "url": "/media/dv/epic-barbers-9.png",
+          "id": "ebb7453d587880893e5bc62a20ac84e8",
+          "size": 113487
+        },
+        {
+          "name": "epic-barbers-10.png",
+          "type": "image/png",
+          "url": "/media/dv/epic-barbers-10.png",
+          "id": "2754508b6b5f0656596e33d6c0c2f592",
+          "size": 233705
+        },
+        {
+          "name": "epic-barbers-11.png",
+          "type": "image/png",
+          "url": "/media/dv/epic-barbers-11.png",
+          "id": "6f57dd2430129aab6aea9acb36328df3",
+          "size": 537548
+        },
+        {
+          "name": "epic-barbers-12.png",
+          "type": "image/png",
+          "url": "/media/dv/epic-barbers-12.png",
+          "id": "bd3a6678febf98b3771068597ad89baa",
+          "size": 54785
+        },
+        {
+          "name": "epic-barbers-13.png",
+          "type": "image/png",
+          "url": "/media/dv/epic-barbers-13.png",
+          "id": "240e193dc6a15f233ec002f37a4a3070",
+          "size": 2588078
+        },
+        {
+          "name": "epic-barbers-14.png",
+          "type": "image/png",
+          "url": "/media/dv/epic-barbers-14.png",
+          "id": "0c59b980f8ac0b8e0b75254106ea1052",
+          "size": 2217294
+        },
+        {
+          "name": "epic-barbers-15.png",
+          "type": "image/png",
+          "url": "/media/dv/epic-barbers-15.png",
+          "id": "be9e2d5c36519c10641f2b51c220748c",
+          "size": 1571300
+        },
+        {
+          "name": "epic-barbers-16.png",
+          "type": "image/png",
+          "url": "/media/dv/epic-barbers-16.png",
+          "id": "dbf8a8ea108e025b5d87d7c2baf29c01",
+          "size": 19522
+        },
+        {
+          "name": "epic-barbers-17.png",
+          "type": "image/png",
+          "url": "/media/dv/epic-barbers-17.png",
+          "id": "5b941f20e0fb4cb3a6261661e2a1795d",
+          "size": 55246
+        },
+        {
+          "name": "epic-barbers-18.png",
+          "type": "image/png",
+          "url": "/media/dv/epic-barbers-18.png",
+          "id": "8f29f8206a8b7210e0513be25171a667",
+          "size": 52362
+        },
+        {
+          "name": "epic-barbers-19.png",
+          "type": "image/png",
+          "url": "/media/dv/epic-barbers-19.png",
+          "id": "3705532338438633296129a12d2a0cc3",
+          "size": 2447959
+        },
+        {
+          "name": "epic-barbers-20.png",
+          "type": "image/png",
+          "url": "/media/dv/epic-barbers-20.png",
+          "id": "f27d8a1f341d1c9d2dfa61c20913396c",
+          "size": 1171288
+        },
+        {
+          "name": "epic-barbers-21.png",
+          "type": "image/png",
+          "url": "/media/dv/epic-barbers-21.png",
+          "id": "3baec12d012dd903e55f70c3bfefd9d5",
+          "size": 1783737
+        },
+        {
+          "name": "epic-barbers-22.png",
+          "type": "image/png",
+          "url": "/media/dv/epic-barbers-22.png",
+          "id": "361a402db1d8745507277a0ec46957b7",
+          "size": 3013096
+        },
+        {
+          "name": "epic-barbers-23.png",
+          "type": "image/png",
+          "url": "/media/dv/epic-barbers-23.png",
+          "id": "41fa798f66cdde93ba784541e6197b12",
+          "size": 645011
+        },
+        {
+          "name": "epic-barbers-24.png",
+          "type": "image/png",
+          "url": "/media/dv/epic-barbers-24.png",
+          "id": "de8984e527597ccc1f241a4c59823d1d",
+          "size": 745052
+        }
+      ],
+      "description": "Epic Barbers is a visual identity for a barbershop, developed with the brand design studio Birne. The project also includes SAGA, a barber product line created as part of the Epic Barbers brand system. Both identities share the same visual language and color palette, while the color hierarchy is adjusted to clearly distinguish the barbershop from the product line. The connection between Epic Barbers and SAGA is further reinforced through the use of the eye symbol and various offline brand applications.",
+      "descriptions": {
+        "en": [
+          {
+            "type": "client",
+            "children": [
+              {
+                "text": "Client: Epic Barbers"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "children": [
+              {
+                "text": "Epic Barbers is a visual identity for a barbershop, developed with the brand design studio Birne. The project also includes SAGA, a barber product line created as part of the Epic Barbers brand system. Both identities share the same visual language and color palette, while the color hierarchy is adjusted to clearly distinguish the barbershop from the product line. The connection between Epic Barbers and SAGA is further reinforced through the use of the eye symbol and various offline brand applications."
+              }
+            ]
+          }
+        ],
+        "sk": [
+          {
+            "type": "client",
+            "children": [
+              {
+                "text": "Klient: Epic Barbers"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "children": [
+              {
+                "text": "Vizuálnu identitu holičstva Epic Barbers som vytvoril v spolupráci s dizajnérskym štúdiom Birne. Súčasťou projektu je aj SAGA, rad produktov pre barberov. Obe identity spája vizuálny jazyk a farebná paleta. Rozdielne zastúpenie farieb odlišuje holičstvo od produktového radu. Prepojenie značiek zvýrazňuje aj symbol oka a jeho použitie na tlačovinách a ďalších fyzických materiáloch."
+              }
+            ]
+          }
+        ]
+      },
+      "mediaLinks": {
+        "file:8eff7579196f02461d23825df7f7f596": 1,
+        "file:844540d17cf805b16800028544c19a71": 2,
+        "file:6d3b2186713755d2f2c40190628a2732": 3,
+        "file:a6c0bcdcd7a9000b3e688e3f7bd867e7": 4,
+        "file:cd2e91f74e4b28bd5852b8d76a3a2bea": 5,
+        "file:b7ed1dd1cd9dd6699ef6f869a67685ad": 6,
+        "file:7a7e58f7bf8da74e9ea4d47412e94cfa": 7,
+        "file:8aa2fae6b813485fced8109d1e660a5c": 8,
+        "file:ebb7453d587880893e5bc62a20ac84e8": 9,
+        "file:2754508b6b5f0656596e33d6c0c2f592": 10,
+        "file:6f57dd2430129aab6aea9acb36328df3": 11,
+        "file:bd3a6678febf98b3771068597ad89baa": 12,
+        "file:240e193dc6a15f233ec002f37a4a3070": 13,
+        "file:0c59b980f8ac0b8e0b75254106ea1052": 14,
+        "file:be9e2d5c36519c10641f2b51c220748c": 15,
+        "file:dbf8a8ea108e025b5d87d7c2baf29c01": 16,
+        "file:5b941f20e0fb4cb3a6261661e2a1795d": 17,
+        "file:8f29f8206a8b7210e0513be25171a667": 18,
+        "file:3705532338438633296129a12d2a0cc3": 19,
+        "file:f27d8a1f341d1c9d2dfa61c20913396c": 20,
+        "file:3baec12d012dd903e55f70c3bfefd9d5": 21,
+        "file:361a402db1d8745507277a0ec46957b7": 22,
+        "file:41fa798f66cdde93ba784541e6197b12": 23,
+        "file:de8984e527597ccc1f241a4c59823d1d": 24
+      }
+    }
+  ],
+  "media": {
+    "/media/dv/epic-barbers-11.png": {
+      "width": 1920,
+      "height": 1343,
+      "images": [
+        {
+          "width": 480,
+          "url": "/assets/dv/epic-barbers-11.png480.jpg"
+        },
+        {
+          "width": 960,
+          "url": "/assets/dv/epic-barbers-11.png960.jpg"
+        },
+        {
+          "width": 1920,
+          "url": "/media/dv/epic-barbers-11.png"
+        }
+      ]
+    },
+    "/media/dv/stable-labs-1.webp": {
+      "width": 1920,
+      "height": 1343,
+      "images": [
+        {
+          "width": 480,
+          "url": "/assets/dv/stable-labs-1.webp480.jpg"
+        },
+        {
+          "width": 960,
+          "url": "/assets/dv/stable-labs-1.webp960.jpg"
+        },
+        {
+          "width": 1920,
+          "url": "/media/dv/stable-labs-1.webp"
+        }
+      ]
+    },
+    "/media/dv/lava-stone-1.webp": {
+      "width": 1920,
+      "height": 1342,
+      "images": [
+        {
+          "width": 480,
+          "url": "/assets/dv/lava-stone-1.webp480.jpg"
+        },
+        {
+          "width": 960,
+          "url": "/assets/dv/lava-stone-1.webp960.jpg"
+        },
+        {
+          "width": 1920,
+          "url": "/media/dv/lava-stone-1.webp"
+        }
+      ]
+    },
+    "/media/dv/epic-barbers-10.png": {
+      "width": 1920,
+      "height": 1343,
+      "images": [
+        {
+          "width": 480,
+          "url": "/assets/dv/epic-barbers-10.png480.jpg"
+        },
+        {
+          "width": 960,
+          "url": "/assets/dv/epic-barbers-10.png960.jpg"
+        },
+        {
+          "width": 1920,
+          "url": "/media/dv/epic-barbers-10.png"
+        }
+      ]
+    },
+    "/media/dv/stable-labs-15.mp4": {
+      "width": 1624,
+      "height": 1136,
+      "images": [
+        {
+          "width": 960,
+          "url": "/assets/dv/stable-labs-15.mp4960.jpg"
+        }
+      ]
+    },
+    "/media/dv/8bites-9.webp": {
+      "width": 1920,
+      "height": 1343,
+      "images": [
+        {
+          "width": 480,
+          "url": "/assets/dv/8bites-9.webp480.jpg"
+        },
+        {
+          "width": 960,
+          "url": "/assets/dv/8bites-9.webp960.jpg"
+        },
+        {
+          "width": 1920,
+          "url": "/media/dv/8bites-9.webp"
+        }
+      ]
+    },
+    "/media/dv/8bites-15.webp": {
+      "width": 1920,
+      "height": 1343,
+      "images": [
+        {
+          "width": 480,
+          "url": "/assets/dv/8bites-15.webp480.jpg"
+        },
+        {
+          "width": 960,
+          "url": "/assets/dv/8bites-15.webp960.jpg"
+        },
+        {
+          "width": 1920,
+          "url": "/media/dv/8bites-15.webp"
+        }
+      ]
+    },
+    "/media/dv/jay-macbook.mp4": {
+      "width": 1200,
+      "height": 1500,
+      "images": [
+        {
+          "width": 960,
+          "url": "/assets/dv/jay-macbook.mp4960.jpg"
+        }
+      ]
+    },
+    "/media/dv/epic-barbers-12.png": {
+      "width": 1920,
+      "height": 1343,
+      "images": [
+        {
+          "width": 480,
+          "url": "/assets/dv/epic-barbers-12.png480.jpg"
+        },
+        {
+          "width": 960,
+          "url": "/assets/dv/epic-barbers-12.png960.jpg"
+        },
+        {
+          "width": 1920,
+          "url": "/media/dv/epic-barbers-12.png"
+        }
+      ]
+    },
+    "/media/dv/stable-labs-17.mp4": {
+      "width": 1624,
+      "height": 1136,
+      "images": [
+        {
+          "width": 960,
+          "url": "/assets/dv/stable-labs-17.mp4960.jpg"
+        }
+      ]
+    },
+    "/media/dv/lava-stone-13.webp": {
+      "width": 1920,
+      "height": 1279,
+      "images": [
+        {
+          "width": 480,
+          "url": "/assets/dv/lava-stone-13.webp480.jpg"
+        },
+        {
+          "width": 960,
+          "url": "/assets/dv/lava-stone-13.webp960.jpg"
+        },
+        {
+          "width": 1920,
+          "url": "/media/dv/lava-stone-13.webp"
+        }
+      ]
+    },
+    "/media/dv/8bites-5.webp": {
+      "width": 1920,
+      "height": 1343,
+      "images": [
+        {
+          "width": 480,
+          "url": "/assets/dv/8bites-5.webp480.jpg"
+        },
+        {
+          "width": 960,
+          "url": "/assets/dv/8bites-5.webp960.jpg"
+        },
+        {
+          "width": 1920,
+          "url": "/media/dv/8bites-5.webp"
+        }
+      ]
+    },
+    "/media/dv/epic-barbers-13.png": {
+      "width": 1920,
+      "height": 1343,
+      "images": [
+        {
+          "width": 480,
+          "url": "/assets/dv/epic-barbers-13.png480.jpg"
+        },
+        {
+          "width": 960,
+          "url": "/assets/dv/epic-barbers-13.png960.jpg"
+        },
+        {
+          "width": 1920,
+          "url": "/media/dv/epic-barbers-13.png"
+        }
+      ]
+    },
+    "/media/dv/epic-barbers-17.png": {
+      "width": 1920,
+      "height": 1343,
+      "images": [
+        {
+          "width": 480,
+          "url": "/assets/dv/epic-barbers-17.png480.jpg"
+        },
+        {
+          "width": 960,
+          "url": "/assets/dv/epic-barbers-17.png960.jpg"
+        },
+        {
+          "width": 1920,
+          "url": "/media/dv/epic-barbers-17.png"
+        }
+      ]
+    },
+    "/media/dv/stable-labs-12.mp4": {
+      "width": 1624,
+      "height": 1136,
+      "images": [
+        {
+          "width": 960,
+          "url": "/assets/dv/stable-labs-12.mp4960.jpg"
+        }
+      ]
+    },
+    "/media/dv/lava-stone-12.webp": {
+      "width": 1920,
+      "height": 1279,
+      "images": [
+        {
+          "width": 480,
+          "url": "/assets/dv/lava-stone-12.webp480.jpg"
+        },
+        {
+          "width": 960,
+          "url": "/assets/dv/lava-stone-12.webp960.jpg"
+        },
+        {
+          "width": 1920,
+          "url": "/media/dv/lava-stone-12.webp"
+        }
+      ]
+    },
+    "/media/dv/stable-labs-13.mp4": {
+      "width": 1624,
+      "height": 1136,
+      "images": [
+        {
+          "width": 960,
+          "url": "/assets/dv/stable-labs-13.mp4960.jpg"
+        }
+      ]
+    },
+    "/media/dv/norriv-video.mp4": {
+      "width": 1624,
+      "height": 1136,
+      "images": [
+        {
+          "width": 960,
+          "url": "/assets/dv/norriv-video.mp4960.jpg"
+        }
+      ]
+    },
+    "/media/dv/velox.jpg": {
+      "width": 1920,
+      "height": 1280,
+      "images": [
+        {
+          "width": 480,
+          "url": "/assets/dv/velox.jpg480.jpg"
+        },
+        {
+          "width": 960,
+          "url": "/assets/dv/velox.jpg960.jpg"
+        },
+        {
+          "width": 1920,
+          "url": "/media/dv/velox.jpg"
+        }
+      ]
+    },
+    "/media/dv/epic-barbers-16.png": {
+      "width": 1920,
+      "height": 1343,
+      "images": [
+        {
+          "width": 480,
+          "url": "/assets/dv/epic-barbers-16.png480.jpg"
+        },
+        {
+          "width": 960,
+          "url": "/assets/dv/epic-barbers-16.png960.jpg"
+        },
+        {
+          "width": 1920,
+          "url": "/media/dv/epic-barbers-16.png"
+        }
+      ]
+    },
+    "/media/dv/8bites-14.webp": {
+      "width": 1920,
+      "height": 1439,
+      "images": [
+        {
+          "width": 480,
+          "url": "/assets/dv/8bites-14.webp480.jpg"
+        },
+        {
+          "width": 960,
+          "url": "/assets/dv/8bites-14.webp960.jpg"
+        },
+        {
+          "width": 1920,
+          "url": "/media/dv/8bites-14.webp"
+        }
+      ]
+    },
+    "/media/dv/stable-labs-18.webp": {
+      "width": 1920,
+      "height": 1343,
+      "images": [
+        {
+          "width": 480,
+          "url": "/assets/dv/stable-labs-18.webp480.jpg"
+        },
+        {
+          "width": 960,
+          "url": "/assets/dv/stable-labs-18.webp960.jpg"
+        },
+        {
+          "width": 1920,
+          "url": "/media/dv/stable-labs-18.webp"
+        }
+      ]
+    },
+    "/media/dv/epic-barbers-8.png": {
+      "width": 1920,
+      "height": 1343,
+      "images": [
+        {
+          "width": 480,
+          "url": "/assets/dv/epic-barbers-8.png480.jpg"
+        },
+        {
+          "width": 960,
+          "url": "/assets/dv/epic-barbers-8.png960.jpg"
+        },
+        {
+          "width": 1920,
+          "url": "/media/dv/epic-barbers-8.png"
+        }
+      ]
+    },
+    "/media/dv/norriv-video-2.mp4": {
+      "width": 1624,
+      "height": 1136,
+      "images": [
+        {
+          "width": 960,
+          "url": "/assets/dv/norriv-video-2.mp4960.jpg"
+        }
+      ]
+    },
+    "/media/dv/epic-barbers-14.png": {
+      "width": 1920,
+      "height": 1343,
+      "images": [
+        {
+          "width": 480,
+          "url": "/assets/dv/epic-barbers-14.png480.jpg"
+        },
+        {
+          "width": 960,
+          "url": "/assets/dv/epic-barbers-14.png960.jpg"
+        },
+        {
+          "width": 1920,
+          "url": "/media/dv/epic-barbers-14.png"
+        }
+      ]
+    },
+    "/media/dv/epic-barbers-9.png": {
+      "width": 1920,
+      "height": 1343,
+      "images": [
+        {
+          "width": 480,
+          "url": "/assets/dv/epic-barbers-9.png480.jpg"
+        },
+        {
+          "width": 960,
+          "url": "/assets/dv/epic-barbers-9.png960.jpg"
+        },
+        {
+          "width": 1920,
+          "url": "/media/dv/epic-barbers-9.png"
+        }
+      ]
+    },
+    "/media/dv/epic-barbers-15.png": {
+      "width": 1920,
+      "height": 1343,
+      "images": [
+        {
+          "width": 480,
+          "url": "/assets/dv/epic-barbers-15.png480.jpg"
+        },
+        {
+          "width": 960,
+          "url": "/assets/dv/epic-barbers-15.png960.jpg"
+        },
+        {
+          "width": 1920,
+          "url": "/media/dv/epic-barbers-15.png"
+        }
+      ]
+    },
+    "/media/dv/stable-labs-14.webp": {
+      "width": 1920,
+      "height": 1343,
+      "images": [
+        {
+          "width": 480,
+          "url": "/assets/dv/stable-labs-14.webp480.jpg"
+        },
+        {
+          "width": 960,
+          "url": "/assets/dv/stable-labs-14.webp960.jpg"
+        },
+        {
+          "width": 1920,
+          "url": "/media/dv/stable-labs-14.webp"
+        }
+      ]
+    },
+    "/media/dv/8bites-13.webp": {
+      "width": 1920,
+      "height": 1080,
+      "images": [
+        {
+          "width": 480,
+          "url": "/assets/dv/8bites-13.webp480.jpg"
+        },
+        {
+          "width": 960,
+          "url": "/assets/dv/8bites-13.webp960.jpg"
+        },
+        {
+          "width": 1920,
+          "url": "/media/dv/8bites-13.webp"
+        }
+      ]
+    },
+    "/media/dv/aurean-journeys-4.png": {
+      "width": 1920,
+      "height": 1343,
+      "images": [
+        {
+          "width": 480,
+          "url": "/assets/dv/aurean-journeys-4.png480.jpg"
+        },
+        {
+          "width": 960,
+          "url": "/assets/dv/aurean-journeys-4.png960.jpg"
+        },
+        {
+          "width": 1920,
+          "url": "/media/dv/aurean-journeys-4.png"
+        }
+      ]
+    },
+    "/media/dv/ethereum-bratislava.jpg": {
+      "width": 1920,
+      "height": 1059,
+      "images": [
+        {
+          "width": 480,
+          "url": "/assets/dv/ethereum-bratislava.jpg480.jpg"
+        },
+        {
+          "width": 960,
+          "url": "/assets/dv/ethereum-bratislava.jpg960.jpg"
+        },
+        {
+          "width": 1920,
+          "url": "/media/dv/ethereum-bratislava.jpg"
+        }
+      ]
+    },
+    "/media/dv/lava-stone-15.webp": {
+      "width": 1920,
+      "height": 1279,
+      "images": [
+        {
+          "width": 480,
+          "url": "/assets/dv/lava-stone-15.webp480.jpg"
+        },
+        {
+          "width": 960,
+          "url": "/assets/dv/lava-stone-15.webp960.jpg"
+        },
+        {
+          "width": 1920,
+          "url": "/media/dv/lava-stone-15.webp"
+        }
+      ]
+    },
+    "/media/dv/8bites-3.webp": {
+      "width": 1920,
+      "height": 1343,
+      "images": [
+        {
+          "width": 480,
+          "url": "/assets/dv/8bites-3.webp480.jpg"
+        },
+        {
+          "width": 960,
+          "url": "/assets/dv/8bites-3.webp960.jpg"
+        },
+        {
+          "width": 1920,
+          "url": "/media/dv/8bites-3.webp"
+        }
+      ]
+    },
+    "/media/dv/lava-stone-7.webp": {
+      "width": 1920,
+      "height": 1343,
+      "images": [
+        {
+          "width": 480,
+          "url": "/assets/dv/lava-stone-7.webp480.jpg"
+        },
+        {
+          "width": 960,
+          "url": "/assets/dv/lava-stone-7.webp960.jpg"
+        },
+        {
+          "width": 1920,
+          "url": "/media/dv/lava-stone-7.webp"
+        }
+      ]
+    },
+    "/media/dv/stable-labs-7.webp": {
+      "width": 1920,
+      "height": 1343,
+      "images": [
+        {
+          "width": 480,
+          "url": "/assets/dv/stable-labs-7.webp480.jpg"
+        },
+        {
+          "width": 960,
+          "url": "/assets/dv/stable-labs-7.webp960.jpg"
+        },
+        {
+          "width": 1920,
+          "url": "/media/dv/stable-labs-7.webp"
+        }
+      ]
+    },
+    "/media/dv/8bites-cover.jpeg": {
+      "width": 1920,
+      "height": 1278,
+      "images": [
+        {
+          "width": 480,
+          "url": "/assets/dv/8bites-cover.jpeg480.jpg"
+        },
+        {
+          "width": 960,
+          "url": "/assets/dv/8bites-cover.jpeg960.jpg"
+        },
+        {
+          "width": 1920,
+          "url": "/media/dv/8bites-cover.jpeg"
+        }
+      ]
+    },
+    "/media/dv/fridhaim-motion.mp4": {
+      "width": 1260,
+      "height": 882,
+      "images": [
+        {
+          "width": 960,
+          "url": "/assets/dv/fridhaim-motion.mp4960.jpg"
+        }
+      ]
+    },
+    "/media/dv/stable-labs.jpg": {
+      "width": 1920,
+      "height": 1343,
+      "images": [
+        {
+          "width": 480,
+          "url": "/assets/dv/stable-labs.jpg480.jpg"
+        },
+        {
+          "width": 960,
+          "url": "/assets/dv/stable-labs.jpg960.jpg"
+        },
+        {
+          "width": 1920,
+          "url": "/media/dv/stable-labs.jpg"
+        }
+      ]
+    },
+    "/media/dv/aurean-journeys-3.png": {
+      "width": 1920,
+      "height": 1343,
+      "images": [
+        {
+          "width": 480,
+          "url": "/assets/dv/aurean-journeys-3.png480.jpg"
+        },
+        {
+          "width": 960,
+          "url": "/assets/dv/aurean-journeys-3.png960.jpg"
+        },
+        {
+          "width": 1920,
+          "url": "/media/dv/aurean-journeys-3.png"
+        }
+      ]
+    },
+    "/media/dv/8bites-2.mp4": {
+      "width": 1624,
+      "height": 1136,
+      "images": [
+        {
+          "width": 960,
+          "url": "/assets/dv/8bites-2.mp4960.jpg"
+        }
+      ]
+    },
+    "/media/dv/lava-stone-6.webp": {
+      "width": 1920,
+      "height": 1343,
+      "images": [
+        {
+          "width": 480,
+          "url": "/assets/dv/lava-stone-6.webp480.jpg"
+        },
+        {
+          "width": 960,
+          "url": "/assets/dv/lava-stone-6.webp960.jpg"
+        },
+        {
+          "width": 1920,
+          "url": "/media/dv/lava-stone-6.webp"
+        }
+      ]
+    },
+    "/media/dv/fridhaim-intro.mp4": {
+      "width": 1260,
+      "height": 882,
+      "images": [
+        {
+          "width": 960,
+          "url": "/assets/dv/fridhaim-intro.mp4960.jpg"
+        }
+      ]
+    },
+    "/media/dv/stable-labs-6.webp": {
+      "width": 1920,
+      "height": 1343,
+      "images": [
+        {
+          "width": 480,
+          "url": "/assets/dv/stable-labs-6.webp480.jpg"
+        },
+        {
+          "width": 960,
+          "url": "/assets/dv/stable-labs-6.webp960.jpg"
+        },
+        {
+          "width": 1920,
+          "url": "/media/dv/stable-labs-6.webp"
+        }
+      ]
+    },
+    "/media/dv/fridhaim-cover.jpg": {
+      "width": 1260,
+      "height": 882,
+      "images": [
+        {
+          "width": 480,
+          "url": "/assets/dv/fridhaim-cover.jpg480.jpg"
+        },
+        {
+          "width": 960,
+          "url": "/assets/dv/fridhaim-cover.jpg960.jpg"
+        },
+        {
+          "width": 1260,
+          "url": "/media/dv/fridhaim-cover.jpg"
+        }
+      ]
+    },
+    "/media/dv/lava-stone-14.webp": {
+      "width": 1920,
+      "height": 1279,
+      "images": [
+        {
+          "width": 480,
+          "url": "/assets/dv/lava-stone-14.webp480.jpg"
+        },
+        {
+          "width": 960,
+          "url": "/assets/dv/lava-stone-14.webp960.jpg"
+        },
+        {
+          "width": 1920,
+          "url": "/media/dv/lava-stone-14.webp"
+        }
+      ]
+    },
+    "/media/dv/8bites-1.webp": {
+      "width": 1920,
+      "height": 1343,
+      "images": [
+        {
+          "width": 480,
+          "url": "/assets/dv/8bites-1.webp480.jpg"
+        },
+        {
+          "width": 960,
+          "url": "/assets/dv/8bites-1.webp960.jpg"
+        },
+        {
+          "width": 1920,
+          "url": "/media/dv/8bites-1.webp"
+        }
+      ]
+    },
+    "/media/dv/norriv-4.png": {
+      "width": 1920,
+      "height": 1343,
+      "images": [
+        {
+          "width": 480,
+          "url": "/assets/dv/norriv-4.png480.jpg"
+        },
+        {
+          "width": 960,
+          "url": "/assets/dv/norriv-4.png960.jpg"
+        },
+        {
+          "width": 1920,
+          "url": "/media/dv/norriv-4.png"
+        }
+      ]
+    },
+    "/media/dv/ethereum-bratislava-2.mp4": {
+      "width": 1624,
+      "height": 1136,
+      "images": [
+        {
+          "width": 960,
+          "url": "/assets/dv/ethereum-bratislava-2.mp4960.jpg"
+        }
+      ]
+    },
+    "/media/dv/stable-labs-9.webp": {
+      "width": 1920,
+      "height": 1343,
+      "images": [
+        {
+          "width": 480,
+          "url": "/assets/dv/stable-labs-9.webp480.jpg"
+        },
+        {
+          "width": 960,
+          "url": "/assets/dv/stable-labs-9.webp960.jpg"
+        },
+        {
+          "width": 1920,
+          "url": "/media/dv/stable-labs-9.webp"
+        }
+      ]
+    },
+    "/media/dv/ethereum-bratislava-3.mp4": {
+      "width": 1624,
+      "height": 1136,
+      "images": [
+        {
+          "width": 960,
+          "url": "/assets/dv/ethereum-bratislava-3.mp4960.jpg"
+        }
+      ]
+    },
+    "/media/dv/alfred-three-iphone-mockup-v3.png": {
+      "width": 1280,
+      "height": 720,
+      "images": [
+        {
+          "width": 480,
+          "url": "/assets/dv/alfred-three-iphone-mockup-v3.png480.jpg"
+        },
+        {
+          "width": 960,
+          "url": "/assets/dv/alfred-three-iphone-mockup-v3.png960.jpg"
+        },
+        {
+          "width": 1280,
+          "url": "/media/dv/alfred-three-iphone-mockup-v3.png"
+        }
+      ]
+    },
+    "/media/dv/lava-stone-9.webp": {
+      "width": 1920,
+      "height": 1279,
+      "images": [
+        {
+          "width": 480,
+          "url": "/assets/dv/lava-stone-9.webp480.jpg"
+        },
+        {
+          "width": 960,
+          "url": "/assets/dv/lava-stone-9.webp960.jpg"
+        },
+        {
+          "width": 1920,
+          "url": "/media/dv/lava-stone-9.webp"
+        }
+      ]
+    },
+    "/media/dv/jay-massage.mp4": {
+      "width": 1260,
+      "height": 882,
+      "images": [
+        {
+          "width": 960,
+          "url": "/assets/dv/jay-massage.mp4960.jpg"
+        }
+      ]
+    },
+    "/media/dv/aurean-journeys-4.mp4": {
+      "width": 1624,
+      "height": 1136,
+      "images": [
+        {
+          "width": 960,
+          "url": "/assets/dv/aurean-journeys-4.mp4960.jpg"
+        }
+      ]
+    },
+    "/media/dv/8bites-11.webp": {
+      "width": 1920,
+      "height": 1439,
+      "images": [
+        {
+          "width": 480,
+          "url": "/assets/dv/8bites-11.webp480.jpg"
+        },
+        {
+          "width": 960,
+          "url": "/assets/dv/8bites-11.webp960.jpg"
+        },
+        {
+          "width": 1920,
+          "url": "/media/dv/8bites-11.webp"
+        }
+      ]
+    },
+    "/media/dv/ethereum-bratislava-1.mp4": {
+      "width": 1624,
+      "height": 1136,
+      "images": [
+        {
+          "width": 960,
+          "url": "/assets/dv/ethereum-bratislava-1.mp4960.jpg"
+        }
+      ]
+    },
+    "/media/dv/stable-labs-5.webp": {
+      "width": 1920,
+      "height": 1343,
+      "images": [
+        {
+          "width": 480,
+          "url": "/assets/dv/stable-labs-5.webp480.jpg"
+        },
+        {
+          "width": 960,
+          "url": "/assets/dv/stable-labs-5.webp960.jpg"
+        },
+        {
+          "width": 1920,
+          "url": "/media/dv/stable-labs-5.webp"
+        }
+      ]
+    },
+    "/media/dv/lava-stone-5.webp": {
+      "width": 1920,
+      "height": 1343,
+      "images": [
+        {
+          "width": 480,
+          "url": "/assets/dv/lava-stone-5.webp480.jpg"
+        },
+        {
+          "width": 960,
+          "url": "/assets/dv/lava-stone-5.webp960.jpg"
+        },
+        {
+          "width": 1920,
+          "url": "/media/dv/lava-stone-5.webp"
+        }
+      ]
+    },
+    "/media/dv/stable-labs-11.webp": {
+      "width": 1920,
+      "height": 1343,
+      "images": [
+        {
+          "width": 480,
+          "url": "/assets/dv/stable-labs-11.webp480.jpg"
+        },
+        {
+          "width": 960,
+          "url": "/assets/dv/stable-labs-11.webp960.jpg"
+        },
+        {
+          "width": 1920,
+          "url": "/media/dv/stable-labs-11.webp"
+        }
+      ]
+    },
+    "/media/dv/villa-poton-2.mp4": {
+      "width": 1624,
+      "height": 1136,
+      "images": [
+        {
+          "width": 960,
+          "url": "/assets/dv/villa-poton-2.mp4960.jpg"
+        }
+      ],
+      "video": {
+        "gallery": {
+          "url": "/assets/dv/villa-poton-2-gallery.mp4"
+        }
+      }
+    },
+    "/media/dv/stable-labs-10.webp": {
+      "width": 1920,
+      "height": 1343,
+      "images": [
+        {
+          "width": 480,
+          "url": "/assets/dv/stable-labs-10.webp480.jpg"
+        },
+        {
+          "width": 960,
+          "url": "/assets/dv/stable-labs-10.webp960.jpg"
+        },
+        {
+          "width": 1920,
+          "url": "/media/dv/stable-labs-10.webp"
+        }
+      ]
+    },
+    "/media/dv/jay-services.mp4": {
+      "width": 1260,
+      "height": 882,
+      "images": [
+        {
+          "width": 960,
+          "url": "/assets/dv/jay-services.mp4960.jpg"
+        }
+      ]
+    },
+    "/media/dv/lava-stone-4.webp": {
+      "width": 1920,
+      "height": 1343,
+      "images": [
+        {
+          "width": 480,
+          "url": "/assets/dv/lava-stone-4.webp480.jpg"
+        },
+        {
+          "width": 960,
+          "url": "/assets/dv/lava-stone-4.webp960.jpg"
+        },
+        {
+          "width": 1920,
+          "url": "/media/dv/lava-stone-4.webp"
+        }
+      ]
+    },
+    "/media/dv/8bites-12.mp4": {
+      "width": 1624,
+      "height": 1136,
+      "images": [
+        {
+          "width": 960,
+          "url": "/assets/dv/8bites-12.mp4960.jpg"
+        }
+      ]
+    },
+    "/media/dv/stable-labs-3.mp4": {
+      "width": 1624,
+      "height": 1136,
+      "images": [
+        {
+          "width": 960,
+          "url": "/assets/dv/stable-labs-3.mp4960.jpg"
+        }
+      ]
+    },
+    "/media/dv/ethereum-bratislava-4.mp4": {
+      "width": 1624,
+      "height": 1136,
+      "images": [
+        {
+          "width": 960,
+          "url": "/assets/dv/ethereum-bratislava-4.mp4960.jpg"
+        }
+      ]
+    },
+    "/media/dv/stable-labs-4.webp": {
+      "width": 1920,
+      "height": 1343,
+      "images": [
+        {
+          "width": 480,
+          "url": "/assets/dv/stable-labs-4.webp480.jpg"
+        },
+        {
+          "width": 960,
+          "url": "/assets/dv/stable-labs-4.webp960.jpg"
+        },
+        {
+          "width": 1920,
+          "url": "/media/dv/stable-labs-4.webp"
+        }
+      ]
+    },
+    "/media/dv/alfred-iphone-screen-mockup-v3.png": {
+      "width": 1280,
+      "height": 720,
+      "images": [
+        {
+          "width": 480,
+          "url": "/assets/dv/alfred-iphone-screen-mockup-v3.png480.jpg"
+        },
+        {
+          "width": 960,
+          "url": "/assets/dv/alfred-iphone-screen-mockup-v3.png960.jpg"
+        },
+        {
+          "width": 1280,
+          "url": "/media/dv/alfred-iphone-screen-mockup-v3.png"
+        }
+      ]
+    },
+    "/media/dv/ethereum-bratislava-5.mp4": {
+      "width": 1624,
+      "height": 1136,
+      "images": [
+        {
+          "width": 960,
+          "url": "/assets/dv/ethereum-bratislava-5.mp4960.jpg"
+        }
+      ]
+    },
+    "/media/dv/8bites-10.webp": {
+      "width": 1920,
+      "height": 1278,
+      "images": [
+        {
+          "width": 480,
+          "url": "/assets/dv/8bites-10.webp480.jpg"
+        },
+        {
+          "width": 960,
+          "url": "/assets/dv/8bites-10.webp960.jpg"
+        },
+        {
+          "width": 1920,
+          "url": "/media/dv/8bites-10.webp"
+        }
+      ]
+    },
+    "/media/dv/alfred-app-icon-mockup-v3.png": {
+      "width": 1280,
+      "height": 720,
+      "images": [
+        {
+          "width": 480,
+          "url": "/assets/dv/alfred-app-icon-mockup-v3.png480.jpg"
+        },
+        {
+          "width": 960,
+          "url": "/assets/dv/alfred-app-icon-mockup-v3.png960.jpg"
+        },
+        {
+          "width": 1280,
+          "url": "/media/dv/alfred-app-icon-mockup-v3.png"
+        }
+      ]
+    },
+    "/media/dv/lava-stone-8.webp": {
+      "width": 1920,
+      "height": 1279,
+      "images": [
+        {
+          "width": 480,
+          "url": "/assets/dv/lava-stone-8.webp480.jpg"
+        },
+        {
+          "width": 960,
+          "url": "/assets/dv/lava-stone-8.webp960.jpg"
+        },
+        {
+          "width": 1920,
+          "url": "/media/dv/lava-stone-8.webp"
+        }
+      ]
+    },
+    "/media/dv/norriv-1.png": {
+      "width": 1254,
+      "height": 940,
+      "images": [
+        {
+          "width": 480,
+          "url": "/assets/dv/norriv-1.png480.jpg"
+        },
+        {
+          "width": 960,
+          "url": "/assets/dv/norriv-1.png960.jpg"
+        },
+        {
+          "width": 1254,
+          "url": "/media/dv/norriv-1.png"
+        }
+      ]
+    },
+    "/media/dv/stable-labs-8.webp": {
+      "width": 1920,
+      "height": 1343,
+      "images": [
+        {
+          "width": 480,
+          "url": "/assets/dv/stable-labs-8.webp480.jpg"
+        },
+        {
+          "width": 960,
+          "url": "/assets/dv/stable-labs-8.webp960.jpg"
+        },
+        {
+          "width": 1920,
+          "url": "/media/dv/stable-labs-8.webp"
+        }
+      ]
+    },
+    "/media/dv/8bites-8.mp4": {
+      "width": 1624,
+      "height": 1136,
+      "images": [
+        {
+          "width": 960,
+          "url": "/assets/dv/8bites-8.mp4960.jpg"
+        }
+      ]
+    },
+    "/media/dv/ethereum-bratislava-6.mp4": {
+      "width": 1624,
+      "height": 1136,
+      "images": [
+        {
+          "width": 960,
+          "url": "/assets/dv/ethereum-bratislava-6.mp4960.jpg"
+        }
+      ]
+    },
+    "/media/dv/alfred-editorial-screen-grid-v3.png": {
+      "width": 1280,
+      "height": 720,
+      "images": [
+        {
+          "width": 480,
+          "url": "/assets/dv/alfred-editorial-screen-grid-v3.png480.jpg"
+        },
+        {
+          "width": 960,
+          "url": "/assets/dv/alfred-editorial-screen-grid-v3.png960.jpg"
+        },
+        {
+          "width": 1280,
+          "url": "/media/dv/alfred-editorial-screen-grid-v3.png"
+        }
+      ]
+    },
+    "/media/dv/epic-barbers-4.png": {
+      "width": 1920,
+      "height": 1343,
+      "images": [
+        {
+          "width": 480,
+          "url": "/assets/dv/epic-barbers-4.png480.jpg"
+        },
+        {
+          "width": 960,
+          "url": "/assets/dv/epic-barbers-4.png960.jpg"
+        },
+        {
+          "width": 1920,
+          "url": "/media/dv/epic-barbers-4.png"
+        }
+      ]
+    },
+    "/media/dv/epic-barbers-18.png": {
+      "width": 1920,
+      "height": 1343,
+      "images": [
+        {
+          "width": 480,
+          "url": "/assets/dv/epic-barbers-18.png480.jpg"
+        },
+        {
+          "width": 960,
+          "url": "/assets/dv/epic-barbers-18.png960.jpg"
+        },
+        {
+          "width": 1920,
+          "url": "/media/dv/epic-barbers-18.png"
+        }
+      ]
+    },
+    "/media/dv/epic-barbers-24.png": {
+      "width": 1920,
+      "height": 1343,
+      "images": [
+        {
+          "width": 480,
+          "url": "/assets/dv/epic-barbers-24.png480.jpg"
+        },
+        {
+          "width": 960,
+          "url": "/assets/dv/epic-barbers-24.png960.jpg"
+        },
+        {
+          "width": 1920,
+          "url": "/media/dv/epic-barbers-24.png"
+        }
+      ]
+    },
+    "/media/dv/lava-stone-3.webp": {
+      "width": 1920,
+      "height": 1343,
+      "images": [
+        {
+          "width": 480,
+          "url": "/assets/dv/lava-stone-3.webp480.jpg"
+        },
+        {
+          "width": 960,
+          "url": "/assets/dv/lava-stone-3.webp960.jpg"
+        },
+        {
+          "width": 1920,
+          "url": "/media/dv/lava-stone-3.webp"
+        }
+      ]
+    },
+    "/media/dv/epic-barbers-5.png": {
+      "width": 1920,
+      "height": 1343,
+      "images": [
+        {
+          "width": 480,
+          "url": "/assets/dv/epic-barbers-5.png480.jpg"
+        },
+        {
+          "width": 960,
+          "url": "/assets/dv/epic-barbers-5.png960.jpg"
+        },
+        {
+          "width": 1920,
+          "url": "/media/dv/epic-barbers-5.png"
+        }
+      ]
+    },
+    "/media/dv/epic-barbers-19.png": {
+      "width": 1920,
+      "height": 1343,
+      "images": [
+        {
+          "width": 480,
+          "url": "/assets/dv/epic-barbers-19.png480.jpg"
+        },
+        {
+          "width": 960,
+          "url": "/assets/dv/epic-barbers-19.png960.jpg"
+        },
+        {
+          "width": 1920,
+          "url": "/media/dv/epic-barbers-19.png"
+        }
+      ]
+    },
+    "/media/dv/epic-barbers-7.png": {
+      "width": 1920,
+      "height": 1343,
+      "images": [
+        {
+          "width": 480,
+          "url": "/assets/dv/epic-barbers-7.png480.jpg"
+        },
+        {
+          "width": 960,
+          "url": "/assets/dv/epic-barbers-7.png960.jpg"
+        },
+        {
+          "width": 1920,
+          "url": "/media/dv/epic-barbers-7.png"
+        }
+      ]
+    },
+    "/media/dv/alfred-iphone-screen-mockup-with-copy-v4.png": {
+      "width": 1625,
+      "height": 1137,
+      "images": [
+        {
+          "width": 480,
+          "url": "/assets/dv/alfred-iphone-screen-mockup-with-copy-v4.png480.jpg"
+        },
+        {
+          "width": 960,
+          "url": "/assets/dv/alfred-iphone-screen-mockup-with-copy-v4.png960.jpg"
+        },
+        {
+          "width": 1625,
+          "url": "/media/dv/alfred-iphone-screen-mockup-with-copy-v4.png"
+        }
+      ]
+    },
+    "/media/dv/aurean-journeys.mp4": {
+      "width": 1624,
+      "height": 1136,
+      "images": [
+        {
+          "width": 960,
+          "url": "/assets/dv/aurean-journeys.mp4960.jpg"
+        }
+      ],
+      "video": {
+        "gallery": {
+          "url": "/assets/dv/aurean-journeys-gallery.mp4"
+        }
+      }
+    },
+    "/media/dv/8bites-7.webp": {
+      "width": 1920,
+      "height": 1343,
+      "images": [
+        {
+          "width": 480,
+          "url": "/assets/dv/8bites-7.webp480.jpg"
+        },
+        {
+          "width": 960,
+          "url": "/assets/dv/8bites-7.webp960.jpg"
+        },
+        {
+          "width": 1920,
+          "url": "/media/dv/8bites-7.webp"
+        }
+      ]
+    },
+    "/media/dv/epic-barbers-6.png": {
+      "width": 1920,
+      "height": 1343,
+      "images": [
+        {
+          "width": 480,
+          "url": "/assets/dv/epic-barbers-6.png480.jpg"
+        },
+        {
+          "width": 960,
+          "url": "/assets/dv/epic-barbers-6.png960.jpg"
+        },
+        {
+          "width": 1920,
+          "url": "/media/dv/epic-barbers-6.png"
+        }
+      ]
+    },
+    "/media/dv/lava-stone-11.webp": {
+      "width": 1920,
+      "height": 1279,
+      "images": [
+        {
+          "width": 480,
+          "url": "/assets/dv/lava-stone-11.webp480.jpg"
+        },
+        {
+          "width": 960,
+          "url": "/assets/dv/lava-stone-11.webp960.jpg"
+        },
+        {
+          "width": 1920,
+          "url": "/media/dv/lava-stone-11.webp"
+        }
+      ]
+    },
+    "/media/dv/villa-poton.jpg": {
+      "width": 1600,
+      "height": 1120,
+      "images": [
+        {
+          "width": 480,
+          "url": "/assets/dv/villa-poton.jpg480.jpg"
+        },
+        {
+          "width": 960,
+          "url": "/assets/dv/villa-poton.jpg960.jpg"
+        },
+        {
+          "width": 1600,
+          "url": "/media/dv/villa-poton.jpg"
+        }
+      ]
+    },
+    "/media/dv/velox-video.mp4": {
+      "width": 1624,
+      "height": 1136,
+      "images": [
+        {
+          "width": 960,
+          "url": "/assets/dv/velox-video.mp4960.jpg"
+        }
+      ]
+    },
+    "/media/dv/8bites-17.webp": {
+      "width": 1920,
+      "height": 1343,
+      "images": [
+        {
+          "width": 480,
+          "url": "/assets/dv/8bites-17.webp480.jpg"
+        },
+        {
+          "width": 960,
+          "url": "/assets/dv/8bites-17.webp960.jpg"
+        },
+        {
+          "width": 1920,
+          "url": "/media/dv/8bites-17.webp"
+        }
+      ]
+    },
+    "/media/dv/8bites-16.webp": {
+      "width": 1920,
+      "height": 1343,
+      "images": [
+        {
+          "width": 480,
+          "url": "/assets/dv/8bites-16.webp480.jpg"
+        },
+        {
+          "width": 960,
+          "url": "/assets/dv/8bites-16.webp960.jpg"
+        },
+        {
+          "width": 1920,
+          "url": "/media/dv/8bites-16.webp"
+        }
+      ]
+    },
+    "/media/dv/epic-barbers-22.png": {
+      "width": 1732,
+      "height": 1211,
+      "images": [
+        {
+          "width": 480,
+          "url": "/assets/dv/epic-barbers-22.png480.jpg"
+        },
+        {
+          "width": 960,
+          "url": "/assets/dv/epic-barbers-22.png960.jpg"
+        },
+        {
+          "width": 1732,
+          "url": "/media/dv/epic-barbers-22.png"
+        }
+      ]
+    },
+    "/media/dv/epic-barbers-2.png": {
+      "width": 1920,
+      "height": 1343,
+      "images": [
+        {
+          "width": 480,
+          "url": "/assets/dv/epic-barbers-2.png480.jpg"
+        },
+        {
+          "width": 960,
+          "url": "/assets/dv/epic-barbers-2.png960.jpg"
+        },
+        {
+          "width": 1920,
+          "url": "/media/dv/epic-barbers-2.png"
+        }
+      ]
+    },
+    "/media/dv/lava-stone-10.webp": {
+      "width": 1920,
+      "height": 1279,
+      "images": [
+        {
+          "width": 480,
+          "url": "/assets/dv/lava-stone-10.webp480.jpg"
+        },
+        {
+          "width": 960,
+          "url": "/assets/dv/lava-stone-10.webp960.jpg"
+        },
+        {
+          "width": 1920,
+          "url": "/media/dv/lava-stone-10.webp"
+        }
+      ]
+    },
+    "/media/dv/stable-labs-20.webp": {
+      "width": 1920,
+      "height": 1343,
+      "images": [
+        {
+          "width": 480,
+          "url": "/assets/dv/stable-labs-20.webp480.jpg"
+        },
+        {
+          "width": 960,
+          "url": "/assets/dv/stable-labs-20.webp960.jpg"
+        },
+        {
+          "width": 1920,
+          "url": "/media/dv/stable-labs-20.webp"
+        }
+      ]
+    },
+    "/media/dv/8bites-6.webp": {
+      "width": 1920,
+      "height": 1343,
+      "images": [
+        {
+          "width": 480,
+          "url": "/assets/dv/8bites-6.webp480.jpg"
+        },
+        {
+          "width": 960,
+          "url": "/assets/dv/8bites-6.webp960.jpg"
+        },
+        {
+          "width": 1920,
+          "url": "/media/dv/8bites-6.webp"
+        }
+      ]
+    },
+    "/media/dv/epic-barbers-3.png": {
+      "width": 1920,
+      "height": 1343,
+      "images": [
+        {
+          "width": 480,
+          "url": "/assets/dv/epic-barbers-3.png480.jpg"
+        },
+        {
+          "width": 960,
+          "url": "/assets/dv/epic-barbers-3.png960.jpg"
+        },
+        {
+          "width": 1920,
+          "url": "/media/dv/epic-barbers-3.png"
+        }
+      ]
+    },
+    "/media/dv/epic-barbers-23.png": {
+      "width": 1920,
+      "height": 1343,
+      "images": [
+        {
+          "width": 480,
+          "url": "/assets/dv/epic-barbers-23.png480.jpg"
+        },
+        {
+          "width": 960,
+          "url": "/assets/dv/epic-barbers-23.png960.jpg"
+        },
+        {
+          "width": 1920,
+          "url": "/media/dv/epic-barbers-23.png"
+        }
+      ]
+    },
+    "/media/dv/stable-labs-16.webp": {
+      "width": 1920,
+      "height": 1343,
+      "images": [
+        {
+          "width": 480,
+          "url": "/assets/dv/stable-labs-16.webp480.jpg"
+        },
+        {
+          "width": 960,
+          "url": "/assets/dv/stable-labs-16.webp960.jpg"
+        },
+        {
+          "width": 1920,
+          "url": "/media/dv/stable-labs-16.webp"
+        }
+      ]
+    },
+    "/media/dv/epic-barbers-21.png": {
+      "width": 1920,
+      "height": 1343,
+      "images": [
+        {
+          "width": 480,
+          "url": "/assets/dv/epic-barbers-21.png480.jpg"
+        },
+        {
+          "width": 960,
+          "url": "/assets/dv/epic-barbers-21.png960.jpg"
+        },
+        {
+          "width": 1920,
+          "url": "/media/dv/epic-barbers-21.png"
+        }
+      ]
+    },
+    "/media/dv/lava-stone-2.webp": {
+      "width": 1920,
+      "height": 1343,
+      "images": [
+        {
+          "width": 480,
+          "url": "/assets/dv/lava-stone-2.webp480.jpg"
+        },
+        {
+          "width": 960,
+          "url": "/assets/dv/lava-stone-2.webp960.jpg"
+        },
+        {
+          "width": 1920,
+          "url": "/media/dv/lava-stone-2.webp"
+        }
+      ]
+    },
+    "/media/dv/epic-barbers-1.png": {
+      "width": 1920,
+      "height": 1343,
+      "images": [
+        {
+          "width": 480,
+          "url": "/assets/dv/epic-barbers-1.png480.jpg"
+        },
+        {
+          "width": 960,
+          "url": "/assets/dv/epic-barbers-1.png960.jpg"
+        },
+        {
+          "width": 1920,
+          "url": "/media/dv/epic-barbers-1.png"
+        }
+      ]
+    },
+    "/media/dv/stable-labs-2.webp": {
+      "width": 1920,
+      "height": 1343,
+      "images": [
+        {
+          "width": 480,
+          "url": "/assets/dv/stable-labs-2.webp480.jpg"
+        },
+        {
+          "width": 960,
+          "url": "/assets/dv/stable-labs-2.webp960.jpg"
+        },
+        {
+          "width": 1920,
+          "url": "/media/dv/stable-labs-2.webp"
+        }
+      ]
+    },
+    "/media/dv/stable-labs-19.mp4": {
+      "width": 1624,
+      "height": 1136,
+      "images": [
+        {
+          "width": 960,
+          "url": "/assets/dv/stable-labs-19.mp4960.jpg"
+        }
+      ]
+    },
+    "/media/dv/epic-barbers-20.png": {
+      "width": 1920,
+      "height": 1343,
+      "images": [
+        {
+          "width": 480,
+          "url": "/assets/dv/epic-barbers-20.png480.jpg"
+        },
+        {
+          "width": 960,
+          "url": "/assets/dv/epic-barbers-20.png960.jpg"
+        },
+        {
+          "width": 1920,
+          "url": "/media/dv/epic-barbers-20.png"
+        }
+      ]
+    }
+  },
+  "categories": []
+}

@@ -10,7 +10,7 @@ export function SiteFooter() {
       <div className="px-5 pb-8 pt-20 md:px-6 md:pb-10 md:pt-28">
         {/* top row: logo + socials */}
         <div className="flex items-center justify-between">
-          <Link to="/" className="flex items-center gap-2 text-foreground">
+          <Link reloadDocument to="/" className="flex items-center gap-2 text-foreground">
             <img src={symbol} alt="" aria-hidden="true" className="h-[18px] w-auto" />
             <span className="text-[15px] font-medium tracking-tight">DAMIAN VANCO</span>
           </Link>
