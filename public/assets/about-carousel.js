@@ -10,15 +10,12 @@ const aboutCarousel = (() => {
   const bars = buttons.map(button => button.firstElementChild);
   const status = page.querySelector('.about-status');
   const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)');
-  const wheel = galleryState.createWheelStepper({ singleStep: true });
-  const pointers = new Set();
   const entryPage = 1; // Open About on the information face.
   let position = entryPage;
   let target = entryPage;
   let selected = -1;
   let frame = 0;
-  let gesture = null;
-  let suppressClickUntil = 0;
+  let pointerDown = false;
   let idleFrame = 0;
   let manuallyControlled = false;
   let captured = false;
@@ -59,7 +56,7 @@ const aboutCarousel = (() => {
   }
 
   const canAutoplay = () => available() && !captured && !manuallyControlled
-    && !document.hidden && !reducedMotion.matches && !frame && !gesture && !pointers.size
+    && !document.hidden && !reducedMotion.matches && !frame && !pointerDown
     && !slides[target].matches(':focus-within, :hover')
     && !document.querySelector('.site-header[data-menu-open="true"]');
 
@@ -191,19 +188,11 @@ const aboutCarousel = (() => {
 
   buttons.forEach(button => button.addEventListener('click', () => {
     if (!available()) return;
-    wheel.reset();
     goTo(Number(button.dataset.aboutTarget), { manual: true });
   }));
 
   function step(direction) {
     goTo((target + direction + slides.length) % slides.length, { manual: true });
-  }
-
-  function scroll(delta) {
-    if (!available()) return;
-    // Start from the middle so either direction works on both sides of the card.
-    const next = wheel.push(delta, performance.now(), 1, 3);
-    if (next !== null) step(next - 1);
   }
 
   window.addEventListener('keydown', event => {
@@ -215,53 +204,23 @@ const aboutCarousel = (() => {
     if (!direction && !['Home', 'End'].includes(event.key)) return;
     event.preventDefault();
     if (event.repeat) return;
-    wheel.reset();
     if (direction) step(direction);
     else goTo(event.key === 'Home' ? 0 : slides.length - 1, { manual: true });
   });
 
-  window.addEventListener('pointerdown', event => {
+  // The gallery and both About faces share the pointer recognizer in app.js.
+  window.addEventListener('pointerdown', () => {
     if (!available()) return;
+    pointerDown = true;
     stopAutoplay();
-    if (event.pointerType === 'touch') pointers.add(event.pointerId);
-    if (pointers.size > 1) { gesture = null; return; }
-    if (event.button !== 0 || event.ctrlKey || event.metaKey || (window.visualViewport?.scale ?? 1) > 1.01
-      || event.target.closest?.('button, a, .site-header, .instruments')) return;
-    gesture = { id: event.pointerId, x: event.clientX, y: event.clientY, fired: false };
   }, { passive: true });
-  window.addEventListener('pointermove', event => {
-    if (!available() || !gesture || event.pointerId !== gesture.id) return;
-    if (gesture.fired) { if (event.cancelable) event.preventDefault(); return; }
-    const dx = gesture.x - event.clientX, dy = gesture.y - event.clientY;
-    if (Math.max(Math.abs(dx), Math.abs(dy)) < 24) return;
-    gesture.fired = true;
-    if (event.cancelable) event.preventDefault();
-    page.setPointerCapture(event.pointerId);
-    suppressClickUntil = performance.now() + 500;
-    wheel.reset();
-    if (Math.abs(dx) > Math.abs(dy)) {
-      manuallyControlled = true;
-      stopAutoplay();
-      page.dispatchEvent(new CustomEvent('dv:about-back'));
-      return;
-    }
-    step(Math.sign(dy));
-  }, { passive: false });
-  for (const type of ['pointerup', 'pointercancel']) window.addEventListener(type, event => {
-    pointers.delete(event.pointerId);
-    if (gesture?.id === event.pointerId) {
-      if (gesture.fired) suppressClickUntil = performance.now() + 500;
-      gesture = null;
-      if (page.hasPointerCapture(event.pointerId)) page.releasePointerCapture(event.pointerId);
-    }
-    startIdleCountdown();
-  }, { passive: true });
-  page.addEventListener('dragstart', event => event.preventDefault());
-  page.addEventListener('click', event => {
-    if (!event.detail || performance.now() >= suppressClickUntil) return;
-    event.preventDefault();
-    event.stopPropagation();
-  }, { capture: true });
+  for (const type of ['pointerup', 'pointercancel', 'blur']) {
+    window.addEventListener(type, () => {
+      if (!pointerDown) return;
+      pointerDown = false;
+      startIdleCountdown();
+    }, { passive: true });
+  }
   reducedMotion.addEventListener('change', () => {
     if (reducedMotion.matches) goTo(target, { immediate: true, announce: false });
     else startIdleCountdown();
@@ -281,13 +240,15 @@ const aboutCarousel = (() => {
 
   return Object.freeze({
     get entering() { return Boolean(entrance); },
-    scroll,
+    step,
+    settleEntrance() {
+      if (entrance?.playing) goTo(entryPage, { immediate: true, announce: false });
+    },
     showInfo() { if (available()) goTo(entryPage, { manual: true }); },
     enter({ reset = true, intro = false } = {}) {
       releaseEntrance();
       captured = false;
       if (reset) manuallyControlled = false;
-      wheel.reset();
       pinDocument();
       resize();
       if (intro && !reducedMotion.matches) {
@@ -314,9 +275,7 @@ const aboutCarousel = (() => {
       captured = false;
       cancelAnimationFrame(frame);
       frame = 0;
-      gesture = null;
-      pointers.clear();
-      wheel.reset();
+      pointerDown = false;
     },
     captureFaces() {
       // Keep both adjoining faces and the visible angle, even if back is pressed

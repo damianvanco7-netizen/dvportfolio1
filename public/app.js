@@ -206,10 +206,7 @@ let caseSmoothPosition = 0;
 let caseSmoothTarget = 0;
 let caseSmoothPainted = 0;
 let snapTimer = 0;
-const wheelStepper = galleryState.createWheelStepper();
-const singleWheelStepper = galleryState.createWheelStepper({ singleStep: true });
-const sectionWheel = galleryState.createSectionWheel();
-const touchPointers = new Set();
+const wheelGesture = galleryState.createWheelGesture();
 const previewMediaCache = new Map();
 const previewPlayPending = new WeakSet();
 const boundaryTolerance = galleryState.boundaryTolerance;
@@ -566,8 +563,6 @@ function finishGalleryEntrance(index = 0) {
   }
   delete gallery.dataset.entering;
   gallery.inert = false;
-  wheelStepper.reset();
-  singleWheelStepper.reset();
   renderComposition(index);
   setActiveProject(index);
   measureComposition();
@@ -675,7 +670,6 @@ function goToProject(index, instant = false, fromWheel = false) {
   finishGalleryEntrance(Math.round(progress));
   cancelSmooth();
   const target = Math.max(0, Math.min(lastProject, Math.round(index)));
-  if (!fromWheel) { wheelStepper.reset(); singleWheelStepper.reset(); }
   if (!instant && transitionTarget === target) return;
   const velocity = stepVelocity;
   cancelTransition();
@@ -698,7 +692,7 @@ function goToProject(index, instant = false, fromWheel = false) {
   if (!usesMobileScroll() && experience.mode !== 'smooth') {
     let position = from;
     let previousTime = performance.now();
-    stepVelocity = velocity;
+    stepVelocity = velocity * (to - from) > 0 ? velocity : 0;
     const animate = now => {
       const duration = experience.stepperDuration ?? 720;
       const motion = galleryState.stepMotion(position, stepVelocity, to,
@@ -789,8 +783,7 @@ window.addEventListener('experiencechange', event => {
   if (!experience.caseSmoothEnabled) cancelCaseSmooth();
   // Desktop edits are stored, but cannot interrupt or change a mobile gesture.
   if (usesMobileScroll() || !casePage.hidden || galleryEntrance) return;
-  wheelStepper.reset();
-  singleWheelStepper.reset();
+  wheelGesture.reset();
   clearTimeout(snapTimer);
   if (modeChanged) {
     cancelSmooth();
@@ -838,8 +831,7 @@ window.addEventListener('keydown', event => {
 });
 function syncScrollDevice() {
   touchGesture = null;
-  wheelStepper.reset();
-  singleWheelStepper.reset();
+  wheelGesture.reset();
   closeMobileMenu();
   gallery.dataset.scrollMode = galleryState.scrollMode(experience, usesMobileScroll());
   measureComposition();
@@ -848,8 +840,12 @@ mobileLayout.addEventListener('change', syncScrollDevice);
 mobilePointer.addEventListener('change', syncScrollDevice);
 
 function stepProject(direction) {
-  if (transitionTarget !== null || projects.length < 2) return;
-  goToProject(galleryState.stepTarget(progress, direction, projects.length));
+  if (projects.length < 2) return;
+  // Reverse from the moving face, not from several wheel ticks ahead.
+  const reversing = transitionTarget !== null && (transitionTarget - progress) * direction < 0;
+  const origin = reversing ? (direction < 0 ? Math.floor(progress) + 1 : Math.ceil(progress) - 1)
+    : transitionTarget ?? Math.round(progress);
+  goToProject(galleryState.stepTarget(origin, direction, projects.length), false, true);
 }
 
 function galleryDocumentLocked() {
@@ -883,33 +879,41 @@ function turnSection({ fromLogo = false } = {}) {
   else closeAbout();
 }
 
-window.addEventListener('wheel', (event) => {
+// Keep at most one intentional follow-up while the shared 3D faces are
+// mounted in the section turn. Momentum packets never reach this queue.
+function navigateGesture(axis, direction) {
+  if (siteLoader.active || caseOpening || !casePage.hidden || document.querySelector('dialog[open]')) return;
+  if (aboutTransition) {
+    aboutTransition.nextGesture = { axis, direction };
+    return;
+  }
+  if (galleryEntrance) finishGalleryEntrance();
+  aboutCarousel.settleEntrance();
+  if (axis === 'x') turnSection();
+  else if (!aboutPage.hidden) aboutCarousel.step(direction);
+  else stepProject(direction);
+}
+
+window.addEventListener('wheel', event => {
   if (event.ctrlKey || event.metaKey || document.querySelector('dialog[open]')
     || event.target.closest?.('.experience-panel')) return;
-  const blocked = caseOpening || aboutTransition || galleryEntrance || aboutCarousel.entering || siteLoader.active;
-  if (!blocked && !casePage.hidden) return;
+  if (!casePage.hidden && !caseOpening) return;
   event.preventDefault();
+  if (caseOpening || siteLoader.active) return;
+
   const unit = event.deltaMode === 1 ? 16 : event.deltaMode === 2 ? window.innerHeight : 1;
   const shiftWheel = event.shiftKey && !event.deltaX;
   const dx = (shiftWheel ? event.deltaY : event.deltaX) * unit;
   const dy = shiftWheel ? 0 : event.deltaY * unit;
-  const action = sectionWheel.push(dx, dy, performance.now(), blocked);
-  if (!action) return;
-  if (action === 'turn') { turnSection(); return; }
-  if (!aboutPage.hidden) { aboutCarousel.scroll(dy); return; }
-  if (usesMobileScroll() || experience.mode === 'stepper-single') {
-    const target = singleWheelStepper.push(dy, performance.now(), progress,
-      projects.length, 180, transitionTarget ?? progress);
-    if (target !== null) goToProject(target, false, true);
-    return;
+  const gesture = wheelGesture.push(dx, dy, event.timeStamp, event.deltaMode !== 0);
+  if (!gesture) return;
+
+  if (gesture.axis === 'y' && aboutPage.hidden && !galleryEntrance && !aboutTransition && !usesMobileScroll()
+    && experience.mode === 'smooth') {
+    moveSmooth((smoothFrame ? smoothTarget : progress * verticalStep) + gesture.delta * experience.smoothSensitivity);
+  } else if (gesture.step) {
+    navigateGesture(gesture.axis, Math.sign(gesture.delta));
   }
-  if (experience.mode === 'smooth') {
-    moveSmooth((smoothFrame ? smoothTarget : progress * verticalStep) + dy * experience.smoothSensitivity);
-    return;
-  }
-  const target = wheelStepper.push(dy * experience.stepperSensitivity, performance.now(), progress,
-    projects.length, Math.max(120, verticalStep * .9), transitionTarget ?? progress);
-  if (target !== null) goToProject(target, false, true);
 }, { passive: false });
 
 window.addEventListener('keydown', event => {
@@ -924,7 +928,7 @@ window.addEventListener('keydown', event => {
     || event.target.closest?.('.experience-panel, input, textarea, select, [contenteditable="true"]')) return;
   if (event.key === 'ArrowLeft' || event.key === 'ArrowRight') {
     event.preventDefault();
-    if (!event.repeat) turnSection();
+    if (!event.repeat) navigateGesture('x', 1);
     return;
   }
   if (gallery.hidden) return;
@@ -937,40 +941,53 @@ window.addEventListener('keydown', event => {
   else goToProject(event.key === 'Home' ? 0 : lastProject);
 });
 
-// Touch, pen and mouse drags commit only one turn per gesture.
+// One recognizer covers the gallery, both About faces and the turns between
+// them. Capture only after a drag so a tap still activates the original link.
 window.addEventListener('pointerdown', event => {
-  if (gallery.hidden || caseOpening || aboutTransition || galleryEntrance || siteLoader.active) return;
-  if (event.pointerType === 'touch') touchPointers.add(event.pointerId);
-  if (touchPointers.size > 1) { touchGesture = null; return; }
-  if (event.button !== 0 || event.ctrlKey || event.metaKey || (window.visualViewport?.scale ?? 1) > 1.01
+  suppressClickUntil = 0;
+  touchGesture = null;
+  if (!event.isPrimary || event.button !== 0 || event.ctrlKey || event.metaKey
+    || (window.visualViewport?.scale ?? 1) > 1.01 || !casePage.hidden || caseOpening || siteLoader.active
     || document.querySelector('dialog[open]')
-    || event.target.closest?.('.experience-panel, .site-header, .instruments, a, input, select, textarea')) return;
-  const origin = transitionTarget ?? Math.round(progress);
+    || event.target.closest?.('.experience-panel, input, select, textarea, [contenteditable="true"]')) return;
+  if (event.pointerType === 'mouse' && event.target.closest?.('.site-header, .instruments, a')) return;
   cancelSmooth();
-  touchGesture = { id: event.pointerId, x: event.clientX, y: event.clientY,
-    stepper: galleryState.createSwipeStepper(origin, projects.length), fired: false };
+  touchGesture = { id: event.pointerId, x: event.clientX, y: event.clientY, fired: false };
 }, { passive: true });
-window.addEventListener('pointermove', event => {
-  if (gallery.hidden || !touchGesture || event.pointerId !== touchGesture.id || document.querySelector('dialog[open]')) return;
-  const target = touchGesture.stepper.move(touchGesture.x - event.clientX, touchGesture.y - event.clientY);
-  if (touchGesture.fired && event.cancelable) event.preventDefault();
-  if (target === null) return;
-  touchGesture.fired = true;
-  suppressClickUntil = performance.now() + 500;
+
+function recognizeSwipe(event) {
+  const swipe = touchGesture;
+  if (!swipe || swipe.id !== event.pointerId || swipe.fired) return;
+  const dx = swipe.x - event.clientX, dy = swipe.y - event.clientY;
+  const released = event.type === 'pointerup';
+  const axis = galleryState.gestureAxis(dx, dy, released ? 10 : 16);
+  if (!axis || (window.visualViewport?.scale ?? 1) > 1.01) return;
+  swipe.fired = true;
   if (event.cancelable) event.preventDefault();
-  gallery.setPointerCapture(event.pointerId);
-  if (target === 'about') turnSection();
-  else goToProject(target);
-}, { passive: false });
-for (const type of ['pointerup', 'pointercancel']) {
-  window.addEventListener(type, event => {
-    touchPointers.delete(event.pointerId);
-    if (event.pointerId !== touchGesture?.id) return;
-    if (touchGesture?.fired) suppressClickUntil = performance.now() + 500;
-    touchGesture = null;
-    if (gallery.hasPointerCapture(event.pointerId)) gallery.releasePointerCapture(event.pointerId);
-  }, { passive: true });
+  if (!released) {
+    // An interrupted contact can disappear before Safari grants capture.
+    try { document.body.setPointerCapture(event.pointerId); } catch { /* window still gets moves */ }
+  }
+  navigateGesture(axis, Math.sign(axis === 'x' ? dx : dy));
 }
+window.addEventListener('pointermove', recognizeSwipe, { passive: false });
+window.addEventListener('pointerup', event => {
+  if (event.pointerId !== touchGesture?.id) return;
+  recognizeSwipe(event);
+  if (touchGesture?.fired) suppressClickUntil = performance.now() + 400;
+  touchGesture = null;
+}, { passive: false });
+window.addEventListener('pointercancel', event => {
+  if (event.pointerId === touchGesture?.id) touchGesture = null;
+});
+function resetGestureInput() {
+  wheelGesture.reset();
+  touchGesture = null;
+  suppressClickUntil = 0;
+  if (aboutTransition) delete aboutTransition.nextGesture;
+}
+window.addEventListener('blur', resetGestureInput);
+document.addEventListener('visibilitychange', resetGestureInput);
 window.addEventListener('dragstart', event => { if (touchGesture) event.preventDefault(); });
 window.addEventListener('click', event => {
   // Also reject synthetic/keyboard activation; a navigation click must not
@@ -2003,7 +2020,7 @@ function enterCaseView() {
   cancelTransition();
   cancelSmooth();
   touchGesture = null;
-  touchPointers.clear();
+  wheelGesture.reset();
   closeMobileMenu();
   aboutPage.hidden = true;
   aboutCarousel.leave();
@@ -2548,14 +2565,17 @@ function finishAboutTransition({ focus = true, returnToGallery = true } = {}) {
   aboutTransition = null;
   if (transition.closing && returnToGallery) {
     showGallery(transition.projectId);
-    if (reloadQueued && !loadingProjects) { reloadQueued = false; loadProjects(); }
-    return;
+  } else {
+    syncPrimaryNavigation();
+    aboutCarousel.resize();
+    if (focus && !aboutPage.hidden) aboutPage.focus({ preventScroll: true });
+    syncPreviewVideos();
   }
-  syncPrimaryNavigation();
-  aboutCarousel.resize();
-  if (focus && !aboutPage.hidden) aboutPage.focus({ preventScroll: true });
-  syncPreviewVideos();
   if (reloadQueued && !loadingProjects) { reloadQueued = false; loadProjects(); }
+  if (focus && returnToGallery && transition.nextGesture) {
+    const { axis, direction } = transition.nextGesture;
+    navigateGesture(axis, direction);
+  }
 }
 
 function createAboutTurn() {
@@ -2742,8 +2762,6 @@ function openAbout({ navigate = true, restoreScroll = false } = {}) {
   cancelTransition();
   cancelSmooth();
   cancelAnimationFrame(caseScrollFrame);
-  touchGesture = null;
-  touchPointers.clear();
   closeMobileMenu();
   caseInfo.close();
   document.querySelector('.experience-panel')?.setAttribute('hidden', '');

@@ -157,71 +157,70 @@ const galleryState = Object.freeze({
   scrollMode(settings, mobile) {
     return mobile ? 'stepper' : settings.mode;
   },
-  createSwipeStepper(origin, projectCount) {
-    let consumed = false;
-    return {
-      move(deltaX, deltaY) {
-        if (consumed || !Number.isFinite(deltaX) || !Number.isFinite(deltaY)
-          || Math.max(Math.abs(deltaX), Math.abs(deltaY)) < 24) return null;
-        consumed = true;
-        if (Math.abs(deltaX) > Math.abs(deltaY)) return 'about';
-        return galleryState.stepTarget(origin, deltaY, projectCount);
-      },
-    };
+  // Wait for a meaningful displacement before picking an axis. The first
+  // packet from a trackpad is often just a pixel on the wrong axis.
+  gestureAxis(dx, dy, threshold) {
+    const x = Math.abs(dx), y = Math.abs(dy);
+    if (Math.max(x, y) < threshold) return null;
+    if (Math.max(x, y) < threshold * 2 && Math.max(x, y) < Math.min(x, y) * 1.25) return null;
+    return x > y ? 'x' : 'y';
   },
-  // Keep the dominant axis for the whole trackpad gesture, including the
-  // momentum events that can arrive after the new section is already visible.
-  createSectionWheel() {
+  createWheelGesture() {
     let lastTime = -Infinity;
-    let horizontal = false;
-    let distance = 0;
-    let turned = false;
-    return {
-      push(dx, dy, now, blocked) {
-        if (now - lastTime > 180) {
-          horizontal = Math.abs(dx) > Math.abs(dy);
-          distance = 0;
-          turned = false;
+    let x = 0, y = 0, burst = null;
+
+    function reset() {
+      x = y = 0;
+      burst = null;
+      lastTime = -Infinity;
+    }
+
+    function push(dx, dy, now, discrete = false) {
+      if (!Number.isFinite(dx) || !Number.isFinite(dy) || (!dx && !dy)) return null;
+      const gap = now - lastTime;
+      // Reparenting the live video during a section turn can stall the next
+      // wheel event. Keep that same sideways stroke from undoing the turn.
+      // Axis changes and reversals do not need to wait for the gap.
+      if (gap > (burst?.axis === 'x' ? 280 : 105)) reset();
+      lastTime = now;
+
+      if (burst) {
+        const { axis, direction, last, peak, low, started } = burst;
+        const delta = axis === 'x' ? dx : dy;
+        const other = axis === 'x' ? dy : dx;
+        const speed = Math.abs(delta);
+        // Accumulate reversals and cross-axis changes separately from the
+        // old gesture. Incidental drift must not flip the section.
+        if (delta * direction > 0 && Math.abs(other) < speed * 1.6) {
+          x = y = 0;
+          const elapsed = now - started;
+          // A wheel emits equal, spaced ticks. A trackpad usually ramps up
+          // and then trails off; don't turn back on that horizontal tail.
+          const notch = axis === 'y' && (discrete || (speed >= 10 && Math.abs(last - speed) < .1 && gap >= 35));
+          const freshImpulse = elapsed >= (axis === 'x' ? 280 : 85)
+            && low <= peak * .65 && speed >= Math.max(7, low * 1.7);
+          const held = axis === 'y' && elapsed >= 320 && speed >= Math.max(2, peak * .8);
+          if (!notch && !freshImpulse && !held) {
+            burst.last = speed;
+            burst.peak = Math.max(peak, speed);
+            burst.low = speed > peak ? speed : Math.min(low, speed);
+            return { axis, delta, step: false };
+          }
+          burst = null;
         }
-        lastTime = now;
-        if (blocked) turned = true;
-        if (turned) return null;
-        if (!horizontal) return Math.abs(dy) >= Math.abs(dx) ? 'vertical' : null;
-        distance += dx;
-        if (Math.abs(distance) < 24) return null;
-        turned = true;
-        return 'turn';
-      },
-    };
-  },
-  createWheelStepper({ singleStep = false } = {}) {
-    let lastTime = -Infinity;
-    let lastDirection = 0;
-    let distance = 0;
-    let origin = 0;
-    let lastTarget = 0;
-    return {
-      reset() { lastTime = -Infinity; lastDirection = 0; },
-      push(delta, now, position, projectCount, pixelsPerStep = 180, pending = position) {
-        if (!Number.isFinite(delta) || delta === 0 || projectCount < 2) return null;
-        const direction = Math.sign(delta);
-        if (now - lastTime > 180 || direction !== lastDirection) {
-          distance = 0;
-          // Reverse from the visible project, not a distant queued destination.
-          origin = Math.round(lastDirection && direction !== lastDirection ? position : pending);
-          lastTarget = origin;
-        }
-        lastTime = now;
-        lastDirection = direction;
-        distance += Math.abs(delta);
-        if (distance < 12) return null;
-        const steps = singleStep ? 1 : 1 + Math.floor((distance - 12) / Math.max(120, pixelsPerStep));
-        const target = Math.max(0, Math.min(projectCount - 1, origin + direction * steps));
-        if (target === lastTarget) return null;
-        lastTarget = target;
-        return target;
-      },
-    };
+      }
+
+      x += dx;
+      y += dy;
+      const axis = galleryState.gestureAxis(x, y, discrete ? 1 : 10);
+      if (!axis) return null;
+      const delta = axis === 'x' ? x : y;
+      const speed = Math.abs(axis === 'x' ? dx : dy);
+      burst = { axis, direction: Math.sign(delta), started: now, peak: speed, low: speed, last: speed };
+      x = y = 0;
+      return { axis, delta, step: true };
+    }
+    return { push, reset };
   },
   reachedProject(previous, next) {
     const tolerance = this.boundaryTolerance;
