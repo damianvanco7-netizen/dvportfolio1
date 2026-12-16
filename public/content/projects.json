@@ -11,11 +11,11 @@
         "Creative direction"
       ],
       "cover": {
-        "name": "fridhaim-cover.jpg",
-        "type": "image/jpeg",
-        "url": "/media/dv/fridhaim-cover.jpg",
-        "id": "195d1d74b51f2092ff1c40f6c96a04d3",
-        "size": 116977
+        "name": "fridhaim-id-motion.mp4",
+        "type": "video/mp4",
+        "url": "/media/dv/fridhaim-id-motion.mp4",
+        "id": "df82b7f8225f5dafb29216a241a4f560",
+        "size": 4306090
       },
       "files": [
         {
@@ -234,11 +234,11 @@
         "Visual identity"
       ],
       "cover": {
-        "name": "jay-macbook.mp4",
-        "type": "video/mp4",
-        "url": "/media/dv/jay-macbook.mp4",
-        "id": "c1baea556ecbc6c47c6e07f1d614c740",
-        "size": 1018168
+        "name": "jay-study-mobile.jpg",
+        "type": "image/jpeg",
+        "url": "/media/dv/jay-study-mobile.jpg",
+        "id": "4ca09dcd810821fa59a30ea540eaba35",
+        "size": 452450
       },
       "files": [
         {
@@ -264,14 +264,14 @@
           }
         },
         {
-          "name": "jay-study-identity.png",
+          "name": "jay-study-palette.png",
           "type": "image/png",
-          "url": "/media/dv/jay-study-identity.png",
-          "id": "d7d69f2d0ba0a4288159fc94da704fa1",
-          "size": 79549,
+          "url": "/media/dv/jay-study-palette.png",
+          "id": "3d3eb04234dbdeead12eb6b42117c217",
+          "size": 63995,
           "alt": {
-            "en": "The refined JAY symbol, wordmark and three service colours.",
-            "sk": "Upravený symbol JAY, logotyp a tri farby služieb."
+            "en": "JAY symbol, wordmark and the three service colours",
+            "sk": "Symbol, nápis JAY a tri farby služieb"
           }
         },
         {
@@ -286,17 +286,6 @@
           }
         },
         {
-          "name": "jay-study-icons.png",
-          "type": "image/png",
-          "url": "/media/dv/jay-study-icons.png",
-          "id": "6ea62c4868ee2d98159050558efa9890",
-          "size": 113005,
-          "alt": {
-            "en": "Icons for exercise, massage and a combined session.",
-            "sk": "Ikony pre cvičenie, masáž a kombináciu oboch služieb."
-          }
-        },
-        {
           "name": "jay-study-passes.jpg",
           "type": "image/jpeg",
           "url": "/media/dv/jay-study-passes.jpg",
@@ -308,14 +297,14 @@
           }
         },
         {
-          "name": "jay-services.mp4",
+          "name": "jay-study-booking.mp4",
           "type": "video/mp4",
-          "url": "/media/dv/jay-services.mp4",
-          "id": "8c325901efe8654295fe77f18d7f0ae8",
-          "size": 100597,
+          "url": "/media/dv/jay-study-booking.mp4",
+          "id": "93edb0c07667f3d0dec316f71babb6e2",
+          "size": 4372605,
           "alt": {
-            "en": "Choosing a service in the JAY booking system.",
-            "sk": "Výber služby v rezervačnom systéme JAY."
+            "en": "Choosing a massage, marking areas on the body map and viewing available times in JAY",
+            "sk": "Výber masáže, označenie oblastí na mape tela a prehľad voľných časov v JAY"
           }
         },
         {
@@ -328,42 +317,9 @@
             "en": "The booking homepage and service selection on two mobile screens.",
             "sk": "Úvod rezervácie a výber služby na dvoch mobilných obrazovkách."
           }
-        },
-        {
-          "name": "jay-massage.mp4",
-          "type": "video/mp4",
-          "url": "/media/dv/jay-massage.mp4",
-          "id": "3559c6ddc41be8ed542359c945711638",
-          "size": 68941,
-          "alt": {
-            "en": "Selecting the areas to focus on during a massage.",
-            "sk": "Výber častí tela, na ktoré sa má masáž zamerať."
-          }
-        },
-        {
-          "name": "jay-study-tablet.jpg",
-          "type": "image/jpeg",
-          "url": "/media/dv/jay-study-tablet.jpg",
-          "id": "c43e07f19534eff1cf755a204b8615fd",
-          "size": 392619,
-          "alt": {
-            "en": "Interactive body map and massage booking summary on a tablet.",
-            "sk": "Interaktívna mapa tela a prehľad rezervácie masáže na tablete."
-          }
-        },
-        {
-          "name": "jay-study-oil.jpg",
-          "type": "image/jpeg",
-          "url": "/media/dv/jay-study-oil.jpg",
-          "id": "316747ee490cdbd30623e284532f15f0",
-          "size": 226134,
-          "alt": {
-            "en": "Massage oil packaging concept with the terracotta JAY massage icon.",
-            "sk": "Návrh obalu masážneho oleja s terakotovou ikonou masáže JAY."
-          }
         }
       ],
-      "description": "For JAY, I refined the logo and animated the icons for exercise, massage and a session combining both. Each colour follows the client through the booking. For a massage, they can mark areas on a body map before picking a time. I built the booking flow and an installable app for managing requests, appointments and messages. The sign, gift vouchers and packaging are concepts for the studio.",
+      "description": "For JAY, I refined the logo and animated the icons for exercise, massage and a session combining both. Each colour follows the client through the booking. For a massage, they can mark areas on a body map before picking a time. I built the booking flow and an installable app for managing requests, appointments and messages. The studio sign, gift vouchers and sleeves for the exercise mats are concepts.",
       "descriptions": {
         "en": [
           {
@@ -378,7 +334,7 @@
             "type": "paragraph",
             "children": [
               {
-                "text": "For JAY, I refined the logo and animated the icons for exercise, massage and a session combining both. Each colour follows the client through the booking. For a massage, they can mark areas on a body map before picking a time. I built the booking flow and an installable app for managing requests, appointments and messages. The sign, gift vouchers and packaging are concepts for the studio."
+                "text": "For JAY, I refined the logo and animated the icons for exercise, massage and a session combining both. Each colour follows the client through the booking. For a massage, they can mark areas on a body map before picking a time. I built the booking flow and an installable app for managing requests, appointments and messages. The studio sign, gift vouchers and sleeves for the exercise mats are concepts."
               }
             ]
           },
@@ -405,7 +361,7 @@
             "type": "paragraph",
             "children": [
               {
-                "text": "Pre JAY som upravil logo a rozhýbal ikony cvičenia, masáže a ich kombinácie. Farba vybranej služby sprevádza klienta celou rezerváciou. Pri masáži si ešte pred výberom termínu priamo na postave označí, ktorým miestam sa chce venovať. Okrem rezervačného systému som vytvoril aj aplikáciu na správu žiadostí, termínov a správ. Vývesný štít, poukazy a obaly sú návrhy pre štúdio."
+                "text": "Pre JAY som upravil logo a rozhýbal ikony cvičenia, masáže a ich kombinácie. Farba vybranej služby sprevádza klienta celou rezerváciou. Pri masáži si ešte pred výberom termínu priamo na postave označí, ktorým miestam sa chce venovať. Okrem rezervačného systému som vytvoril aj aplikáciu na správu žiadostí, termínov a správ. Vývesný štít, poukazy a pásy na podložky sú návrhy pre štúdio."
               }
             ]
           },
@@ -421,17 +377,13 @@
         ]
       },
       "mediaLinks": {
-        "file:8c325901efe8654295fe77f18d7f0ae8": 1,
-        "file:3559c6ddc41be8ed542359c945711638": 2,
         "file:458acab4b6012fcffee5e3345131d3f6": 3,
         "file:1a2b487ad1aac6b9f0b27abfff3cfd4f": 4,
-        "file:d7d69f2d0ba0a4288159fc94da704fa1": 5,
+        "file:3d3eb04234dbdeead12eb6b42117c217": 5,
         "file:9aa64eb0a56cfde50bcb29865c874a64": 6,
-        "file:6ea62c4868ee2d98159050558efa9890": 7,
         "file:74e9d83192c5a4c3efe813cd4efc090e": 8,
-        "file:4ca09dcd810821fa59a30ea540eaba35": 9,
-        "file:c43e07f19534eff1cf755a204b8615fd": 10,
-        "file:316747ee490cdbd30623e284532f15f0": 11
+        "file:93edb0c07667f3d0dec316f71babb6e2": 1,
+        "file:4ca09dcd810821fa59a30ea540eaba35": 9
       }
     },
     {
@@ -484,14 +436,14 @@
           }
         },
         {
-          "name": "aurean-journeys-web-alaska.jpg",
+          "name": "aurean-journeys-web-destinations.jpg",
           "type": "image/jpeg",
-          "url": "/media/dv/aurean-journeys-web-alaska.jpg",
-          "id": "a048fb60005e7aa2fabbd3f002f471ea",
-          "size": 396128,
+          "url": "/media/dv/aurean-journeys-web-destinations.jpg",
+          "id": "94327be3d448dd36058aa553631672b9",
+          "size": 415292,
           "alt": {
-            "en": "Alaska destination guide on a tablet",
-            "sk": "Sprievodca Aljaškou na tablete"
+            "en": "Choosing between cruise destinations on a laptop",
+            "sk": "Výber destinácie plavby na notebooku"
           }
         },
         {
@@ -525,6 +477,28 @@
           "alt": {
             "en": "The MSC Yacht Club section on desktop",
             "sk": "Sekcia MSC Yacht Club v počítačovej verzii webu"
+          }
+        },
+        {
+          "name": "aurean-journeys-web-catalog.jpg",
+          "type": "image/jpeg",
+          "url": "/media/dv/aurean-journeys-web-catalog.jpg",
+          "id": "91c9f2b65e83bcb45e05a8264b4bbfec",
+          "size": 428186,
+          "alt": {
+            "en": "Cruise catalogue and search filters on desktop and mobile",
+            "sk": "Katalóg plavieb a filtre vyhľadávania na počítači a mobile"
+          }
+        },
+        {
+          "name": "aurean-journeys-web-itinerary.jpg",
+          "type": "image/jpeg",
+          "url": "/media/dv/aurean-journeys-web-itinerary.jpg",
+          "id": "690655663857e881783ac32fa95ee42b",
+          "size": 477941,
+          "alt": {
+            "en": "Map of a cruise from Naha and the schedule of port calls on mobile",
+            "sk": "Mapa plavby z mesta Naha a rozpis zastávok v prístavoch na mobile"
           }
         },
         {
@@ -598,12 +572,14 @@
       },
       "mediaLinks": {
         "file:130271941f35b3b9511aba306604901f": 1,
-        "file:1aa264790aea7b64b5029c05d8a47f8c": 2,
-        "file:45290e5cf122c1c69bc0b56f02885c16": 3,
-        "file:4413d364b85c3de8252be40f607fb459": 4,
         "file:383fbec07d6729807c33e45a7bbb8fbe": 5,
-        "file:a048fb60005e7aa2fabbd3f002f471ea": 6,
+        "file:1aa264790aea7b64b5029c05d8a47f8c": 2,
+        "file:94327be3d448dd36058aa553631672b9": 6,
+        "file:45290e5cf122c1c69bc0b56f02885c16": 3,
         "file:24f4d8fdee1897db502ee90f6bd7f0bb": 7,
+        "file:4413d364b85c3de8252be40f607fb459": 4,
+        "file:91c9f2b65e83bcb45e05a8264b4bbfec": 9,
+        "file:690655663857e881783ac32fa95ee42b": 10,
         "file:9109b6fe3942efd9036c32b2bf67d628": 8
       }
     },
@@ -657,11 +633,11 @@
           }
         },
         {
-          "name": "villa-poton-web-tablet.jpg",
+          "name": "villa-poton-web-restaurant.jpg",
           "type": "image/jpeg",
-          "url": "/media/dv/villa-poton-web-tablet.jpg",
-          "id": "0c5a991b5403e524e99aa9b71391b32c",
-          "size": 496192,
+          "url": "/media/dv/villa-poton-web-restaurant.jpg",
+          "id": "1034f87033083ec7ba14bf807f5f1744",
+          "size": 467614,
           "alt": {
             "en": "The Villa Potôň restaurant page on a tablet",
             "sk": "Stránka reštaurácie Villa Potôň na tablete"
@@ -679,25 +655,25 @@
           }
         },
         {
-          "name": "villa-poton-web-menu.jpg",
+          "name": "villa-poton-web-pizza.jpg",
           "type": "image/jpeg",
-          "url": "/media/dv/villa-poton-web-menu.jpg",
-          "id": "e9b93eb7b4113ffbab22b5319656bef6",
-          "size": 434313,
+          "url": "/media/dv/villa-poton-web-pizza.jpg",
+          "id": "aeb6b2d85c5ba2d9acfe62361b92ebbb",
+          "size": 465522,
           "alt": {
-            "en": "Neapolitan pizza and a table booking link on the restaurant page",
-            "sk": "Neapolská pizza a rezervácia stola na stránke reštaurácie"
+            "en": "Tablet view of the Neapolitan pizza and table booking section",
+            "sk": "Ponuka neapolskej pizze a rezervácia stola na tablete"
           }
         },
         {
-          "name": "villa-poton-web-booking.jpg",
+          "name": "villa-poton-web-stay.jpg",
           "type": "image/jpeg",
-          "url": "/media/dv/villa-poton-web-booking.jpg",
-          "id": "39eaaa5db84d0eb28bc7af7e0ca9e75f",
-          "size": 340102,
+          "url": "/media/dv/villa-poton-web-stay.jpg",
+          "id": "95d92b74b5420578e8f9ac3bd8f8e4be",
+          "size": 615193,
           "alt": {
-            "en": "Room booking button on the mobile site",
-            "sk": "Tlačidlo na rezerváciu izby v mobilnej verzii webu"
+            "en": "Room booking on the Villa Potôň mobile website",
+            "sk": "Rezervácia izby na mobilnom webe Villa Potôň"
           }
         }
       ],
@@ -762,10 +738,10 @@
         "file:ad1e0dec6e071926b813fd83ad13b177": 1,
         "file:877c2e8ec73709ecbcaf8f90c4247bd5": 2,
         "file:cf13e73736569e4e15b56f26a3e53ff8": 3,
-        "file:0c5a991b5403e524e99aa9b71391b32c": 4,
+        "file:1034f87033083ec7ba14bf807f5f1744": 4,
         "file:cbd9e33bb8c8eb952bac04823c77d143": 5,
-        "file:e9b93eb7b4113ffbab22b5319656bef6": 6,
-        "file:39eaaa5db84d0eb28bc7af7e0ca9e75f": 7
+        "file:aeb6b2d85c5ba2d9acfe62361b92ebbb": 6,
+        "file:95d92b74b5420578e8f9ac3bd8f8e4be": 7
       }
     },
     {
@@ -777,11 +753,11 @@
         "Web design"
       ],
       "cover": {
-        "name": "norriv-1.png",
-        "type": "image/png",
-        "url": "/media/dv/norriv-1.png",
-        "id": "8d2dd54d16d330695154454fb409344b",
-        "size": 1550656
+        "name": "norriv-video-2.mp4",
+        "type": "video/mp4",
+        "url": "/media/dv/norriv-video-2.mp4",
+        "id": "dca782854823afa5ac7fe4d34fefcedf",
+        "size": 5400286
       },
       "files": [
         {
@@ -837,17 +813,6 @@
           "alt": {
             "en": "Norriv website interactions",
             "sk": "Interakcie webu Norriv"
-          }
-        },
-        {
-          "name": "norriv-web-tablet.jpg",
-          "type": "image/jpeg",
-          "url": "/media/dv/norriv-web-tablet.jpg",
-          "id": "bbbebf153901a11388bf275ba199942d",
-          "size": 384682,
-          "alt": {
-            "en": "Product page typography on a tablet",
-            "sk": "Typografia produktovej stránky na tablete"
           }
         },
         {
@@ -915,7 +880,7 @@
             "type": "paragraph",
             "children": [
               {
-                "text": "Ako ukázať hologram na plochej obrazovke? Pre Norriv som navrhol web, na ktorom návštevník najskôr vidí hologram v pohybe. Potom si môže porovnať rozmery a funkcie jednotlivých boxov a pozrieť si ich priamo na podujatiach. Tu je ukážka toho, ako som stránky rozvrhol na počítači, tablete a mobile."
+                "text": "Ako ukázať hologram na plochej obrazovke? Pre Norriv som navrhol web, na ktorom návštevník najskôr vidí hologram v pohybe. Potom si môže porovnať rozmery a funkcie jednotlivých boxov a pozrieť si ich priamo na podujatiach. Tu je ukážka toho, ako som stránky rozvrhol na počítači a mobile."
               }
             ]
           },
@@ -933,11 +898,10 @@
       "mediaLinks": {
         "file:8d2dd54d16d330695154454fb409344b": 1,
         "file:b8e1843957528e33301ae7958db6c1f4": 2,
-        "file:dca782854823afa5ac7fe4d34fefcedf": 3,
-        "file:0021ae53abc08f0da98f7b2ee331fbe8": 4,
         "file:4bdbabdf53aff6f75359c5822ef90e76": 5,
         "file:be006cbca1fa18fa95d645d8f56086b1": 6,
-        "file:bbbebf153901a11388bf275ba199942d": 7,
+        "file:dca782854823afa5ac7fe4d34fefcedf": 3,
+        "file:0021ae53abc08f0da98f7b2ee331fbe8": 4,
         "file:3772d1b263182ec289c69214ed4a6f68": 8
       }
     },
@@ -969,33 +933,33 @@
           }
         },
         {
-          "name": "velox-web-duo.jpg",
+          "name": "velox-web-duo-live.jpg",
           "type": "image/jpeg",
-          "url": "/media/dv/velox-web-duo.jpg",
-          "id": "6741f60436c1d60ff1d374443a71d838",
-          "size": 678167,
+          "url": "/media/dv/velox-web-duo-live.jpg",
+          "id": "0304dc6bd5fa58f7b7b73471654cfa33",
+          "size": 692570,
           "alt": {
             "en": "The Velox homepage and open mobile menu",
             "sk": "Úvodná stránka a otvorené menu na mobile"
           }
         },
         {
-          "name": "velox-web-navigation.mp4",
+          "name": "velox-web-interactions.mp4",
           "type": "video/mp4",
-          "url": "/media/dv/velox-web-navigation.mp4",
-          "id": "6bf034c082dd1d7337878a4ebc14a635",
-          "size": 3606243,
+          "url": "/media/dv/velox-web-interactions.mp4",
+          "id": "ac210a7981a0e7a7629430701aaa864e",
+          "size": 4340591,
           "alt": {
-            "en": "From the services menu to the single-entry bookkeeping page",
-            "sk": "Cesta z ponuky služieb k jednoduchému účtovníctvu"
+            "en": "The animated Velox homepage, service menu and single-entry bookkeeping page",
+            "sk": "Animované pozadie webu Velox, ponuka služieb a stránka jednoduchého účtovníctva"
           }
         },
         {
-          "name": "velox-web-services.jpg",
+          "name": "velox-web-services-live.jpg",
           "type": "image/jpeg",
-          "url": "/media/dv/velox-web-services.jpg",
-          "id": "7b1221e90e14cd7d712729aefc394cfd",
-          "size": 387384,
+          "url": "/media/dv/velox-web-services-live.jpg",
+          "id": "a04e1be41c92d7a4d6a220a3f9ac89d8",
+          "size": 408663,
           "alt": {
             "en": "Accounting services on a desktop display",
             "sk": "Stránka účtovných služieb na monitore"
@@ -1010,28 +974,6 @@
           "alt": {
             "en": "Scrolling through the Velox website",
             "sk": "Prehliadka webu Velox"
-          }
-        },
-        {
-          "name": "velox-web-comparison.jpg",
-          "type": "image/jpeg",
-          "url": "/media/dv/velox-web-comparison.jpg",
-          "id": "daddbcfc68b542a40d04f0ff2df5393c",
-          "size": 410164,
-          "alt": {
-            "en": "Comparing three service plans on a tablet",
-            "sk": "Porovnanie troch balíkov služieb na tablete"
-          }
-        },
-        {
-          "name": "velox-web-macro.jpg",
-          "type": "image/jpeg",
-          "url": "/media/dv/velox-web-macro.jpg",
-          "id": "c6cc7287d9653196822d02a1e702de4c",
-          "size": 311315,
-          "alt": {
-            "en": "An expanded answer and the contact page on mobile",
-            "sk": "Rozbalená odpoveď a kontaktná stránka na mobile"
           }
         }
       ],
@@ -1094,12 +1036,10 @@
       },
       "mediaLinks": {
         "file:2800ccd7caa88cb4c24ed4b8d6fd0f5c": 1,
-        "file:f2ca577632d583781e74b9d44422731f": 2,
-        "file:6741f60436c1d60ff1d374443a71d838": 3,
-        "file:6bf034c082dd1d7337878a4ebc14a635": 4,
-        "file:7b1221e90e14cd7d712729aefc394cfd": 5,
-        "file:daddbcfc68b542a40d04f0ff2df5393c": 6,
-        "file:c6cc7287d9653196822d02a1e702de4c": 7
+        "file:0304dc6bd5fa58f7b7b73471654cfa33": 3,
+        "file:ac210a7981a0e7a7629430701aaa864e": 4,
+        "file:a04e1be41c92d7a4d6a220a3f9ac89d8": 5,
+        "file:f2ca577632d583781e74b9d44422731f": 2
       }
     },
     {
@@ -2462,16 +2402,6 @@
         }
       ]
     },
-    "/media/dv/jay-macbook.mp4": {
-      "width": 1200,
-      "height": 1500,
-      "images": [
-        {
-          "width": 960,
-          "url": "/assets/dv/jay-macbook.mp4960.jpg"
-        }
-      ]
-    },
     "/media/dv/epic-barbers-12.png": {
       "width": 1920,
       "height": 1343,
@@ -2718,7 +2648,12 @@
           "width": 960,
           "url": "/assets/dv/norriv-video-2.mp4960.jpg"
         }
-      ]
+      ],
+      "video": {
+        "gallery": {
+          "url": "/assets/dv/norriv-video-2-gallery.mp4"
+        }
+      }
     },
     "/media/dv/epic-barbers-14.png": {
       "width": 1920,
@@ -3038,24 +2973,6 @@
         }
       ]
     },
-    "/media/dv/fridhaim-cover.jpg": {
-      "width": 1260,
-      "height": 882,
-      "images": [
-        {
-          "width": 480,
-          "url": "/assets/dv/fridhaim-cover.jpg480.jpg"
-        },
-        {
-          "width": 960,
-          "url": "/assets/dv/fridhaim-cover.jpg960.jpg"
-        },
-        {
-          "width": 1260,
-          "url": "/media/dv/fridhaim-cover.jpg"
-        }
-      ]
-    },
     "/media/dv/lava-stone-14.webp": {
       "width": 1920,
       "height": 1279,
@@ -3184,16 +3101,6 @@
         }
       ]
     },
-    "/media/dv/jay-massage.mp4": {
-      "width": 1260,
-      "height": 882,
-      "images": [
-        {
-          "width": 960,
-          "url": "/assets/dv/jay-massage.mp4960.jpg"
-        }
-      ]
-    },
     "/media/dv/aurean-journeys-4.mp4": {
       "width": 1624,
       "height": 1136,
@@ -3316,16 +3223,6 @@
         {
           "width": 1920,
           "url": "/media/dv/stable-labs-10.webp"
-        }
-      ]
-    },
-    "/media/dv/jay-services.mp4": {
-      "width": 1260,
-      "height": 882,
-      "images": [
-        {
-          "width": 960,
-          "url": "/assets/dv/jay-services.mp4960.jpg"
         }
       ]
     },
@@ -4080,7 +3977,12 @@
           "width": 1800,
           "url": "/media/dv/fridhaim-id-motion.jpg"
         }
-      ]
+      ],
+      "video": {
+        "gallery": {
+          "url": "/assets/dv/fridhaim-id-motion-gallery.mp4"
+        }
+      }
     },
     "/media/dv/fridhaim-sign.jpg": {
       "width": 2160,
@@ -4192,16 +4094,6 @@
         }
       ]
     },
-    "/media/dv/norriv-web-tablet.jpg": {
-      "width": 2048,
-      "height": 1434,
-      "images": [
-        {
-          "width": 2048,
-          "url": "/media/dv/norriv-web-tablet.jpg"
-        }
-      ]
-    },
     "/media/dv/norriv-web-trio.jpg": {
       "width": 2048,
       "height": 1434,
@@ -4232,16 +4124,6 @@
         }
       ]
     },
-    "/media/dv/jay-study-identity.png": {
-      "width": 2100,
-      "height": 1210,
-      "images": [
-        {
-          "width": 2100,
-          "url": "/media/dv/jay-study-identity.png"
-        }
-      ]
-    },
     "/media/dv/jay-study-mats.jpg": {
       "width": 2000,
       "height": 1320,
@@ -4249,16 +4131,6 @@
         {
           "width": 2000,
           "url": "/media/dv/jay-study-mats.jpg"
-        }
-      ]
-    },
-    "/media/dv/jay-study-icons.png": {
-      "width": 2100,
-      "height": 946,
-      "images": [
-        {
-          "width": 2100,
-          "url": "/media/dv/jay-study-icons.png"
         }
       ]
     },
@@ -4279,26 +4151,6 @@
         {
           "width": 2000,
           "url": "/media/dv/jay-study-mobile.jpg"
-        }
-      ]
-    },
-    "/media/dv/jay-study-tablet.jpg": {
-      "width": 2000,
-      "height": 1330,
-      "images": [
-        {
-          "width": 2000,
-          "url": "/media/dv/jay-study-tablet.jpg"
-        }
-      ]
-    },
-    "/media/dv/jay-study-oil.jpg": {
-      "width": 2000,
-      "height": 1390,
-      "images": [
-        {
-          "width": 2000,
-          "url": "/media/dv/jay-study-oil.jpg"
         }
       ]
     },
@@ -4382,16 +4234,6 @@
         }
       ]
     },
-    "/media/dv/aurean-journeys-web-alaska.jpg": {
-      "width": 1980,
-      "height": 1445,
-      "images": [
-        {
-          "width": 1980,
-          "url": "/media/dv/aurean-journeys-web-alaska.jpg"
-        }
-      ]
-    },
     "/media/dv/aurean-journeys-web-fleet.jpg": {
       "width": 1980,
       "height": 1366,
@@ -4432,16 +4274,6 @@
         }
       ]
     },
-    "/media/dv/villa-poton-web-tablet.jpg": {
-      "width": 1980,
-      "height": 1386,
-      "images": [
-        {
-          "width": 1980,
-          "url": "/media/dv/villa-poton-web-tablet.jpg"
-        }
-      ]
-    },
     "/media/dv/villa-poton-web-services.jpg": {
       "width": 1980,
       "height": 1323,
@@ -4449,76 +4281,6 @@
         {
           "width": 1980,
           "url": "/media/dv/villa-poton-web-services.jpg"
-        }
-      ]
-    },
-    "/media/dv/villa-poton-web-menu.jpg": {
-      "width": 1980,
-      "height": 1386,
-      "images": [
-        {
-          "width": 1980,
-          "url": "/media/dv/villa-poton-web-menu.jpg"
-        }
-      ]
-    },
-    "/media/dv/villa-poton-web-booking.jpg": {
-      "width": 1980,
-      "height": 1238,
-      "images": [
-        {
-          "width": 1980,
-          "url": "/media/dv/villa-poton-web-booking.jpg"
-        }
-      ]
-    },
-    "/media/dv/velox-web-duo.jpg": {
-      "width": 2048,
-      "height": 1475,
-      "images": [
-        {
-          "width": 2048,
-          "url": "/media/dv/velox-web-duo.jpg"
-        }
-      ]
-    },
-    "/media/dv/velox-web-navigation.mp4": {
-      "width": 1800,
-      "height": 1080,
-      "images": [
-        {
-          "width": 1800,
-          "url": "/media/dv/velox-web-navigation.jpg"
-        }
-      ]
-    },
-    "/media/dv/velox-web-services.jpg": {
-      "width": 2048,
-      "height": 1464,
-      "images": [
-        {
-          "width": 2048,
-          "url": "/media/dv/velox-web-services.jpg"
-        }
-      ]
-    },
-    "/media/dv/velox-web-comparison.jpg": {
-      "width": 2048,
-      "height": 1372,
-      "images": [
-        {
-          "width": 2048,
-          "url": "/media/dv/velox-web-comparison.jpg"
-        }
-      ]
-    },
-    "/media/dv/velox-web-macro.jpg": {
-      "width": 2048,
-      "height": 1249,
-      "images": [
-        {
-          "width": 2048,
-          "url": "/media/dv/velox-web-macro.jpg"
         }
       ]
     },
@@ -4559,6 +4321,116 @@
         {
           "width": 2048,
           "url": "/media/dv/alfred-product-privacy.jpg"
+        }
+      ]
+    },
+    "/media/dv/jay-study-palette.png": {
+      "width": 2100,
+      "height": 1210,
+      "images": [
+        {
+          "width": 2100,
+          "url": "/media/dv/jay-study-palette.png"
+        }
+      ]
+    },
+    "/media/dv/jay-study-booking.mp4": {
+      "width": 1800,
+      "height": 1180,
+      "images": [
+        {
+          "width": 1800,
+          "url": "/media/dv/jay-study-booking.jpg"
+        }
+      ]
+    },
+    "/media/dv/aurean-journeys-web-destinations.jpg": {
+      "width": 1980,
+      "height": 1396,
+      "images": [
+        {
+          "width": 1980,
+          "url": "/media/dv/aurean-journeys-web-destinations.jpg"
+        }
+      ]
+    },
+    "/media/dv/aurean-journeys-web-catalog.jpg": {
+      "width": 1980,
+      "height": 1303,
+      "images": [
+        {
+          "width": 1980,
+          "url": "/media/dv/aurean-journeys-web-catalog.jpg"
+        }
+      ]
+    },
+    "/media/dv/aurean-journeys-web-itinerary.jpg": {
+      "width": 1980,
+      "height": 1434,
+      "images": [
+        {
+          "width": 1980,
+          "url": "/media/dv/aurean-journeys-web-itinerary.jpg"
+        }
+      ]
+    },
+    "/media/dv/villa-poton-web-restaurant.jpg": {
+      "width": 1980,
+      "height": 1386,
+      "images": [
+        {
+          "width": 1980,
+          "url": "/media/dv/villa-poton-web-restaurant.jpg"
+        }
+      ]
+    },
+    "/media/dv/villa-poton-web-pizza.jpg": {
+      "width": 1980,
+      "height": 1386,
+      "images": [
+        {
+          "width": 1980,
+          "url": "/media/dv/villa-poton-web-pizza.jpg"
+        }
+      ]
+    },
+    "/media/dv/villa-poton-web-stay.jpg": {
+      "width": 1980,
+      "height": 1346,
+      "images": [
+        {
+          "width": 1980,
+          "url": "/media/dv/villa-poton-web-stay.jpg"
+        }
+      ]
+    },
+    "/media/dv/velox-web-duo-live.jpg": {
+      "width": 2048,
+      "height": 1475,
+      "images": [
+        {
+          "width": 2048,
+          "url": "/media/dv/velox-web-duo-live.jpg"
+        }
+      ]
+    },
+    "/media/dv/velox-web-interactions.mp4": {
+      "width": 1800,
+      "height": 1080,
+      "images": [
+        {
+          "width": 1800,
+          "url": "/media/dv/velox-web-interactions.jpg"
+        }
+      ]
+    },
+    "/media/dv/velox-web-services-live.jpg": {
+      "width": 2048,
+      "height": 1464,
+      "images": [
+        {
+          "width": 2048,
+          "url": "/media/dv/velox-web-services-live.jpg"
         }
       ]
     }
