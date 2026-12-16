@@ -107,14 +107,14 @@
           }
         },
         {
-          "name": "fridhaim-intro.mp4",
+          "name": "fridhaim-web-tour.mp4",
           "type": "video/mp4",
-          "url": "/media/dv/fridhaim-intro.mp4",
-          "id": "e636b68e609d87bfd2491f0068e649df",
-          "size": 382621,
+          "url": "/media/dv/fridhaim-web-tour.mp4",
+          "id": "26f59019f8562c033e47040b128b957c",
+          "size": 12856299,
           "alt": {
-            "en": "Opening animation of the Fridhaim website",
-            "sk": "Úvodná animácia webu Fridhaim"
+            "en": "Fridhaim Studio website tour with animated line illustrations, interactive services and navigation",
+            "sk": "Prehliadka webu Fridhaim Studio s pohyblivými ilustráciami, prepínaním služieb a otvorením menu"
           }
         },
         {
@@ -126,17 +126,6 @@
           "alt": {
             "en": "Services, homepage and contact on mobile",
             "sk": "Služby, úvodná stránka a kontakt na mobile"
-          }
-        },
-        {
-          "name": "fridhaim-motion.mp4",
-          "type": "video/mp4",
-          "url": "/media/dv/fridhaim-motion.mp4",
-          "id": "b691e3920b3bbea867b27ce82986e483",
-          "size": 620130,
-          "alt": {
-            "en": "Homepage interactions and animated graphics",
-            "sk": "Interakcie a animovaná grafika úvodnej stránky"
           }
         },
         {
@@ -209,8 +198,7 @@
         ]
       },
       "mediaLinks": {
-        "file:e636b68e609d87bfd2491f0068e649df": 1,
-        "file:b691e3920b3bbea867b27ce82986e483": 2,
+        "file:26f59019f8562c033e47040b128b957c": 1,
         "file:df82b7f8225f5dafb29216a241a4f560": 3,
         "file:463edd974dfec8ea28946e5bb6a04468": 4,
         "file:49d2c21dca22f0aa853b703fe03021cf": 5,
@@ -2835,16 +2823,6 @@
         }
       ]
     },
-    "/media/dv/fridhaim-motion.mp4": {
-      "width": 1260,
-      "height": 882,
-      "images": [
-        {
-          "width": 960,
-          "url": "/assets/dv/fridhaim-motion.mp4960.jpg"
-        }
-      ]
-    },
     "/media/dv/stable-labs.jpg": {
       "width": 1920,
       "height": 1343,
@@ -2906,16 +2884,6 @@
         {
           "width": 1920,
           "url": "/media/dv/lava-stone-6.webp"
-        }
-      ]
-    },
-    "/media/dv/fridhaim-intro.mp4": {
-      "width": 1260,
-      "height": 882,
-      "images": [
-        {
-          "width": 960,
-          "url": "/assets/dv/fridhaim-intro.mp4960.jpg"
         }
       ]
     },
@@ -4424,6 +4392,16 @@
           "poster": "/assets/dv/norriv-web-tour-gallery.jpg"
         }
       }
+    },
+    "/media/dv/fridhaim-web-tour.mp4": {
+      "width": 1800,
+      "height": 1260,
+      "images": [
+        {
+          "width": 1800,
+          "url": "/media/dv/fridhaim-web-tour.jpg"
+        }
+      ]
     }
   },
   "categories": []
