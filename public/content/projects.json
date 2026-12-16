@@ -242,28 +242,135 @@
       },
       "files": [
         {
+          "name": "jay-study-kinetic.mp4",
+          "type": "video/mp4",
+          "url": "/media/dv/jay-study-kinetic.mp4",
+          "id": "458acab4b6012fcffee5e3345131d3f6",
+          "size": 1149744,
+          "alt": {
+            "en": "The JAY symbol opens into three animated service icons.",
+            "sk": "Symbol JAY sa rozvinie do troch animovaných ikon služieb."
+          }
+        },
+        {
+          "name": "jay-study-sign.jpg",
+          "type": "image/jpeg",
+          "url": "/media/dv/jay-study-sign.jpg",
+          "id": "1a2b487ad1aac6b9f0b27abfff3cfd4f",
+          "size": 251845,
+          "alt": {
+            "en": "Concept for a circular JAY sign at the studio entrance.",
+            "sk": "Návrh kruhového vývesného štítu JAY pri vstupe do štúdia."
+          }
+        },
+        {
+          "name": "jay-study-identity.png",
+          "type": "image/png",
+          "url": "/media/dv/jay-study-identity.png",
+          "id": "d7d69f2d0ba0a4288159fc94da704fa1",
+          "size": 79549,
+          "alt": {
+            "en": "The refined JAY symbol, wordmark and three service colours.",
+            "sk": "Upravený symbol JAY, logotyp a tri farby služieb."
+          }
+        },
+        {
+          "name": "jay-study-mats.jpg",
+          "type": "image/jpeg",
+          "url": "/media/dv/jay-study-mats.jpg",
+          "id": "9aa64eb0a56cfde50bcb29865c874a64",
+          "size": 366700,
+          "alt": {
+            "en": "Concept for exercise mat sleeves with the JAY service icons.",
+            "sk": "Návrh pásov s ikonami JAY na podložkách na cvičenie."
+          }
+        },
+        {
+          "name": "jay-study-icons.png",
+          "type": "image/png",
+          "url": "/media/dv/jay-study-icons.png",
+          "id": "6ea62c4868ee2d98159050558efa9890",
+          "size": 113005,
+          "alt": {
+            "en": "Icons for exercise, massage and a combined session.",
+            "sk": "Ikony pre cvičenie, masáž a kombináciu oboch služieb."
+          }
+        },
+        {
+          "name": "jay-study-passes.jpg",
+          "type": "image/jpeg",
+          "url": "/media/dv/jay-study-passes.jpg",
+          "id": "74e9d83192c5a4c3efe813cd4efc090e",
+          "size": 364063,
+          "alt": {
+            "en": "Gift voucher concepts in the colour of each JAY service.",
+            "sk": "Návrhy darčekových poukazov vo farbách jednotlivých služieb JAY."
+          }
+        },
+        {
           "name": "jay-services.mp4",
           "type": "video/mp4",
           "url": "/media/dv/jay-services.mp4",
           "id": "8c325901efe8654295fe77f18d7f0ae8",
-          "size": 100597
+          "size": 100597,
+          "alt": {
+            "en": "Choosing a service in the JAY booking system.",
+            "sk": "Výber služby v rezervačnom systéme JAY."
+          }
+        },
+        {
+          "name": "jay-study-mobile.jpg",
+          "type": "image/jpeg",
+          "url": "/media/dv/jay-study-mobile.jpg",
+          "id": "4ca09dcd810821fa59a30ea540eaba35",
+          "size": 452450,
+          "alt": {
+            "en": "The booking homepage and service selection on two mobile screens.",
+            "sk": "Úvod rezervácie a výber služby na dvoch mobilných obrazovkách."
+          }
         },
         {
           "name": "jay-massage.mp4",
           "type": "video/mp4",
           "url": "/media/dv/jay-massage.mp4",
           "id": "3559c6ddc41be8ed542359c945711638",
-          "size": 68941
+          "size": 68941,
+          "alt": {
+            "en": "Selecting the areas to focus on during a massage.",
+            "sk": "Výber častí tela, na ktoré sa má masáž zamerať."
+          }
+        },
+        {
+          "name": "jay-study-tablet.jpg",
+          "type": "image/jpeg",
+          "url": "/media/dv/jay-study-tablet.jpg",
+          "id": "c43e07f19534eff1cf755a204b8615fd",
+          "size": 392619,
+          "alt": {
+            "en": "Interactive body map and massage booking summary on a tablet.",
+            "sk": "Interaktívna mapa tela a prehľad rezervácie masáže na tablete."
+          }
+        },
+        {
+          "name": "jay-study-oil.jpg",
+          "type": "image/jpeg",
+          "url": "/media/dv/jay-study-oil.jpg",
+          "id": "316747ee490cdbd30623e284532f15f0",
+          "size": 226134,
+          "alt": {
+            "en": "Massage oil packaging concept with the terracotta JAY massage icon.",
+            "sk": "Návrh obalu masážneho oleja s terakotovou ikonou masáže JAY."
+          }
         }
       ],
-      "description": "I designed and built a booking system for movement sessions and massage. Clients choose a service, specify the areas they want to focus on for a massage, pick an available time and send a booking request. I refined the logo and animated the service icons and transitions. I also built an installable admin app (PWA) for reviewing requests, confirming appointments and communicating with clients.",
+      "description": "For JAY, I refined the logo and animated the icons for exercise, massage and a session combining both. Each colour follows the client through the booking. For a massage, they can mark areas on a body map before picking a time. I built the booking flow and an installable app for managing requests, appointments and messages. The sign, gift vouchers and packaging are concepts for the studio.",
       "descriptions": {
         "en": [
           {
             "type": "client",
             "children": [
               {
-                "text": "Client: J"
+                "text": "Client: JAY"
               }
             ]
           },
@@ -271,7 +378,7 @@
             "type": "paragraph",
             "children": [
               {
-                "text": "I designed and built a booking system for movement sessions and massage. Clients choose a service, specify the areas they want to focus on for a massage, pick an available time and send a booking request. I refined the logo and animated the service icons and transitions. I also built an installable admin app (PWA) for reviewing requests, confirming appointments and communicating with clients."
+                "text": "For JAY, I refined the logo and animated the icons for exercise, massage and a session combining both. Each colour follows the client through the booking. For a massage, they can mark areas on a body map before picking a time. I built the booking flow and an installable app for managing requests, appointments and messages. The sign, gift vouchers and packaging are concepts for the studio."
               }
             ]
           },
@@ -290,7 +397,7 @@
             "type": "client",
             "children": [
               {
-                "text": "Klient: J"
+                "text": "Klient: JAY"
               }
             ]
           },
@@ -298,7 +405,7 @@
             "type": "paragraph",
             "children": [
               {
-                "text": "Navrhol a vyvinul som rezervačný systém na pohybové cvičenia a masáže. Klienti si vyberú službu, pri masáži označia oblasti, ktorým sa chcú venovať, zvolia voľný termín a odošlú žiadosť o rezerváciu. Upravil som logo a animoval ikony služieb aj prechody medzi krokmi. Vytvoril som aj inštalovateľnú administráciu (PWA) na kontrolu žiadostí, potvrdzovanie termínov a komunikáciu s klientmi."
+                "text": "Pre JAY som upravil logo a rozhýbal ikony cvičenia, masáže a ich kombinácie. Farba vybranej služby sprevádza klienta celou rezerváciou. Pri masáži si ešte pred výberom termínu priamo na postave označí, ktorým miestam sa chce venovať. Okrem rezervačného systému som vytvoril aj aplikáciu na správu žiadostí, termínov a správ. Vývesný štít, poukazy a obaly sú návrhy pre štúdio."
               }
             ]
           },
@@ -315,7 +422,16 @@
       },
       "mediaLinks": {
         "file:8c325901efe8654295fe77f18d7f0ae8": 1,
-        "file:3559c6ddc41be8ed542359c945711638": 2
+        "file:3559c6ddc41be8ed542359c945711638": 2,
+        "file:458acab4b6012fcffee5e3345131d3f6": 3,
+        "file:1a2b487ad1aac6b9f0b27abfff3cfd4f": 4,
+        "file:d7d69f2d0ba0a4288159fc94da704fa1": 5,
+        "file:9aa64eb0a56cfde50bcb29865c874a64": 6,
+        "file:6ea62c4868ee2d98159050558efa9890": 7,
+        "file:74e9d83192c5a4c3efe813cd4efc090e": 8,
+        "file:4ca09dcd810821fa59a30ea540eaba35": 9,
+        "file:c43e07f19534eff1cf755a204b8615fd": 10,
+        "file:316747ee490cdbd30623e284532f15f0": 11
       }
     },
     {
@@ -339,31 +455,91 @@
           "type": "video/mp4",
           "url": "/media/dv/aurean-journeys.mp4",
           "id": "130271941f35b3b9511aba306604901f",
-          "size": 17533288
+          "size": 17533288,
+          "alt": {
+            "en": "Aurean Journeys homepage and cruise search",
+            "sk": "Úvodná stránka Aurean Journeys a vyhľadávanie plavieb"
+          }
+        },
+        {
+          "name": "aurean-journeys-web-display.jpg",
+          "type": "image/jpeg",
+          "url": "/media/dv/aurean-journeys-web-display.jpg",
+          "id": "383fbec07d6729807c33e45a7bbb8fbe",
+          "size": 318999,
+          "alt": {
+            "en": "The Aurean Journeys homepage on a desktop display",
+            "sk": "Úvodná stránka Aurean Journeys na monitore"
+          }
         },
         {
           "name": "aurean-journeys-3.png",
           "type": "image/png",
           "url": "/media/dv/aurean-journeys-3.png",
           "id": "1aa264790aea7b64b5029c05d8a47f8c",
-          "size": 808474
+          "size": 808474,
+          "alt": {
+            "en": "Cruise itineraries, destinations and route maps",
+            "sk": "Programy plavieb, destinácie a mapy trás"
+          }
+        },
+        {
+          "name": "aurean-journeys-web-alaska.jpg",
+          "type": "image/jpeg",
+          "url": "/media/dv/aurean-journeys-web-alaska.jpg",
+          "id": "a048fb60005e7aa2fabbd3f002f471ea",
+          "size": 396128,
+          "alt": {
+            "en": "Alaska destination guide on a tablet",
+            "sk": "Sprievodca Aljaškou na tablete"
+          }
         },
         {
           "name": "aurean-journeys-4.mp4",
           "type": "video/mp4",
           "url": "/media/dv/aurean-journeys-4.mp4",
           "id": "45290e5cf122c1c69bc0b56f02885c16",
-          "size": 21129957
+          "size": 21129957,
+          "alt": {
+            "en": "Explora Journeys cruise presentation on the website",
+            "sk": "Prezentácia plavieb Explora Journeys na webe"
+          }
+        },
+        {
+          "name": "aurean-journeys-web-fleet.jpg",
+          "type": "image/jpeg",
+          "url": "/media/dv/aurean-journeys-web-fleet.jpg",
+          "id": "24f4d8fdee1897db502ee90f6bd7f0bb",
+          "size": 477236,
+          "alt": {
+            "en": "Three mobile views of the cruise lines and destinations",
+            "sk": "Plavebné spoločnosti a destinácie na troch mobilných obrazovkách"
+          }
         },
         {
           "name": "aurean-journeys-4.png",
           "type": "image/png",
           "url": "/media/dv/aurean-journeys-4.png",
           "id": "4413d364b85c3de8252be40f607fb459",
-          "size": 598762
+          "size": 598762,
+          "alt": {
+            "en": "The MSC Yacht Club section on desktop",
+            "sk": "Sekcia MSC Yacht Club v počítačovej verzii webu"
+          }
+        },
+        {
+          "name": "aurean-journeys-web-explora.jpg",
+          "type": "image/jpeg",
+          "url": "/media/dv/aurean-journeys-web-explora.jpg",
+          "id": "9109b6fe3942efd9036c32b2bf67d628",
+          "size": 418940,
+          "alt": {
+            "en": "The Explora Journeys page with a pool deck seen from above",
+            "sk": "Stránka Explora Journeys so záberom na bazén zhora"
+          }
         }
       ],
-      "description": "This project was about translating the feeling of exclusivity and refined travel into a digital experience. I designed and developed the front-end of the website for a newly established luxury travel brand, shaping its online presence from the ground up. The focus was on creating an atmosphere of elegance and trust while ensuring the journey through the website feels as seamless and intentional as the voyages themselves. If you want to see more, visit Aurean Journeys website directly.",
+      "description": "Some travellers start with a destination. Others already know which ship they want to sail on. I designed and built the front end for Aurean Journeys with both starting points in mind. Large photographs introduce each place, while maps and day-by-day itineraries let visitors follow a route from port to port, even on a phone.",
       "descriptions": {
         "en": [
           {
@@ -378,7 +554,7 @@
             "type": "paragraph",
             "children": [
               {
-                "text": "This project was about translating the feeling of exclusivity and refined travel into a digital experience. I designed and developed the front-end of the website for a newly established luxury travel brand, shaping its online presence from the ground up. The focus was on creating an atmosphere of elegance and trust while ensuring the journey through the website feels as seamless and intentional as the voyages themselves. If you want to see more, visit Aurean Journeys website directly."
+                "text": "Some travellers start with a destination. Others already know which ship they want to sail on. I designed and built the front end for Aurean Journeys with both starting points in mind. Large photographs introduce each place, while maps and day-by-day itineraries let visitors follow a route from port to port, even on a phone."
               }
             ]
           },
@@ -405,7 +581,7 @@
             "type": "paragraph",
             "children": [
               {
-                "text": "Tento projekt bol o preložení pocitu exkluzivity a vycibreného cestovania do digitálneho zážitku. Navrhol a vyvinul som front-end webu pre novovzniknutú značku luxusného cestovania a formoval jej online prezentáciu od základov. Dôraz bol kladený na atmosféru elegancie a dôvery, pričom prechod webom mal pôsobiť rovnako plynulo a premyslene ako samotné cesty. Ak chcete vidieť viac, navštívte web Aurean Journeys priamo."
+                "text": "Niekto si vyberá plavbu podľa toho, kam sa chce pozrieť. Iný už presne vie, na akej lodi sa chce plaviť. Pre Aurean Journeys som navrhol a naprogramoval rozhranie webu s oboma cestami výberu. Veľké fotografie približujú jednotlivé destinácie. Na mape a v programe po dňoch sa dá trasa sledovať od prístavu k prístavu aj na mobile."
               }
             ]
           },
@@ -424,13 +600,17 @@
         "file:130271941f35b3b9511aba306604901f": 1,
         "file:1aa264790aea7b64b5029c05d8a47f8c": 2,
         "file:45290e5cf122c1c69bc0b56f02885c16": 3,
-        "file:4413d364b85c3de8252be40f607fb459": 4
+        "file:4413d364b85c3de8252be40f607fb459": 4,
+        "file:383fbec07d6729807c33e45a7bbb8fbe": 5,
+        "file:a048fb60005e7aa2fabbd3f002f471ea": 6,
+        "file:24f4d8fdee1897db502ee90f6bd7f0bb": 7,
+        "file:9109b6fe3942efd9036c32b2bf67d628": 8
       }
     },
     {
       "id": "2a8498c19613ed9697bc5a5853abb7d2",
       "slug": "villa-poton",
-      "title": "Villa Potôn",
+      "title": "Villa Potôň",
       "year": "2024, 2 months",
       "categories": [
         "Web design and development"
@@ -448,24 +628,87 @@
           "type": "video/mp4",
           "url": "/media/dv/villa-poton-2.mp4",
           "id": "ad1e0dec6e071926b813fd83ad13b177",
-          "size": 21498808
+          "size": 21498808,
+          "alt": {
+            "en": "A tour of the Villa Potôň website",
+            "sk": "Prehliadka webu Villa Potôň"
+          }
         },
         {
-          "name": "villa-poton.jpg",
+          "name": "villa-poton-web-hero.jpg",
           "type": "image/jpeg",
-          "url": "/media/dv/villa-poton.jpg",
-          "id": "c9acce5198f715877ab172bfb91fbbae",
-          "size": 129389
+          "url": "/media/dv/villa-poton-web-hero.jpg",
+          "id": "877c2e8ec73709ecbcaf8f90c4247bd5",
+          "size": 427687,
+          "alt": {
+            "en": "Villa Potôň homepage on a laptop",
+            "sk": "Úvodná stránka Villa Potôň na notebooku"
+          }
+        },
+        {
+          "name": "villa-poton-web-phones.jpg",
+          "type": "image/jpeg",
+          "url": "/media/dv/villa-poton-web-phones.jpg",
+          "id": "cf13e73736569e4e15b56f26a3e53ff8",
+          "size": 538734,
+          "alt": {
+            "en": "The welcome message and guesthouse photos on mobile",
+            "sk": "Privítanie a fotografie penziónu na mobile"
+          }
+        },
+        {
+          "name": "villa-poton-web-tablet.jpg",
+          "type": "image/jpeg",
+          "url": "/media/dv/villa-poton-web-tablet.jpg",
+          "id": "0c5a991b5403e524e99aa9b71391b32c",
+          "size": 496192,
+          "alt": {
+            "en": "The Villa Potôň restaurant page on a tablet",
+            "sk": "Stránka reštaurácie Villa Potôň na tablete"
+          }
+        },
+        {
+          "name": "villa-poton-web-services.jpg",
+          "type": "image/jpeg",
+          "url": "/media/dv/villa-poton-web-services.jpg",
+          "id": "cbd9e33bb8c8eb952bac04823c77d143",
+          "size": 396955,
+          "alt": {
+            "en": "Three mobile screens showing rooms, breakfast and activities on Žitný ostrov",
+            "sk": "Tri mobilné obrazovky s ponukou ubytovania, raňajok a aktivít na Žitnom ostrove"
+          }
+        },
+        {
+          "name": "villa-poton-web-menu.jpg",
+          "type": "image/jpeg",
+          "url": "/media/dv/villa-poton-web-menu.jpg",
+          "id": "e9b93eb7b4113ffbab22b5319656bef6",
+          "size": 434313,
+          "alt": {
+            "en": "Neapolitan pizza and a table booking link on the restaurant page",
+            "sk": "Neapolská pizza a rezervácia stola na stránke reštaurácie"
+          }
+        },
+        {
+          "name": "villa-poton-web-booking.jpg",
+          "type": "image/jpeg",
+          "url": "/media/dv/villa-poton-web-booking.jpg",
+          "id": "39eaaa5db84d0eb28bc7af7e0ca9e75f",
+          "size": 340102,
+          "alt": {
+            "en": "Room booking button on the mobile site",
+            "sk": "Tlačidlo na rezerváciu izby v mobilnej verzii webu"
+          }
         }
       ],
-      "description": "A quiet, editorial site for a contemporary stone villa, letting architecture and natural light carry the story through generous whitespace and serif typography.",
+      "description": "A weekend on Žitný ostrov or just a table for dinner? I designed and built the Villa Potôň website so guests can plan either visit. The rooms, breakfast and nearby activities sit together, while the restaurant has its own page with a direct route to book a table. The photos give guests a first look at the places where they’ll sleep and eat.",
       "descriptions": {
         "en": [
           {
             "type": "client",
             "children": [
               {
-                "text": "Client: Villa Potôn"
+                "text": "Client: Villa Potôň"
               }
             ]
           },
@@ -473,7 +716,7 @@
             "type": "paragraph",
             "children": [
               {
-                "text": "A quiet, editorial site for a contemporary stone villa, letting architecture and natural light carry the story through generous whitespace and serif typography."
+                "text": "A weekend on Žitný ostrov or just a table for dinner? I designed and built the Villa Potôň website so guests can plan either visit. The rooms, breakfast and nearby activities sit together, while the restaurant has its own page with a direct route to book a table. The photos give guests a first look at the places where they’ll sleep and eat."
               }
             ]
           },
@@ -492,7 +735,7 @@
             "type": "client",
             "children": [
               {
-                "text": "Klient: Villa Potôn"
+                "text": "Klient: Villa Potôň"
               }
             ]
           },
@@ -500,7 +743,7 @@
             "type": "paragraph",
             "children": [
               {
-                "text": "Tichý, editoriálny web pre súčasnú kamennú vilu, kde architektúra a prirodzené svetlo nesú príbeh prostredníctvom veľkorysého priestoru a serifovej typografie."
+                "text": "Víkend na Žitnom ostrove alebo len stôl na večeru? Pre Villa Potôň som navrhol a naprogramoval web, na ktorom si hostia naplánujú oboje. K izbám som priradil raňajky a tipy na výlety po okolí. Reštaurácia má vlastnú stránku, z ktorej sa dá rovno rezervovať stôl. Na mobile som nechal veľa priestoru fotografiám izieb aj jedál."
               }
             ]
           },
@@ -517,7 +760,12 @@
       },
       "mediaLinks": {
         "file:ad1e0dec6e071926b813fd83ad13b177": 1,
-        "file:c9acce5198f715877ab172bfb91fbbae": 2
+        "file:877c2e8ec73709ecbcaf8f90c4247bd5": 2,
+        "file:cf13e73736569e4e15b56f26a3e53ff8": 3,
+        "file:0c5a991b5403e524e99aa9b71391b32c": 4,
+        "file:cbd9e33bb8c8eb952bac04823c77d143": 5,
+        "file:e9b93eb7b4113ffbab22b5319656bef6": 6,
+        "file:39eaaa5db84d0eb28bc7af7e0ca9e75f": 7
       }
     },
     {
@@ -714,17 +962,80 @@
           "type": "image/jpeg",
           "url": "/media/dv/velox.jpg",
           "id": "2800ccd7caa88cb4c24ed4b8d6fd0f5c",
-          "size": 724935
+          "size": 724935,
+          "alt": {
+            "en": "Velox homepage on a laptop",
+            "sk": "Úvodná stránka Velox na notebooku"
+          }
+        },
+        {
+          "name": "velox-web-duo.jpg",
+          "type": "image/jpeg",
+          "url": "/media/dv/velox-web-duo.jpg",
+          "id": "6741f60436c1d60ff1d374443a71d838",
+          "size": 678167,
+          "alt": {
+            "en": "The Velox homepage and open mobile menu",
+            "sk": "Úvodná stránka a otvorené menu na mobile"
+          }
+        },
+        {
+          "name": "velox-web-navigation.mp4",
+          "type": "video/mp4",
+          "url": "/media/dv/velox-web-navigation.mp4",
+          "id": "6bf034c082dd1d7337878a4ebc14a635",
+          "size": 3606243,
+          "alt": {
+            "en": "From the services menu to the single-entry bookkeeping page",
+            "sk": "Cesta z ponuky služieb k jednoduchému účtovníctvu"
+          }
+        },
+        {
+          "name": "velox-web-services.jpg",
+          "type": "image/jpeg",
+          "url": "/media/dv/velox-web-services.jpg",
+          "id": "7b1221e90e14cd7d712729aefc394cfd",
+          "size": 387384,
+          "alt": {
+            "en": "Accounting services on a desktop display",
+            "sk": "Stránka účtovných služieb na monitore"
+          }
         },
         {
           "name": "velox-video.mp4",
           "type": "video/mp4",
           "url": "/media/dv/velox-video.mp4",
           "id": "f2ca577632d583781e74b9d44422731f",
-          "size": 7220060
+          "size": 7220060,
+          "alt": {
+            "en": "Scrolling through the Velox website",
+            "sk": "Prehliadka webu Velox"
+          }
+        },
+        {
+          "name": "velox-web-comparison.jpg",
+          "type": "image/jpeg",
+          "url": "/media/dv/velox-web-comparison.jpg",
+          "id": "daddbcfc68b542a40d04f0ff2df5393c",
+          "size": 410164,
+          "alt": {
+            "en": "Comparing three service plans on a tablet",
+            "sk": "Porovnanie troch balíkov služieb na tablete"
+          }
+        },
+        {
+          "name": "velox-web-macro.jpg",
+          "type": "image/jpeg",
+          "url": "/media/dv/velox-web-macro.jpg",
+          "id": "c6cc7287d9653196822d02a1e702de4c",
+          "size": 311315,
+          "alt": {
+            "en": "An expanded answer and the contact page on mobile",
+            "sk": "Rozbalená odpoveď a kontaktná stránka na mobile"
+          }
         }
       ],
-      "description": "This project was a website redesign for a long-established accounting company that wanted to modernize its online presence and communicate greater reliability and trust. The main goal was to improve the overall UX and navigation, making the site clearer and more intuitive. If you want to see more, visit Velox website directly.",
+      "description": "For the Velox redesign, I started with the question a business owner brings to an accounting firm. Which service do I need, what does it include and how much will it cost? I grouped related services in an expandable menu and gave each its own page. Visitors can compare three plans and find out how to switch accountants before getting in touch.",
       "descriptions": {
         "en": [
           {
@@ -739,7 +1050,7 @@
             "type": "paragraph",
             "children": [
               {
-                "text": "This project was a website redesign for a long-established accounting company that wanted to modernize its online presence and communicate greater reliability and trust. The main goal was to improve the overall UX and navigation, making the site clearer and more intuitive. If you want to see more, visit Velox website directly."
+                "text": "For the Velox redesign, I started with the question a business owner brings to an accounting firm. Which service do I need, what does it include and how much will it cost? I grouped related services in an expandable menu and gave each its own page. Visitors can compare three plans and find out how to switch accountants before getting in touch."
               }
             ]
           },
@@ -766,7 +1077,7 @@
             "type": "paragraph",
             "children": [
               {
-                "text": "Tento projekt bol redizajn webu pre etablovanú účtovnícku spoločnosť, ktorá chcela zmodernizovať svoju online prezentáciu a komunikovať väčšiu spoľahlivosť a dôveru. Hlavným cieľom bolo zlepšiť celkovú UX a navigáciu, aby bol web zrozumiteľnejší a intuitívnejší. Ak chcete vidieť viac, navštívte web Velox priamo."
+                "text": "Pri redizajne webu Velox som začal tým, čo podnikateľ potrebuje vedieť pri výbere účtovníka. Ktorá služba sa ho týka, čo zahŕňa a koľko stojí? Príbuzné služby som zoskupil do rozbaľovacieho menu. Každá má vlastnú stránku. Pred prvým kontaktom si návštevník môže porovnať tri balíky a zistiť, ako prebieha zmena účtovníka."
               }
             ]
           },
@@ -783,7 +1094,12 @@
       },
       "mediaLinks": {
         "file:2800ccd7caa88cb4c24ed4b8d6fd0f5c": 1,
-        "file:f2ca577632d583781e74b9d44422731f": 2
+        "file:f2ca577632d583781e74b9d44422731f": 2,
+        "file:6741f60436c1d60ff1d374443a71d838": 3,
+        "file:6bf034c082dd1d7337878a4ebc14a635": 4,
+        "file:7b1221e90e14cd7d712729aefc394cfd": 5,
+        "file:daddbcfc68b542a40d04f0ff2df5393c": 6,
+        "file:c6cc7287d9653196822d02a1e702de4c": 7
       }
     },
     {
@@ -809,31 +1125,91 @@
           "type": "image/png",
           "url": "/media/dv/alfred-iphone-screen-mockup-with-copy-v4.png",
           "id": "130909a29c72b7400e1deaf0a32cdc75",
-          "size": 2125930
+          "size": 2125930,
+          "alt": {
+            "en": "Alfred and its mobile dashboard",
+            "sk": "Alfred a jeho hlavná obrazovka na mobile"
+          }
         },
         {
           "name": "alfred-app-icon-mockup-v3.png",
           "type": "image/png",
           "url": "/media/dv/alfred-app-icon-mockup-v3.png",
           "id": "6299053bc42946a7bf1ca9a23ee1238b",
-          "size": 813753
+          "size": 813753,
+          "alt": {
+            "en": "The Alfred icon on a phone’s home screen",
+            "sk": "Ikona aplikácie Alfred na ploche telefónu"
+          }
+        },
+        {
+          "name": "alfred-product-income.mp4",
+          "type": "video/mp4",
+          "url": "/media/dv/alfred-product-income.mp4",
+          "id": "30f814ae36f029462e3efd7aa2f7040e",
+          "size": 1212744,
+          "alt": {
+            "en": "Annual total and monthly income chart with sample figures",
+            "sk": "Ročný súčet a mesačný graf príjmov s ukážkovými údajmi"
+          }
         },
         {
           "name": "alfred-editorial-screen-grid-v3.png",
           "type": "image/png",
           "url": "/media/dv/alfred-editorial-screen-grid-v3.png",
           "id": "5eea195d1ae7712bfbed88df6a2dd105",
-          "size": 985471
+          "size": 985471,
+          "alt": {
+            "en": "Overview of projects, hours and estimates in Alfred",
+            "sk": "Prehľad projektov, hodín a odhadov v aplikácii Alfred"
+          }
+        },
+        {
+          "name": "alfred-product-project.jpg",
+          "type": "image/jpeg",
+          "url": "/media/dv/alfred-product-project.jpg",
+          "id": "ad68ae11783e11de10497ed67e53ca10",
+          "size": 420926,
+          "alt": {
+            "en": "Partial payment on an example project for North Studio",
+            "sk": "Čiastočná úhrada na ukážkovom projekte North Studio"
+          }
         },
         {
           "name": "alfred-three-iphone-mockup-v3.png",
           "type": "image/png",
           "url": "/media/dv/alfred-three-iphone-mockup-v3.png",
           "id": "70733c859641f08045c6ba1f202a0a21",
-          "size": 1064445
+          "size": 1064445,
+          "alt": {
+            "en": "Three mobile views of income, time tracking and project payments",
+            "sk": "Príjmy, odpracované hodiny a platby na troch obrazovkách"
+          }
+        },
+        {
+          "name": "alfred-product-trend.mp4",
+          "type": "video/mp4",
+          "url": "/media/dv/alfred-product-trend.mp4",
+          "id": "f1f61673915d3f17e6a9372e6f1fa3a2",
+          "size": 769916,
+          "alt": {
+            "en": "A twelve-month trend in an illustrative home value estimate",
+            "sk": "Vývoj ukážkového odhadu hodnoty nehnuteľnosti za dvanásť mesiacov"
+          }
+        },
+        {
+          "name": "alfred-product-privacy.jpg",
+          "type": "image/jpeg",
+          "url": "/media/dv/alfred-product-privacy.jpg",
+          "id": "18c50b068195dd2c0064f287268b34fd",
+          "size": 307137,
+          "alt": {
+            "en": "Alfred’s second lock on the device",
+            "sk": "Druhé uzamknutie aplikácie Alfred na zariadení"
+          }
         }
       ],
-      "description": "Alfred is a private, mobile-first finance companion I designed and built to replace fragmented project and income notes. It brings projects, invoices, partial payments, yearly history, forecasts and a regularly updated estimate of property value into one installable PWA. The experience was shaped around fast daily entry, a clear financial overview and privacy, with owner-only access and a second device-level lock.",
+      "description": "I built Alfred to answer a question I kept piecing together from notes and invoices. How much of a project has actually been paid? I can log hours and partial payments on my phone, compare years, forecast income and follow an updated property estimate. I made the app installable, restricted access to myself and added a second lock on the device. All figures shown here are examples.",
       "descriptions": {
         "en": [
           {
@@ -848,7 +1224,7 @@
             "type": "paragraph",
             "children": [
               {
-                "text": "Alfred is a private, mobile-first finance companion I designed and built to replace fragmented project and income notes. It brings projects, invoices, partial payments, yearly history, forecasts and a regularly updated estimate of property value into one installable PWA. The experience was shaped around fast daily entry, a clear financial overview and privacy, with owner-only access and a second device-level lock."
+                "text": "I built Alfred to answer a question I kept piecing together from notes and invoices. How much of a project has actually been paid? I can log hours and partial payments on my phone, compare years, forecast income and follow an updated property estimate. I made the app installable, restricted access to myself and added a second lock on the device. All figures shown here are examples."
               }
             ]
           }
@@ -866,7 +1242,7 @@
             "type": "paragraph",
             "children": [
               {
-                "text": "Alfred je súkromný finančný pomocník navrhnutý primárne pre mobil, ktorý som vytvoril ako náhradu za roztrúsené poznámky o projektoch a príjmoch. Spája projekty, fakturácie, čiastočné platby, históriu rokov, odhady príjmov a pravidelne aktualizovaný odhad hodnoty nehnuteľnosti do jednej inštalovateľnej PWA aplikácie. Celý zážitok je postavený na rýchlom každodennom zadávaní, jasnom finančnom prehľade a súkromí, s prístupom iba pre vlastníka a druhou vrstvou ochrany na úrovni zariadenia."
+                "text": "Koľko mi už z tejto zákazky zaplatili? Odpoveď som vždy skladal z poznámok a faktúr, až som si navrhol a naprogramoval Alfreda. V mobile si zapisujem hodiny a čiastočné úhrady, porovnávam roky a sledujem odhad príjmov aj hodnoty nehnuteľnosti. Aplikáciu si môžem nainštalovať. Prístup mám len ja a na zariadení ju chráni ešte druhý zámok. Všetky údaje v ukážkach sú ilustračné."
               }
             ]
           }
@@ -876,7 +1252,11 @@
         "file:130909a29c72b7400e1deaf0a32cdc75": 1,
         "file:6299053bc42946a7bf1ca9a23ee1238b": 2,
         "file:5eea195d1ae7712bfbed88df6a2dd105": 3,
-        "file:70733c859641f08045c6ba1f202a0a21": 4
+        "file:70733c859641f08045c6ba1f202a0a21": 4,
+        "file:30f814ae36f029462e3efd7aa2f7040e": 5,
+        "file:ad68ae11783e11de10497ed67e53ca10": 6,
+        "file:f1f61673915d3f17e6a9372e6f1fa3a2": 7,
+        "file:18c50b068195dd2c0064f287268b34fd": 8
       }
     },
     {
@@ -1097,45 +1477,146 @@
           "type": "video/mp4",
           "url": "/media/dv/ethereum-bratislava-1.mp4",
           "id": "8558142aba108e771f44dfa4f5eb4141",
-          "size": 1281206
+          "size": 1281206,
+          "alt": {
+            "en": "Ethereum Bratislava logo animation",
+            "sk": "Animácia loga Ethereum Bratislava"
+          }
+        },
+        {
+          "name": "ethereum-bratislava-study-stage.jpg",
+          "type": "image/jpeg",
+          "url": "/media/dv/ethereum-bratislava-study-stage.jpg",
+          "id": "98b5f0cda372fed905450c9c65f49257",
+          "size": 334412,
+          "alt": {
+            "en": "Stage concept with a widescreen backdrop and two illuminated banners",
+            "sk": "Návrh pódia so širokouhlou obrazovkou a dvoma svetelnými panelmi"
+          }
+        },
+        {
+          "name": "ethereum-bratislava-study-system.png",
+          "type": "image/png",
+          "url": "/media/dv/ethereum-bratislava-study-system.png",
+          "id": "b6941d8b2b0179863825c5dc9e832b1d",
+          "size": 134756,
+          "alt": {
+            "en": "Logo grid, ETHBA wordmark and horizontal logo",
+            "sk": "Konštrukčná mriežka symbolu, nápis ETHBA a horizontálna verzia loga"
+          }
+        },
+        {
+          "name": "ethereum-bratislava-study-pin.jpg",
+          "type": "image/jpeg",
+          "url": "/media/dv/ethereum-bratislava-study-pin.jpg",
+          "id": "633729a03e293855ed1bc41926e72de8",
+          "size": 693321,
+          "alt": {
+            "en": "Black enamel pin concept with the Bratislava UFO inside the Ethereum diamond",
+            "sk": "Návrh smaltovaného odznaku s bratislavským UFO v diamante Etherea"
+          }
         },
         {
           "name": "ethereum-bratislava-2.mp4",
           "type": "video/mp4",
           "url": "/media/dv/ethereum-bratislava-2.mp4",
           "id": "6b68c1812736d5c2f241be0c74633e05",
-          "size": 3718934
+          "size": 3718934,
+          "alt": {
+            "en": "Animated black silhouettes from the visual identity",
+            "sk": "Animácia čiernych geometrických tvarov z vizuálnej identity"
+          }
+        },
+        {
+          "name": "ethereum-bratislava-study-blades.jpg",
+          "type": "image/jpeg",
+          "url": "/media/dv/ethereum-bratislava-study-blades.jpg",
+          "id": "58e62a5d3e6562b7934e011ef7c15a61",
+          "size": 406795,
+          "alt": {
+            "en": "Wayfinding concept for the conference, hackathon and workshops",
+            "sk": "Návrh navigačných tabúľ pre konferenciu, hackathon a workshopy"
+          }
         },
         {
           "name": "ethereum-bratislava-3.mp4",
           "type": "video/mp4",
           "url": "/media/dv/ethereum-bratislava-3.mp4",
           "id": "4503bae1adf746d636cfef246f299958",
-          "size": 319064
+          "size": 319064,
+          "alt": {
+            "en": "Animated colour palette for Ethereum Bratislava",
+            "sk": "Animovaná farebná paleta Ethereum Bratislava"
+          }
+        },
+        {
+          "name": "ethereum-bratislava-study-specimen.png",
+          "type": "image/png",
+          "url": "/media/dv/ethereum-bratislava-study-specimen.png",
+          "id": "43c0752f6509f71b31d6ae2368158ab5",
+          "size": 109523,
+          "alt": {
+            "en": "Space Grotesk type specimen and four geometric motifs in the event colours",
+            "sk": "Ukážka písma Space Grotesk a štyroch geometrických motívov vo farbách podujatia"
+          }
         },
         {
           "name": "ethereum-bratislava-4.mp4",
           "type": "video/mp4",
           "url": "/media/dv/ethereum-bratislava-4.mp4",
           "id": "d61c485adf9e73c55be9be9f6f5442d5",
-          "size": 4587811
+          "size": 4587811,
+          "alt": {
+            "en": "Animated countdown with 14 days to go",
+            "sk": "Animované odpočítavanie 14 dní do začiatku podujatia"
+          }
+        },
+        {
+          "name": "ethereum-bratislava-study-badges.jpg",
+          "type": "image/jpeg",
+          "url": "/media/dv/ethereum-bratislava-study-badges.jpg",
+          "id": "aae0b97fb62fcb7deeb1cae96002154f",
+          "size": 462786,
+          "alt": {
+            "en": "Pass concepts for hackers, speakers and crew on ETHBA lanyards",
+            "sk": "Návrhy visačiek na šnúrkach ETHBA pre účastníkov hackathonu, rečníkov a tím"
+          }
         },
         {
           "name": "ethereum-bratislava-5.mp4",
           "type": "video/mp4",
           "url": "/media/dv/ethereum-bratislava-5.mp4",
           "id": "ffa2f62c3dca5cc31ce217c58512fd32",
-          "size": 3184166
+          "size": 3184166,
+          "alt": {
+            "en": "Ticket options in the 2024 social campaign",
+            "sk": "Príspevky na sociálne siete s typmi vstupeniek na ročník 2024"
+          }
+        },
+        {
+          "name": "ethereum-bratislava-study-web.jpg",
+          "type": "image/jpeg",
+          "url": "/media/dv/ethereum-bratislava-study-web.jpg",
+          "id": "042c7fa032f7efe8c54838702806b93c",
+          "size": 385104,
+          "alt": {
+            "en": "Ethereum Bratislava homepage on a tablet and the 2025 edition on a phone",
+            "sk": "Úvodná stránka Ethereum Bratislava na tablete a web ročníka 2025 na mobile"
+          }
         },
         {
           "name": "ethereum-bratislava-6.mp4",
           "type": "video/mp4",
           "url": "/media/dv/ethereum-bratislava-6.mp4",
           "id": "b42562a3681bb34c78bb1e85971287c7",
-          "size": 4115582
+          "size": 4115582,
+          "alt": {
+            "en": "Social media carousel introducing workshops and speakers",
+            "sk": "Séria príspevkov na sociálne siete predstavuje workshopy a rečníkov"
+          }
         }
       ],
-      "description": "A complete web design and development project for Ethereum Bratislava, combining a refreshed visual identity with smooth interactive animations and a custom 3D logo animation. From concept and UI design through responsive development to motion details, I handled the entire process end-to-end. If you want to see more, visit the Ethereum Bratislava website directly.",
+      "description": "The Ethereum diamond frames a familiar part of Bratislava’s skyline, the UFO tower. I animated the mark in 3D, developed the event’s visual identity and designed and built the website. The same shapes carry through the countdown, speaker introductions and workshop announcements. The stage, signs, passes and enamel pin are concepts for the venue.",
       "descriptions": {
         "en": [
           {
@@ -1150,7 +1631,7 @@
             "type": "paragraph",
             "children": [
               {
-                "text": "This project is a fully custom-designed and developed website built from scratch using a vibe coding approach. From concept and UI design to responsive development and interactive details, I handled the entire process end-to-end, combining creative direction with AI-powered execution. If you want to see more, visit Ethereum Bratislava website directly."
+                "text": "The Ethereum diamond frames a familiar part of Bratislava’s skyline, the UFO tower. I animated the mark in 3D, developed the event’s visual identity and designed and built the website. The same shapes carry through the countdown, speaker introductions and workshop announcements. The stage, signs, passes and enamel pin are concepts for the venue."
               }
             ]
           },
@@ -1177,7 +1658,7 @@
             "type": "paragraph",
             "children": [
               {
-                "text": "Tento projekt je úplne na mieru navrhnutý a vyvinutý web postavený od základov pomocou vibe coding prístupu. Od konceptu a UI dizajnu cez responzívny vývoj až po interaktívne detaily. Celý proces som zastrešil sám a skombinoval kreatívne smerovanie s AI-powered realizáciou. Ak chcete vidieť viac, navštívte web Ethereum Bratislava priamo."
+                "text": "V diamante Etherea sa črtá bratislavské UFO. Pre Ethereum Bratislava som vytvoril 3D animáciu loga, rozvinul vizuálnu identitu a navrhol aj naprogramoval web. Rovnaké tvary som použil pri odpočítavaní do začiatku podujatia aj pri predstavovaní rečníkov a workshopov. Na návrhoch pódia, navigačných tabúľ, visačiek a odznaku ukazujem, ako by identita fungovala priamo na mieste."
               }
             ]
           },
@@ -1198,7 +1679,14 @@
         "file:4503bae1adf746d636cfef246f299958": 3,
         "file:d61c485adf9e73c55be9be9f6f5442d5": 4,
         "file:ffa2f62c3dca5cc31ce217c58512fd32": 5,
-        "file:b42562a3681bb34c78bb1e85971287c7": 6
+        "file:b42562a3681bb34c78bb1e85971287c7": 6,
+        "file:98b5f0cda372fed905450c9c65f49257": 7,
+        "file:b6941d8b2b0179863825c5dc9e832b1d": 8,
+        "file:633729a03e293855ed1bc41926e72de8": 9,
+        "file:58e62a5d3e6562b7934e011ef7c15a61": 10,
+        "file:43c0752f6509f71b31d6ae2368158ab5": 11,
+        "file:aae0b97fb62fcb7deeb1cae96002154f": 12,
+        "file:042c7fa032f7efe8c54838702806b93c": 13
       }
     },
     {
@@ -3721,6 +4209,356 @@
         {
           "width": 2048,
           "url": "/media/dv/norriv-web-trio.jpg"
+        }
+      ]
+    },
+    "/media/dv/jay-study-kinetic.mp4": {
+      "width": 1800,
+      "height": 1080,
+      "images": [
+        {
+          "width": 1800,
+          "url": "/media/dv/jay-study-kinetic.jpg"
+        }
+      ]
+    },
+    "/media/dv/jay-study-sign.jpg": {
+      "width": 2000,
+      "height": 1360,
+      "images": [
+        {
+          "width": 2000,
+          "url": "/media/dv/jay-study-sign.jpg"
+        }
+      ]
+    },
+    "/media/dv/jay-study-identity.png": {
+      "width": 2100,
+      "height": 1210,
+      "images": [
+        {
+          "width": 2100,
+          "url": "/media/dv/jay-study-identity.png"
+        }
+      ]
+    },
+    "/media/dv/jay-study-mats.jpg": {
+      "width": 2000,
+      "height": 1320,
+      "images": [
+        {
+          "width": 2000,
+          "url": "/media/dv/jay-study-mats.jpg"
+        }
+      ]
+    },
+    "/media/dv/jay-study-icons.png": {
+      "width": 2100,
+      "height": 946,
+      "images": [
+        {
+          "width": 2100,
+          "url": "/media/dv/jay-study-icons.png"
+        }
+      ]
+    },
+    "/media/dv/jay-study-passes.jpg": {
+      "width": 2000,
+      "height": 1150,
+      "images": [
+        {
+          "width": 2000,
+          "url": "/media/dv/jay-study-passes.jpg"
+        }
+      ]
+    },
+    "/media/dv/jay-study-mobile.jpg": {
+      "width": 2000,
+      "height": 1420,
+      "images": [
+        {
+          "width": 2000,
+          "url": "/media/dv/jay-study-mobile.jpg"
+        }
+      ]
+    },
+    "/media/dv/jay-study-tablet.jpg": {
+      "width": 2000,
+      "height": 1330,
+      "images": [
+        {
+          "width": 2000,
+          "url": "/media/dv/jay-study-tablet.jpg"
+        }
+      ]
+    },
+    "/media/dv/jay-study-oil.jpg": {
+      "width": 2000,
+      "height": 1390,
+      "images": [
+        {
+          "width": 2000,
+          "url": "/media/dv/jay-study-oil.jpg"
+        }
+      ]
+    },
+    "/media/dv/ethereum-bratislava-study-stage.jpg": {
+      "width": 2048,
+      "height": 1260,
+      "images": [
+        {
+          "width": 2048,
+          "url": "/media/dv/ethereum-bratislava-study-stage.jpg"
+        }
+      ]
+    },
+    "/media/dv/ethereum-bratislava-study-system.png": {
+      "width": 2048,
+      "height": 1140,
+      "images": [
+        {
+          "width": 2048,
+          "url": "/media/dv/ethereum-bratislava-study-system.png"
+        }
+      ]
+    },
+    "/media/dv/ethereum-bratislava-study-pin.jpg": {
+      "width": 2048,
+      "height": 1310,
+      "images": [
+        {
+          "width": 2048,
+          "url": "/media/dv/ethereum-bratislava-study-pin.jpg"
+        }
+      ]
+    },
+    "/media/dv/ethereum-bratislava-study-blades.jpg": {
+      "width": 2048,
+      "height": 1360,
+      "images": [
+        {
+          "width": 2048,
+          "url": "/media/dv/ethereum-bratislava-study-blades.jpg"
+        }
+      ]
+    },
+    "/media/dv/ethereum-bratislava-study-specimen.png": {
+      "width": 2048,
+      "height": 1140,
+      "images": [
+        {
+          "width": 2048,
+          "url": "/media/dv/ethereum-bratislava-study-specimen.png"
+        }
+      ]
+    },
+    "/media/dv/ethereum-bratislava-study-badges.jpg": {
+      "width": 2048,
+      "height": 1360,
+      "images": [
+        {
+          "width": 2048,
+          "url": "/media/dv/ethereum-bratislava-study-badges.jpg"
+        }
+      ]
+    },
+    "/media/dv/ethereum-bratislava-study-web.jpg": {
+      "width": 2048,
+      "height": 1390,
+      "images": [
+        {
+          "width": 2048,
+          "url": "/media/dv/ethereum-bratislava-study-web.jpg"
+        }
+      ]
+    },
+    "/media/dv/aurean-journeys-web-display.jpg": {
+      "width": 1980,
+      "height": 1386,
+      "images": [
+        {
+          "width": 1980,
+          "url": "/media/dv/aurean-journeys-web-display.jpg"
+        }
+      ]
+    },
+    "/media/dv/aurean-journeys-web-alaska.jpg": {
+      "width": 1980,
+      "height": 1445,
+      "images": [
+        {
+          "width": 1980,
+          "url": "/media/dv/aurean-journeys-web-alaska.jpg"
+        }
+      ]
+    },
+    "/media/dv/aurean-journeys-web-fleet.jpg": {
+      "width": 1980,
+      "height": 1366,
+      "images": [
+        {
+          "width": 1980,
+          "url": "/media/dv/aurean-journeys-web-fleet.jpg"
+        }
+      ]
+    },
+    "/media/dv/aurean-journeys-web-explora.jpg": {
+      "width": 1980,
+      "height": 1239,
+      "images": [
+        {
+          "width": 1980,
+          "url": "/media/dv/aurean-journeys-web-explora.jpg"
+        }
+      ]
+    },
+    "/media/dv/villa-poton-web-hero.jpg": {
+      "width": 1980,
+      "height": 1386,
+      "images": [
+        {
+          "width": 1980,
+          "url": "/media/dv/villa-poton-web-hero.jpg"
+        }
+      ]
+    },
+    "/media/dv/villa-poton-web-phones.jpg": {
+      "width": 1980,
+      "height": 1386,
+      "images": [
+        {
+          "width": 1980,
+          "url": "/media/dv/villa-poton-web-phones.jpg"
+        }
+      ]
+    },
+    "/media/dv/villa-poton-web-tablet.jpg": {
+      "width": 1980,
+      "height": 1386,
+      "images": [
+        {
+          "width": 1980,
+          "url": "/media/dv/villa-poton-web-tablet.jpg"
+        }
+      ]
+    },
+    "/media/dv/villa-poton-web-services.jpg": {
+      "width": 1980,
+      "height": 1323,
+      "images": [
+        {
+          "width": 1980,
+          "url": "/media/dv/villa-poton-web-services.jpg"
+        }
+      ]
+    },
+    "/media/dv/villa-poton-web-menu.jpg": {
+      "width": 1980,
+      "height": 1386,
+      "images": [
+        {
+          "width": 1980,
+          "url": "/media/dv/villa-poton-web-menu.jpg"
+        }
+      ]
+    },
+    "/media/dv/villa-poton-web-booking.jpg": {
+      "width": 1980,
+      "height": 1238,
+      "images": [
+        {
+          "width": 1980,
+          "url": "/media/dv/villa-poton-web-booking.jpg"
+        }
+      ]
+    },
+    "/media/dv/velox-web-duo.jpg": {
+      "width": 2048,
+      "height": 1475,
+      "images": [
+        {
+          "width": 2048,
+          "url": "/media/dv/velox-web-duo.jpg"
+        }
+      ]
+    },
+    "/media/dv/velox-web-navigation.mp4": {
+      "width": 1800,
+      "height": 1080,
+      "images": [
+        {
+          "width": 1800,
+          "url": "/media/dv/velox-web-navigation.jpg"
+        }
+      ]
+    },
+    "/media/dv/velox-web-services.jpg": {
+      "width": 2048,
+      "height": 1464,
+      "images": [
+        {
+          "width": 2048,
+          "url": "/media/dv/velox-web-services.jpg"
+        }
+      ]
+    },
+    "/media/dv/velox-web-comparison.jpg": {
+      "width": 2048,
+      "height": 1372,
+      "images": [
+        {
+          "width": 2048,
+          "url": "/media/dv/velox-web-comparison.jpg"
+        }
+      ]
+    },
+    "/media/dv/velox-web-macro.jpg": {
+      "width": 2048,
+      "height": 1249,
+      "images": [
+        {
+          "width": 2048,
+          "url": "/media/dv/velox-web-macro.jpg"
+        }
+      ]
+    },
+    "/media/dv/alfred-product-income.mp4": {
+      "width": 1800,
+      "height": 1080,
+      "images": [
+        {
+          "width": 1800,
+          "url": "/media/dv/alfred-product-income.jpg"
+        }
+      ]
+    },
+    "/media/dv/alfred-product-project.jpg": {
+      "width": 2048,
+      "height": 1335,
+      "images": [
+        {
+          "width": 2048,
+          "url": "/media/dv/alfred-product-project.jpg"
+        }
+      ]
+    },
+    "/media/dv/alfred-product-trend.mp4": {
+      "width": 1800,
+      "height": 1080,
+      "images": [
+        {
+          "width": 1800,
+          "url": "/media/dv/alfred-product-trend.jpg"
+        }
+      ]
+    },
+    "/media/dv/alfred-product-privacy.jpg": {
+      "width": 2048,
+      "height": 1408,
+      "images": [
+        {
+          "width": 2048,
+          "url": "/media/dv/alfred-product-privacy.jpg"
         }
       ]
     }
