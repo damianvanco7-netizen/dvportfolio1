@@ -773,14 +773,14 @@
           }
         },
         {
-          "name": "norriv-video.mp4",
+          "name": "norriv-web-tour.mp4",
           "type": "video/mp4",
-          "url": "/media/dv/norriv-video.mp4",
-          "id": "b8e1843957528e33301ae7958db6c1f4",
-          "size": 16969849,
+          "url": "/media/dv/norriv-web-tour.mp4",
+          "id": "57450e6aff8b65285b2ba3da9fee7cd8",
+          "size": 10093011,
           "alt": {
-            "en": "Homepage in motion",
-            "sk": "Úvodná stránka v pohybe"
+            "en": "Norriv’s animated homepage, product carousel, Hologram Box, line icons and full-screen menu",
+            "sk": "Animovaná úvodná stránka Norriv, karusel produktov, Hologram Box, líniové ikony a menu na celú obrazovku"
           }
         },
         {
@@ -803,17 +803,6 @@
           "alt": {
             "en": "Hologram Box product page on a desktop monitor",
             "sk": "Detail Hologram Boxu na monitore"
-          }
-        },
-        {
-          "name": "norriv-web-tour.mp4",
-          "type": "video/mp4",
-          "url": "/media/dv/norriv-web-tour.mp4",
-          "id": "57450e6aff8b65285b2ba3da9fee7cd8",
-          "size": 10093011,
-          "alt": {
-            "en": "Norriv’s animated homepage, product carousel, Hologram Box, line icons and full-screen menu",
-            "sk": "Animovaná úvodná stránka Norriv, karusel produktov, Hologram Box, líniové ikony a menu na celú obrazovku"
           }
         },
         {
@@ -898,7 +887,6 @@
       },
       "mediaLinks": {
         "file:8d2dd54d16d330695154454fb409344b": 1,
-        "file:b8e1843957528e33301ae7958db6c1f4": 2,
         "file:4bdbabdf53aff6f75359c5822ef90e76": 5,
         "file:be006cbca1fa18fa95d645d8f56086b1": 6,
         "file:57450e6aff8b65285b2ba3da9fee7cd8": 3,
@@ -2538,16 +2526,6 @@
         {
           "width": 960,
           "url": "/assets/dv/stable-labs-13.mp4960.jpg"
-        }
-      ]
-    },
-    "/media/dv/norriv-video.mp4": {
-      "width": 1624,
-      "height": 1136,
-      "images": [
-        {
-          "width": 960,
-          "url": "/assets/dv/norriv-video.mp4960.jpg"
         }
       ]
     },
