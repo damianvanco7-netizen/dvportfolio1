@@ -61,13 +61,15 @@ const projectData = Object.freeze({
     const categories = new Map((payload.categories || []).map(category => [category.id, category.name || category.label]));
     return payload.projects.map(project => {
       const files = (project.files || []).map(file => ({ ...file, key: `file:${file.id}` }));
-      const normalizeFile = file => {
+      const normalizeFile = (file, isCover = false) => {
         const source = this.mediaURL(file.url);
         if (!source) return [];
         const optimized = payload.media?.[source] || {};
         const images = (optimized.images || []).filter(image => this.mediaURL(image.url) && Number.isInteger(image.width) && image.width > 0)
           .sort((a, b) => a.width - b.width);
-        const poster = (images.find(image => image.width >= 960) || images.at(-1))?.url || '';
+        // A 4:3 gallery edit can have a different composition from the full-width film.
+        const galleryPoster = isCover ? this.mediaURL(optimized.video?.gallery?.poster) : '';
+        const poster = galleryPoster || (images.find(image => image.width >= 960) || images.at(-1))?.url || '';
         const type = file.type?.startsWith('video/') ? 'video' : file.type?.startsWith('image/') && file.type !== 'image/svg+xml' ? 'image' : 'file';
         const width = Number(optimized.width), height = Number(optimized.height);
         return [{ key: file.key, name: file.name, type, original: source, alt: file.alt,
@@ -79,9 +81,9 @@ const projectData = Object.freeze({
           height: Number.isFinite(height) && height > 0 ? height : null,
         }];
       };
-      const media = files.flatMap(normalizeFile);
+      const media = files.flatMap(file => normalizeFile(file));
       const customCover = project.cover && typeof project.cover.id === 'string'
-        ? normalizeFile({ ...project.cover, key: `file:${project.cover.id}` })[0] : null;
+        ? normalizeFile({ ...project.cover, key: `file:${project.cover.id}` }, true)[0] : null;
       const orderedKeys = [...new Set(project.caseMediaOrder || [])];
       const byKey = new Map(media.map(file => [file.key, file]));
       const caseMedia = [...orderedKeys.flatMap(key => byKey.has(key) ? [byKey.get(key)] : []),

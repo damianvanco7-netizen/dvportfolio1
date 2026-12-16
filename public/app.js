@@ -1725,7 +1725,7 @@ function installCasePoster(figure, video, file) {
 // before the new one has painted causes a black flash, even after canplay.
 function upgradeCaseVideo(figure, current, file, title) {
   if (!current.isConnected || current.getAttribute('src') === file.display) return;
-  const next = createMedia(file, title, true);
+  const next = createMedia(file, current.getAttribute('aria-label') || title, true);
   next.className = 'case-video-upgrade';
   const events = new AbortController();
   let committed = false, alignments = 0, fade = null, paintFrame = 0;

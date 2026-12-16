@@ -234,11 +234,11 @@
         "Visual identity"
       ],
       "cover": {
-        "name": "jay-study-mobile.jpg",
-        "type": "image/jpeg",
-        "url": "/media/dv/jay-study-mobile.jpg",
-        "id": "4ca09dcd810821fa59a30ea540eaba35",
-        "size": 452450
+        "name": "jay-study-kinetic.mp4",
+        "type": "video/mp4",
+        "url": "/media/dv/jay-study-kinetic.mp4",
+        "id": "458acab4b6012fcffee5e3345131d3f6",
+        "size": 1149744
       },
       "files": [
         {
@@ -750,14 +750,15 @@
       "title": "Norriv",
       "year": "2024, 2 months",
       "categories": [
-        "Web design"
+        "Web design",
+        "Creative direction"
       ],
       "cover": {
-        "name": "norriv-video-2.mp4",
+        "name": "norriv-web-tour.mp4",
         "type": "video/mp4",
-        "url": "/media/dv/norriv-video-2.mp4",
-        "id": "dca782854823afa5ac7fe4d34fefcedf",
-        "size": 5400286
+        "url": "/media/dv/norriv-web-tour.mp4",
+        "id": "57450e6aff8b65285b2ba3da9fee7cd8",
+        "size": 10093011
       },
       "files": [
         {
@@ -805,14 +806,14 @@
           }
         },
         {
-          "name": "norriv-video-2.mp4",
+          "name": "norriv-web-tour.mp4",
           "type": "video/mp4",
-          "url": "/media/dv/norriv-video-2.mp4",
-          "id": "dca782854823afa5ac7fe4d34fefcedf",
-          "size": 5400286,
+          "url": "/media/dv/norriv-web-tour.mp4",
+          "id": "57450e6aff8b65285b2ba3da9fee7cd8",
+          "size": 10093011,
           "alt": {
-            "en": "Norriv website interactions",
-            "sk": "Interakcie webu Norriv"
+            "en": "Norriv’s animated homepage, product carousel, Hologram Box, line icons and full-screen menu",
+            "sk": "Animovaná úvodná stránka Norriv, karusel produktov, Hologram Box, líniové ikony a menu na celú obrazovku"
           }
         },
         {
@@ -838,7 +839,7 @@
           }
         }
       ],
-      "description": "How do you show a hologram on a flat screen? For Norriv, I designed a website that puts the hologram in motion first. Visitors can then compare the size and features of each box and see how it looks at a real event. The layouts below follow that journey from desktop to mobile.",
+      "description": "I designed the Norriv website and set its visual direction. I wanted the holograms to feel like they were lit from within, so I framed them with deep blues and violet gradients. The same electric blue picks out the active product in the carousel, traces details around the Hologram Box and ties the line icons together.",
       "descriptions": {
         "en": [
           {
@@ -853,7 +854,7 @@
             "type": "paragraph",
             "children": [
               {
-                "text": "How do you show a hologram on a flat screen? For Norriv, I designed a website that puts the hologram in motion first. Visitors can then compare the size and features of each box and see how it looks at a real event. The layouts below follow that journey from desktop to mobile."
+                "text": "I designed the Norriv website and set its visual direction. I wanted the holograms to feel like they were lit from within, so I framed them with deep blues and violet gradients. The same electric blue picks out the active product in the carousel, traces details around the Hologram Box and ties the line icons together."
               }
             ]
           },
@@ -880,7 +881,7 @@
             "type": "paragraph",
             "children": [
               {
-                "text": "Ako ukázať hologram na plochej obrazovke? Pre Norriv som navrhol web, na ktorom návštevník najskôr vidí hologram v pohybe. Potom si môže porovnať rozmery a funkcie jednotlivých boxov a pozrieť si ich priamo na podujatiach. Tu je ukážka toho, ako som stránky rozvrhol na počítači a mobile."
+                "text": "Pre Norriv som navrhol web a určil jeho vizuálne smerovanie. Chcel som, aby hologramy pôsobili, akoby svietili zvnútra. Preto som ich zasadil do tmavomodrého pozadia s prechodmi do fialovej. Výraznou modrou som zvýraznil vybraný produkt v karuseli a rovnaký odtieň som použil pri grafike okolo Hologram Boxu aj v ikonách."
               }
             ]
           },
@@ -900,7 +901,7 @@
         "file:b8e1843957528e33301ae7958db6c1f4": 2,
         "file:4bdbabdf53aff6f75359c5822ef90e76": 5,
         "file:be006cbca1fa18fa95d645d8f56086b1": 6,
-        "file:dca782854823afa5ac7fe4d34fefcedf": 3,
+        "file:57450e6aff8b65285b2ba3da9fee7cd8": 3,
         "file:0021ae53abc08f0da98f7b2ee331fbe8": 4,
         "file:3772d1b263182ec289c69214ed4a6f68": 8
       }
@@ -914,11 +915,11 @@
         "Web design and development"
       ],
       "cover": {
-        "name": "velox.jpg",
-        "type": "image/jpeg",
-        "url": "/media/dv/velox.jpg",
-        "id": "2800ccd7caa88cb4c24ed4b8d6fd0f5c",
-        "size": 724935
+        "name": "velox-web-interactions.mp4",
+        "type": "video/mp4",
+        "url": "/media/dv/velox-web-interactions.mp4",
+        "id": "ac210a7981a0e7a7629430701aaa864e",
+        "size": 4340591
       },
       "files": [
         {
@@ -2640,21 +2641,6 @@
         }
       ]
     },
-    "/media/dv/norriv-video-2.mp4": {
-      "width": 1624,
-      "height": 1136,
-      "images": [
-        {
-          "width": 960,
-          "url": "/assets/dv/norriv-video-2.mp4960.jpg"
-        }
-      ],
-      "video": {
-        "gallery": {
-          "url": "/assets/dv/norriv-video-2-gallery.mp4"
-        }
-      }
-    },
     "/media/dv/epic-barbers-14.png": {
       "width": 1920,
       "height": 1343,
@@ -4112,7 +4098,12 @@
           "width": 1800,
           "url": "/media/dv/jay-study-kinetic.jpg"
         }
-      ]
+      ],
+      "video": {
+        "gallery": {
+          "url": "/assets/dv/jay-study-kinetic-gallery.mp4"
+        }
+      }
     },
     "/media/dv/jay-study-sign.jpg": {
       "width": 2000,
@@ -4422,7 +4413,13 @@
           "width": 1800,
           "url": "/media/dv/velox-web-interactions.jpg"
         }
-      ]
+      ],
+      "video": {
+        "gallery": {
+          "url": "/assets/dv/velox-web-interactions-gallery.mp4",
+          "poster": "/assets/dv/velox-web-interactions-gallery.jpg"
+        }
+      }
     },
     "/media/dv/velox-web-services-live.jpg": {
       "width": 2048,
@@ -4433,6 +4430,22 @@
           "url": "/media/dv/velox-web-services-live.jpg"
         }
       ]
+    },
+    "/media/dv/norriv-web-tour.mp4": {
+      "width": 1800,
+      "height": 1160,
+      "images": [
+        {
+          "width": 1800,
+          "url": "/media/dv/norriv-web-tour.jpg"
+        }
+      ],
+      "video": {
+        "gallery": {
+          "url": "/assets/dv/norriv-web-tour-gallery.mp4",
+          "poster": "/assets/dv/norriv-web-tour-gallery.jpg"
+        }
+      }
     }
   },
   "categories": []
