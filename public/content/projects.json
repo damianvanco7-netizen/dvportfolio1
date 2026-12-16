@@ -732,611 +732,6 @@
       }
     },
     {
-      "id": "2a8498c19613ed9697bc5a5853abb7d2",
-      "slug": "villa-poton",
-      "title": "Villa Potôň",
-      "year": "2024, 2 months",
-      "categories": [
-        "Web design and development"
-      ],
-      "cover": {
-        "name": "villa-poton-2.mp4",
-        "type": "video/mp4",
-        "url": "/media/dv/villa-poton-2.mp4",
-        "id": "ad1e0dec6e071926b813fd83ad13b177",
-        "size": 21498808
-      },
-      "files": [
-        {
-          "name": "villa-poton-2.mp4",
-          "type": "video/mp4",
-          "url": "/media/dv/villa-poton-2.mp4",
-          "id": "ad1e0dec6e071926b813fd83ad13b177",
-          "size": 21498808,
-          "alt": {
-            "en": "A tour of the Villa Potôň website",
-            "sk": "Prehliadka webu Villa Potôň"
-          }
-        },
-        {
-          "name": "villa-poton-web-hero.jpg",
-          "type": "image/jpeg",
-          "url": "/media/dv/villa-poton-web-hero.jpg",
-          "id": "877c2e8ec73709ecbcaf8f90c4247bd5",
-          "size": 427687,
-          "alt": {
-            "en": "Villa Potôň homepage on a laptop",
-            "sk": "Úvodná stránka Villa Potôň na notebooku"
-          }
-        },
-        {
-          "name": "villa-poton-web-phones.jpg",
-          "type": "image/jpeg",
-          "url": "/media/dv/villa-poton-web-phones.jpg",
-          "id": "cf13e73736569e4e15b56f26a3e53ff8",
-          "size": 538734,
-          "alt": {
-            "en": "The welcome message and guesthouse photos on mobile",
-            "sk": "Privítanie a fotografie penziónu na mobile"
-          }
-        },
-        {
-          "name": "villa-poton-web-restaurant.jpg",
-          "type": "image/jpeg",
-          "url": "/media/dv/villa-poton-web-restaurant.jpg",
-          "id": "1034f87033083ec7ba14bf807f5f1744",
-          "size": 467614,
-          "alt": {
-            "en": "The Villa Potôň restaurant page on a tablet",
-            "sk": "Stránka reštaurácie Villa Potôň na tablete"
-          }
-        },
-        {
-          "name": "villa-poton-web-services.jpg",
-          "type": "image/jpeg",
-          "url": "/media/dv/villa-poton-web-services.jpg",
-          "id": "cbd9e33bb8c8eb952bac04823c77d143",
-          "size": 396955,
-          "alt": {
-            "en": "Three mobile screens showing rooms, breakfast and activities on Žitný ostrov",
-            "sk": "Tri mobilné obrazovky s ponukou ubytovania, raňajok a aktivít na Žitnom ostrove"
-          }
-        },
-        {
-          "name": "villa-poton-web-pizza.jpg",
-          "type": "image/jpeg",
-          "url": "/media/dv/villa-poton-web-pizza.jpg",
-          "id": "aeb6b2d85c5ba2d9acfe62361b92ebbb",
-          "size": 465522,
-          "alt": {
-            "en": "Tablet view of the Neapolitan pizza and table booking section",
-            "sk": "Ponuka neapolskej pizze a rezervácia stola na tablete"
-          }
-        },
-        {
-          "name": "villa-poton-web-stay.jpg",
-          "type": "image/jpeg",
-          "url": "/media/dv/villa-poton-web-stay.jpg",
-          "id": "95d92b74b5420578e8f9ac3bd8f8e4be",
-          "size": 615193,
-          "alt": {
-            "en": "Room booking on the Villa Potôň mobile website",
-            "sk": "Rezervácia izby na mobilnom webe Villa Potôň"
-          }
-        }
-      ],
-      "description": "A weekend on Žitný ostrov or just a table for dinner? I designed and built the Villa Potôň website so guests can plan either visit. The rooms, breakfast and nearby activities sit together, while the restaurant has its own page with a direct route to book a table. The photos give guests a first look at the places where they’ll sleep and eat.",
-      "descriptions": {
-        "en": [
-          {
-            "type": "client",
-            "children": [
-              {
-                "text": "Client: Villa Potôň"
-              }
-            ]
-          },
-          {
-            "type": "paragraph",
-            "children": [
-              {
-                "text": "A weekend on Žitný ostrov or just a table for dinner? I designed and built the Villa Potôň website so guests can plan either visit. The rooms, breakfast and nearby activities sit together, while the restaurant has its own page with a direct route to book a table. The photos give guests a first look at the places where they’ll sleep and eat."
-              }
-            ]
-          },
-          {
-            "type": "website",
-            "children": [
-              {
-                "text": "villapoton.com",
-                "href": "https://villapoton.com/"
-              }
-            ]
-          }
-        ],
-        "sk": [
-          {
-            "type": "client",
-            "children": [
-              {
-                "text": "Klient: Villa Potôň"
-              }
-            ]
-          },
-          {
-            "type": "paragraph",
-            "children": [
-              {
-                "text": "Víkend na Žitnom ostrove alebo len stôl na večeru? Pre Villa Potôň som navrhol a naprogramoval web, na ktorom si hostia naplánujú oboje. K izbám som priradil raňajky a tipy na výlety po okolí. Reštaurácia má vlastnú stránku, z ktorej sa dá rovno rezervovať stôl. Na mobile som nechal veľa priestoru fotografiám izieb aj jedál."
-              }
-            ]
-          },
-          {
-            "type": "website",
-            "children": [
-              {
-                "text": "villapoton.com",
-                "href": "https://villapoton.com/"
-              }
-            ]
-          }
-        ]
-      },
-      "mediaLinks": {
-        "file:ad1e0dec6e071926b813fd83ad13b177": 1,
-        "file:877c2e8ec73709ecbcaf8f90c4247bd5": 2,
-        "file:cf13e73736569e4e15b56f26a3e53ff8": 3,
-        "file:1034f87033083ec7ba14bf807f5f1744": 4,
-        "file:cbd9e33bb8c8eb952bac04823c77d143": 5,
-        "file:aeb6b2d85c5ba2d9acfe62361b92ebbb": 6,
-        "file:95d92b74b5420578e8f9ac3bd8f8e4be": 7
-      }
-    },
-    {
-      "id": "740e0033fcf088f73e184de2df63d743",
-      "slug": "norriv",
-      "title": "Norriv",
-      "year": "2024, 2 months",
-      "categories": [
-        "Web design",
-        "Creative direction"
-      ],
-      "cover": {
-        "name": "norriv-web-tour.mp4",
-        "type": "video/mp4",
-        "url": "/media/dv/norriv-web-tour.mp4",
-        "id": "57450e6aff8b65285b2ba3da9fee7cd8",
-        "size": 10093011
-      },
-      "files": [
-        {
-          "name": "norriv-1.png",
-          "type": "image/png",
-          "url": "/media/dv/norriv-1.png",
-          "id": "8d2dd54d16d330695154454fb409344b",
-          "size": 1550656,
-          "alt": {
-            "en": "Norriv website design",
-            "sk": "Dizajn webu Norriv"
-          }
-        },
-        {
-          "name": "norriv-web-tour.mp4",
-          "type": "video/mp4",
-          "url": "/media/dv/norriv-web-tour.mp4",
-          "id": "57450e6aff8b65285b2ba3da9fee7cd8",
-          "size": 10093011,
-          "alt": {
-            "en": "Norriv’s animated homepage, product carousel, Hologram Box, line icons and full-screen menu",
-            "sk": "Animovaná úvodná stránka Norriv, karusel produktov, Hologram Box, líniové ikony a menu na celú obrazovku"
-          }
-        },
-        {
-          "name": "norriv-web-phones.jpg",
-          "type": "image/jpeg",
-          "url": "/media/dv/norriv-web-phones.jpg",
-          "id": "4bdbabdf53aff6f75359c5822ef90e76",
-          "size": 423841,
-          "alt": {
-            "en": "Homepage and Hologram Box S on mobile",
-            "sk": "Úvodná stránka a Hologram Box S na mobile"
-          }
-        },
-        {
-          "name": "norriv-web-display.jpg",
-          "type": "image/jpeg",
-          "url": "/media/dv/norriv-web-display.jpg",
-          "id": "be006cbca1fa18fa95d645d8f56086b1",
-          "size": 310797,
-          "alt": {
-            "en": "Hologram Box product page on a desktop monitor",
-            "sk": "Detail Hologram Boxu na monitore"
-          }
-        },
-        {
-          "name": "norriv-4.png",
-          "type": "image/png",
-          "url": "/media/dv/norriv-4.png",
-          "id": "0021ae53abc08f0da98f7b2ee331fbe8",
-          "size": 133345,
-          "alt": {
-            "en": "Norriv web layouts",
-            "sk": "Rozloženie stránok webu Norriv"
-          }
-        },
-        {
-          "name": "norriv-web-trio.jpg",
-          "type": "image/jpeg",
-          "url": "/media/dv/norriv-web-trio.jpg",
-          "id": "3772d1b263182ec289c69214ed4a6f68",
-          "size": 431784,
-          "alt": {
-            "en": "Products, Box S and case studies on mobile",
-            "sk": "Produkty, Box S a prípadové štúdie na mobile"
-          }
-        }
-      ],
-      "description": "I designed the Norriv website and set its visual direction. I wanted the holograms to feel like they were lit from within, so I framed them with deep blues and violet gradients. The same electric blue picks out the active product in the carousel, traces details around the Hologram Box and ties the line icons together.",
-      "descriptions": {
-        "en": [
-          {
-            "type": "client",
-            "children": [
-              {
-                "text": "Client: Norriv"
-              }
-            ]
-          },
-          {
-            "type": "paragraph",
-            "children": [
-              {
-                "text": "I designed the Norriv website and set its visual direction. I wanted the holograms to feel like they were lit from within, so I framed them with deep blues and violet gradients. The same electric blue picks out the active product in the carousel, traces details around the Hologram Box and ties the line icons together."
-              }
-            ]
-          },
-          {
-            "type": "website",
-            "children": [
-              {
-                "text": "www.norriv.com",
-                "href": "https://www.norriv.com/"
-              }
-            ]
-          }
-        ],
-        "sk": [
-          {
-            "type": "client",
-            "children": [
-              {
-                "text": "Klient: Norriv"
-              }
-            ]
-          },
-          {
-            "type": "paragraph",
-            "children": [
-              {
-                "text": "Pre Norriv som navrhol web a určil jeho vizuálne smerovanie. Chcel som, aby hologramy pôsobili, akoby svietili zvnútra. Preto som ich zasadil do tmavomodrého pozadia s prechodmi do fialovej. Výraznou modrou som zvýraznil vybraný produkt v karuseli a rovnaký odtieň som použil pri grafike okolo Hologram Boxu aj v ikonách."
-              }
-            ]
-          },
-          {
-            "type": "website",
-            "children": [
-              {
-                "text": "www.norriv.com",
-                "href": "https://www.norriv.com/"
-              }
-            ]
-          }
-        ]
-      },
-      "mediaLinks": {
-        "file:8d2dd54d16d330695154454fb409344b": 1,
-        "file:4bdbabdf53aff6f75359c5822ef90e76": 5,
-        "file:be006cbca1fa18fa95d645d8f56086b1": 6,
-        "file:57450e6aff8b65285b2ba3da9fee7cd8": 3,
-        "file:0021ae53abc08f0da98f7b2ee331fbe8": 4,
-        "file:3772d1b263182ec289c69214ed4a6f68": 8
-      }
-    },
-    {
-      "id": "83d563ab7b12755d24b7d065e9f4c008",
-      "slug": "velox",
-      "title": "Velox",
-      "year": "2026, 1 month",
-      "categories": [
-        "Web design and development"
-      ],
-      "cover": {
-        "name": "velox-web-interactions.mp4",
-        "type": "video/mp4",
-        "url": "/media/dv/velox-web-interactions.mp4",
-        "id": "ac210a7981a0e7a7629430701aaa864e",
-        "size": 4340591
-      },
-      "files": [
-        {
-          "name": "velox.jpg",
-          "type": "image/jpeg",
-          "url": "/media/dv/velox.jpg",
-          "id": "2800ccd7caa88cb4c24ed4b8d6fd0f5c",
-          "size": 724935,
-          "alt": {
-            "en": "Velox homepage on a laptop",
-            "sk": "Úvodná stránka Velox na notebooku"
-          }
-        },
-        {
-          "name": "velox-web-duo-live.jpg",
-          "type": "image/jpeg",
-          "url": "/media/dv/velox-web-duo-live.jpg",
-          "id": "0304dc6bd5fa58f7b7b73471654cfa33",
-          "size": 692570,
-          "alt": {
-            "en": "The Velox homepage and open mobile menu",
-            "sk": "Úvodná stránka a otvorené menu na mobile"
-          }
-        },
-        {
-          "name": "velox-web-interactions.mp4",
-          "type": "video/mp4",
-          "url": "/media/dv/velox-web-interactions.mp4",
-          "id": "ac210a7981a0e7a7629430701aaa864e",
-          "size": 4340591,
-          "alt": {
-            "en": "The animated Velox homepage, service menu and single-entry bookkeeping page",
-            "sk": "Animované pozadie webu Velox, ponuka služieb a stránka jednoduchého účtovníctva"
-          }
-        },
-        {
-          "name": "velox-web-services-live.jpg",
-          "type": "image/jpeg",
-          "url": "/media/dv/velox-web-services-live.jpg",
-          "id": "a04e1be41c92d7a4d6a220a3f9ac89d8",
-          "size": 408663,
-          "alt": {
-            "en": "Accounting services on a desktop display",
-            "sk": "Stránka účtovných služieb na monitore"
-          }
-        },
-        {
-          "name": "velox-video.mp4",
-          "type": "video/mp4",
-          "url": "/media/dv/velox-video.mp4",
-          "id": "f2ca577632d583781e74b9d44422731f",
-          "size": 7220060,
-          "alt": {
-            "en": "Scrolling through the Velox website",
-            "sk": "Prehliadka webu Velox"
-          }
-        }
-      ],
-      "description": "For the Velox redesign, I started with the question a business owner brings to an accounting firm. Which service do I need, what does it include and how much will it cost? I grouped related services in an expandable menu and gave each its own page. Visitors can compare three plans and find out how to switch accountants before getting in touch.",
-      "descriptions": {
-        "en": [
-          {
-            "type": "client",
-            "children": [
-              {
-                "text": "Client: Velox"
-              }
-            ]
-          },
-          {
-            "type": "paragraph",
-            "children": [
-              {
-                "text": "For the Velox redesign, I started with the question a business owner brings to an accounting firm. Which service do I need, what does it include and how much will it cost? I grouped related services in an expandable menu and gave each its own page. Visitors can compare three plans and find out how to switch accountants before getting in touch."
-              }
-            ]
-          },
-          {
-            "type": "website",
-            "children": [
-              {
-                "text": "veloxsro.sk",
-                "href": "https://veloxsro.sk/en/"
-              }
-            ]
-          }
-        ],
-        "sk": [
-          {
-            "type": "client",
-            "children": [
-              {
-                "text": "Klient: Velox"
-              }
-            ]
-          },
-          {
-            "type": "paragraph",
-            "children": [
-              {
-                "text": "Pri redizajne webu Velox som začal tým, čo podnikateľ potrebuje vedieť pri výbere účtovníka. Ktorá služba sa ho týka, čo zahŕňa a koľko stojí? Príbuzné služby som zoskupil do rozbaľovacieho menu. Každá má vlastnú stránku. Pred prvým kontaktom si návštevník môže porovnať tri balíky a zistiť, ako prebieha zmena účtovníka."
-              }
-            ]
-          },
-          {
-            "type": "website",
-            "children": [
-              {
-                "text": "veloxsro.sk",
-                "href": "https://veloxsro.sk/en/"
-              }
-            ]
-          }
-        ]
-      },
-      "mediaLinks": {
-        "file:2800ccd7caa88cb4c24ed4b8d6fd0f5c": 1,
-        "file:0304dc6bd5fa58f7b7b73471654cfa33": 3,
-        "file:ac210a7981a0e7a7629430701aaa864e": 4,
-        "file:a04e1be41c92d7a4d6a220a3f9ac89d8": 5,
-        "file:f2ca577632d583781e74b9d44422731f": 2
-      }
-    },
-    {
-      "id": "29cb2448018800ab65a9de297548b6e0",
-      "slug": "alfred",
-      "title": "Alfred",
-      "year": "2026, ongoing",
-      "categories": [
-        "Product design",
-        "UX/UI design",
-        "Web development"
-      ],
-      "cover": {
-        "name": "alfred-iphone-screen-mockup-v3.png",
-        "type": "image/png",
-        "url": "/media/dv/alfred-iphone-screen-mockup-v3.png",
-        "id": "74d74f90220961033706c84d961689a9",
-        "size": 898881
-      },
-      "files": [
-        {
-          "name": "alfred-iphone-screen-mockup-with-copy-v4.png",
-          "type": "image/png",
-          "url": "/media/dv/alfred-iphone-screen-mockup-with-copy-v4.png",
-          "id": "130909a29c72b7400e1deaf0a32cdc75",
-          "size": 2125930,
-          "alt": {
-            "en": "Alfred and its mobile dashboard",
-            "sk": "Alfred a jeho hlavná obrazovka na mobile"
-          }
-        },
-        {
-          "name": "alfred-app-icon-mockup-v3.png",
-          "type": "image/png",
-          "url": "/media/dv/alfred-app-icon-mockup-v3.png",
-          "id": "6299053bc42946a7bf1ca9a23ee1238b",
-          "size": 813753,
-          "alt": {
-            "en": "The Alfred icon on a phone’s home screen",
-            "sk": "Ikona aplikácie Alfred na ploche telefónu"
-          }
-        },
-        {
-          "name": "alfred-product-income.mp4",
-          "type": "video/mp4",
-          "url": "/media/dv/alfred-product-income.mp4",
-          "id": "30f814ae36f029462e3efd7aa2f7040e",
-          "size": 1212744,
-          "alt": {
-            "en": "Annual total and monthly income chart with sample figures",
-            "sk": "Ročný súčet a mesačný graf príjmov s ukážkovými údajmi"
-          }
-        },
-        {
-          "name": "alfred-editorial-screen-grid-v3.png",
-          "type": "image/png",
-          "url": "/media/dv/alfred-editorial-screen-grid-v3.png",
-          "id": "5eea195d1ae7712bfbed88df6a2dd105",
-          "size": 985471,
-          "alt": {
-            "en": "Overview of projects, hours and estimates in Alfred",
-            "sk": "Prehľad projektov, hodín a odhadov v aplikácii Alfred"
-          }
-        },
-        {
-          "name": "alfred-product-project.jpg",
-          "type": "image/jpeg",
-          "url": "/media/dv/alfred-product-project.jpg",
-          "id": "ad68ae11783e11de10497ed67e53ca10",
-          "size": 420926,
-          "alt": {
-            "en": "Partial payment on an example project for North Studio",
-            "sk": "Čiastočná úhrada na ukážkovom projekte North Studio"
-          }
-        },
-        {
-          "name": "alfred-three-iphone-mockup-v3.png",
-          "type": "image/png",
-          "url": "/media/dv/alfred-three-iphone-mockup-v3.png",
-          "id": "70733c859641f08045c6ba1f202a0a21",
-          "size": 1064445,
-          "alt": {
-            "en": "Three mobile views of income, time tracking and project payments",
-            "sk": "Príjmy, odpracované hodiny a platby na troch obrazovkách"
-          }
-        },
-        {
-          "name": "alfred-product-trend.mp4",
-          "type": "video/mp4",
-          "url": "/media/dv/alfred-product-trend.mp4",
-          "id": "f1f61673915d3f17e6a9372e6f1fa3a2",
-          "size": 769916,
-          "alt": {
-            "en": "A twelve-month trend in an illustrative home value estimate",
-            "sk": "Vývoj ukážkového odhadu hodnoty nehnuteľnosti za dvanásť mesiacov"
-          }
-        },
-        {
-          "name": "alfred-product-privacy.jpg",
-          "type": "image/jpeg",
-          "url": "/media/dv/alfred-product-privacy.jpg",
-          "id": "18c50b068195dd2c0064f287268b34fd",
-          "size": 307137,
-          "alt": {
-            "en": "Alfred’s second lock on the device",
-            "sk": "Druhé uzamknutie aplikácie Alfred na zariadení"
-          }
-        }
-      ],
-      "description": "I built Alfred to answer a question I kept piecing together from notes and invoices. How much of a project has actually been paid? I can log hours and partial payments on my phone, compare years, forecast income and follow an updated property estimate. I made the app installable, restricted access to myself and added a second lock on the device. All figures shown here are examples.",
-      "descriptions": {
-        "en": [
-          {
-            "type": "client",
-            "children": [
-              {
-                "text": "Client: Personal project"
-              }
-            ]
-          },
-          {
-            "type": "paragraph",
-            "children": [
-              {
-                "text": "I built Alfred to answer a question I kept piecing together from notes and invoices. How much of a project has actually been paid? I can log hours and partial payments on my phone, compare years, forecast income and follow an updated property estimate. I made the app installable, restricted access to myself and added a second lock on the device. All figures shown here are examples."
-              }
-            ]
-          }
-        ],
-        "sk": [
-          {
-            "type": "client",
-            "children": [
-              {
-                "text": "Klient: Osobný projekt"
-              }
-            ]
-          },
-          {
-            "type": "paragraph",
-            "children": [
-              {
-                "text": "Koľko mi už z tejto zákazky zaplatili? Odpoveď som vždy skladal z poznámok a faktúr, až som si navrhol a naprogramoval Alfreda. V mobile si zapisujem hodiny a čiastočné úhrady, porovnávam roky a sledujem odhad príjmov aj hodnoty nehnuteľnosti. Aplikáciu si môžem nainštalovať. Prístup mám len ja a na zariadení ju chráni ešte druhý zámok. Všetky údaje v ukážkach sú ilustračné."
-              }
-            ]
-          }
-        ]
-      },
-      "mediaLinks": {
-        "file:130909a29c72b7400e1deaf0a32cdc75": 1,
-        "file:6299053bc42946a7bf1ca9a23ee1238b": 2,
-        "file:5eea195d1ae7712bfbed88df6a2dd105": 3,
-        "file:70733c859641f08045c6ba1f202a0a21": 4,
-        "file:30f814ae36f029462e3efd7aa2f7040e": 5,
-        "file:ad68ae11783e11de10497ed67e53ca10": 6,
-        "file:f1f61673915d3f17e6a9372e6f1fa3a2": 7,
-        "file:18c50b068195dd2c0064f287268b34fd": 8
-      }
-    },
-    {
       "id": "b1bfd682690000024a4dd04bf4577f41",
       "slug": "8bites",
       "title": "8bites",
@@ -1767,6 +1162,293 @@
       }
     },
     {
+      "id": "83d563ab7b12755d24b7d065e9f4c008",
+      "slug": "velox",
+      "title": "Velox",
+      "year": "2026, 1 month",
+      "categories": [
+        "Web design and development"
+      ],
+      "cover": {
+        "name": "velox-web-interactions.mp4",
+        "type": "video/mp4",
+        "url": "/media/dv/velox-web-interactions.mp4",
+        "id": "ac210a7981a0e7a7629430701aaa864e",
+        "size": 4340591
+      },
+      "files": [
+        {
+          "name": "velox.jpg",
+          "type": "image/jpeg",
+          "url": "/media/dv/velox.jpg",
+          "id": "2800ccd7caa88cb4c24ed4b8d6fd0f5c",
+          "size": 724935,
+          "alt": {
+            "en": "Velox homepage on a laptop",
+            "sk": "Úvodná stránka Velox na notebooku"
+          }
+        },
+        {
+          "name": "velox-web-duo-live.jpg",
+          "type": "image/jpeg",
+          "url": "/media/dv/velox-web-duo-live.jpg",
+          "id": "0304dc6bd5fa58f7b7b73471654cfa33",
+          "size": 692570,
+          "alt": {
+            "en": "The Velox homepage and open mobile menu",
+            "sk": "Úvodná stránka a otvorené menu na mobile"
+          }
+        },
+        {
+          "name": "velox-web-interactions.mp4",
+          "type": "video/mp4",
+          "url": "/media/dv/velox-web-interactions.mp4",
+          "id": "ac210a7981a0e7a7629430701aaa864e",
+          "size": 4340591,
+          "alt": {
+            "en": "The animated Velox homepage, service menu and single-entry bookkeeping page",
+            "sk": "Animované pozadie webu Velox, ponuka služieb a stránka jednoduchého účtovníctva"
+          }
+        },
+        {
+          "name": "velox-web-services-live.jpg",
+          "type": "image/jpeg",
+          "url": "/media/dv/velox-web-services-live.jpg",
+          "id": "a04e1be41c92d7a4d6a220a3f9ac89d8",
+          "size": 408663,
+          "alt": {
+            "en": "Accounting services on a desktop display",
+            "sk": "Stránka účtovných služieb na monitore"
+          }
+        },
+        {
+          "name": "velox-video.mp4",
+          "type": "video/mp4",
+          "url": "/media/dv/velox-video.mp4",
+          "id": "f2ca577632d583781e74b9d44422731f",
+          "size": 7220060,
+          "alt": {
+            "en": "Scrolling through the Velox website",
+            "sk": "Prehliadka webu Velox"
+          }
+        }
+      ],
+      "description": "For the Velox redesign, I started with the question a business owner brings to an accounting firm. Which service do I need, what does it include and how much will it cost? I grouped related services in an expandable menu and gave each its own page. Visitors can compare three plans and find out how to switch accountants before getting in touch.",
+      "descriptions": {
+        "en": [
+          {
+            "type": "client",
+            "children": [
+              {
+                "text": "Client: Velox"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "children": [
+              {
+                "text": "For the Velox redesign, I started with the question a business owner brings to an accounting firm. Which service do I need, what does it include and how much will it cost? I grouped related services in an expandable menu and gave each its own page. Visitors can compare three plans and find out how to switch accountants before getting in touch."
+              }
+            ]
+          },
+          {
+            "type": "website",
+            "children": [
+              {
+                "text": "veloxsro.sk",
+                "href": "https://veloxsro.sk/en/"
+              }
+            ]
+          }
+        ],
+        "sk": [
+          {
+            "type": "client",
+            "children": [
+              {
+                "text": "Klient: Velox"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "children": [
+              {
+                "text": "Pri redizajne webu Velox som začal tým, čo podnikateľ potrebuje vedieť pri výbere účtovníka. Ktorá služba sa ho týka, čo zahŕňa a koľko stojí? Príbuzné služby som zoskupil do rozbaľovacieho menu. Každá má vlastnú stránku. Pred prvým kontaktom si návštevník môže porovnať tri balíky a zistiť, ako prebieha zmena účtovníka."
+              }
+            ]
+          },
+          {
+            "type": "website",
+            "children": [
+              {
+                "text": "veloxsro.sk",
+                "href": "https://veloxsro.sk/en/"
+              }
+            ]
+          }
+        ]
+      },
+      "mediaLinks": {
+        "file:2800ccd7caa88cb4c24ed4b8d6fd0f5c": 1,
+        "file:0304dc6bd5fa58f7b7b73471654cfa33": 3,
+        "file:ac210a7981a0e7a7629430701aaa864e": 4,
+        "file:a04e1be41c92d7a4d6a220a3f9ac89d8": 5,
+        "file:f2ca577632d583781e74b9d44422731f": 2
+      }
+    },
+    {
+      "id": "740e0033fcf088f73e184de2df63d743",
+      "slug": "norriv",
+      "title": "Norriv",
+      "year": "2024, 2 months",
+      "categories": [
+        "Web design",
+        "Creative direction"
+      ],
+      "cover": {
+        "name": "norriv-web-tour.mp4",
+        "type": "video/mp4",
+        "url": "/media/dv/norriv-web-tour.mp4",
+        "id": "57450e6aff8b65285b2ba3da9fee7cd8",
+        "size": 10093011
+      },
+      "files": [
+        {
+          "name": "norriv-1.png",
+          "type": "image/png",
+          "url": "/media/dv/norriv-1.png",
+          "id": "8d2dd54d16d330695154454fb409344b",
+          "size": 1550656,
+          "alt": {
+            "en": "Norriv website design",
+            "sk": "Dizajn webu Norriv"
+          }
+        },
+        {
+          "name": "norriv-web-tour.mp4",
+          "type": "video/mp4",
+          "url": "/media/dv/norriv-web-tour.mp4",
+          "id": "57450e6aff8b65285b2ba3da9fee7cd8",
+          "size": 10093011,
+          "alt": {
+            "en": "Norriv’s animated homepage, product carousel, Hologram Box, line icons and full-screen menu",
+            "sk": "Animovaná úvodná stránka Norriv, karusel produktov, Hologram Box, líniové ikony a menu na celú obrazovku"
+          }
+        },
+        {
+          "name": "norriv-web-phones.jpg",
+          "type": "image/jpeg",
+          "url": "/media/dv/norriv-web-phones.jpg",
+          "id": "4bdbabdf53aff6f75359c5822ef90e76",
+          "size": 423841,
+          "alt": {
+            "en": "Homepage and Hologram Box S on mobile",
+            "sk": "Úvodná stránka a Hologram Box S na mobile"
+          }
+        },
+        {
+          "name": "norriv-web-display.jpg",
+          "type": "image/jpeg",
+          "url": "/media/dv/norriv-web-display.jpg",
+          "id": "be006cbca1fa18fa95d645d8f56086b1",
+          "size": 310797,
+          "alt": {
+            "en": "Hologram Box product page on a desktop monitor",
+            "sk": "Detail Hologram Boxu na monitore"
+          }
+        },
+        {
+          "name": "norriv-4.png",
+          "type": "image/png",
+          "url": "/media/dv/norriv-4.png",
+          "id": "0021ae53abc08f0da98f7b2ee331fbe8",
+          "size": 133345,
+          "alt": {
+            "en": "Norriv web layouts",
+            "sk": "Rozloženie stránok webu Norriv"
+          }
+        },
+        {
+          "name": "norriv-web-trio.jpg",
+          "type": "image/jpeg",
+          "url": "/media/dv/norriv-web-trio.jpg",
+          "id": "3772d1b263182ec289c69214ed4a6f68",
+          "size": 431784,
+          "alt": {
+            "en": "Products, Box S and case studies on mobile",
+            "sk": "Produkty, Box S a prípadové štúdie na mobile"
+          }
+        }
+      ],
+      "description": "I designed the Norriv website and set its visual direction. I wanted the holograms to feel like they were lit from within, so I framed them with deep blues and violet gradients. The same electric blue picks out the active product in the carousel, traces details around the Hologram Box and ties the line icons together.",
+      "descriptions": {
+        "en": [
+          {
+            "type": "client",
+            "children": [
+              {
+                "text": "Client: Norriv"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "children": [
+              {
+                "text": "I designed the Norriv website and set its visual direction. I wanted the holograms to feel like they were lit from within, so I framed them with deep blues and violet gradients. The same electric blue picks out the active product in the carousel, traces details around the Hologram Box and ties the line icons together."
+              }
+            ]
+          },
+          {
+            "type": "website",
+            "children": [
+              {
+                "text": "www.norriv.com",
+                "href": "https://www.norriv.com/"
+              }
+            ]
+          }
+        ],
+        "sk": [
+          {
+            "type": "client",
+            "children": [
+              {
+                "text": "Klient: Norriv"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "children": [
+              {
+                "text": "Pre Norriv som navrhol web a určil jeho vizuálne smerovanie. Chcel som, aby hologramy pôsobili, akoby svietili zvnútra. Preto som ich zasadil do tmavomodrého pozadia s prechodmi do fialovej. Výraznou modrou som zvýraznil vybraný produkt v karuseli a rovnaký odtieň som použil pri grafike okolo Hologram Boxu aj v ikonách."
+              }
+            ]
+          },
+          {
+            "type": "website",
+            "children": [
+              {
+                "text": "www.norriv.com",
+                "href": "https://www.norriv.com/"
+              }
+            ]
+          }
+        ]
+      },
+      "mediaLinks": {
+        "file:8d2dd54d16d330695154454fb409344b": 1,
+        "file:4bdbabdf53aff6f75359c5822ef90e76": 5,
+        "file:be006cbca1fa18fa95d645d8f56086b1": 6,
+        "file:57450e6aff8b65285b2ba3da9fee7cd8": 3,
+        "file:0021ae53abc08f0da98f7b2ee331fbe8": 4,
+        "file:3772d1b263182ec289c69214ed4a6f68": 8
+      }
+    },
+    {
       "id": "eeb5748d541bf3918ae412300561d193",
       "slug": "stable-labs",
       "title": "StableLabs",
@@ -2165,6 +1847,324 @@
         "file:8eeb4770b5c694a84d6f1c45199da727": 13,
         "file:67515ff0bcb2a74b4ba05dbc00b69f8f": 14,
         "file:a717d457137ce0faed57bccf0b592117": 15
+      }
+    },
+    {
+      "id": "2a8498c19613ed9697bc5a5853abb7d2",
+      "slug": "villa-poton",
+      "title": "Villa Potôň",
+      "year": "2024, 2 months",
+      "categories": [
+        "Web design and development"
+      ],
+      "cover": {
+        "name": "villa-poton-2.mp4",
+        "type": "video/mp4",
+        "url": "/media/dv/villa-poton-2.mp4",
+        "id": "ad1e0dec6e071926b813fd83ad13b177",
+        "size": 21498808
+      },
+      "files": [
+        {
+          "name": "villa-poton-2.mp4",
+          "type": "video/mp4",
+          "url": "/media/dv/villa-poton-2.mp4",
+          "id": "ad1e0dec6e071926b813fd83ad13b177",
+          "size": 21498808,
+          "alt": {
+            "en": "A tour of the Villa Potôň website",
+            "sk": "Prehliadka webu Villa Potôň"
+          }
+        },
+        {
+          "name": "villa-poton-web-hero.jpg",
+          "type": "image/jpeg",
+          "url": "/media/dv/villa-poton-web-hero.jpg",
+          "id": "877c2e8ec73709ecbcaf8f90c4247bd5",
+          "size": 427687,
+          "alt": {
+            "en": "Villa Potôň homepage on a laptop",
+            "sk": "Úvodná stránka Villa Potôň na notebooku"
+          }
+        },
+        {
+          "name": "villa-poton-web-phones.jpg",
+          "type": "image/jpeg",
+          "url": "/media/dv/villa-poton-web-phones.jpg",
+          "id": "cf13e73736569e4e15b56f26a3e53ff8",
+          "size": 538734,
+          "alt": {
+            "en": "The welcome message and guesthouse photos on mobile",
+            "sk": "Privítanie a fotografie penziónu na mobile"
+          }
+        },
+        {
+          "name": "villa-poton-web-restaurant.jpg",
+          "type": "image/jpeg",
+          "url": "/media/dv/villa-poton-web-restaurant.jpg",
+          "id": "1034f87033083ec7ba14bf807f5f1744",
+          "size": 467614,
+          "alt": {
+            "en": "The Villa Potôň restaurant page on a tablet",
+            "sk": "Stránka reštaurácie Villa Potôň na tablete"
+          }
+        },
+        {
+          "name": "villa-poton-web-services.jpg",
+          "type": "image/jpeg",
+          "url": "/media/dv/villa-poton-web-services.jpg",
+          "id": "cbd9e33bb8c8eb952bac04823c77d143",
+          "size": 396955,
+          "alt": {
+            "en": "Three mobile screens showing rooms, breakfast and activities on Žitný ostrov",
+            "sk": "Tri mobilné obrazovky s ponukou ubytovania, raňajok a aktivít na Žitnom ostrove"
+          }
+        },
+        {
+          "name": "villa-poton-web-pizza.jpg",
+          "type": "image/jpeg",
+          "url": "/media/dv/villa-poton-web-pizza.jpg",
+          "id": "aeb6b2d85c5ba2d9acfe62361b92ebbb",
+          "size": 465522,
+          "alt": {
+            "en": "Tablet view of the Neapolitan pizza and table booking section",
+            "sk": "Ponuka neapolskej pizze a rezervácia stola na tablete"
+          }
+        },
+        {
+          "name": "villa-poton-web-stay.jpg",
+          "type": "image/jpeg",
+          "url": "/media/dv/villa-poton-web-stay.jpg",
+          "id": "95d92b74b5420578e8f9ac3bd8f8e4be",
+          "size": 615193,
+          "alt": {
+            "en": "Room booking on the Villa Potôň mobile website",
+            "sk": "Rezervácia izby na mobilnom webe Villa Potôň"
+          }
+        }
+      ],
+      "description": "A weekend on Žitný ostrov or just a table for dinner? I designed and built the Villa Potôň website so guests can plan either visit. The rooms, breakfast and nearby activities sit together, while the restaurant has its own page with a direct route to book a table. The photos give guests a first look at the places where they’ll sleep and eat.",
+      "descriptions": {
+        "en": [
+          {
+            "type": "client",
+            "children": [
+              {
+                "text": "Client: Villa Potôň"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "children": [
+              {
+                "text": "A weekend on Žitný ostrov or just a table for dinner? I designed and built the Villa Potôň website so guests can plan either visit. The rooms, breakfast and nearby activities sit together, while the restaurant has its own page with a direct route to book a table. The photos give guests a first look at the places where they’ll sleep and eat."
+              }
+            ]
+          },
+          {
+            "type": "website",
+            "children": [
+              {
+                "text": "villapoton.com",
+                "href": "https://villapoton.com/"
+              }
+            ]
+          }
+        ],
+        "sk": [
+          {
+            "type": "client",
+            "children": [
+              {
+                "text": "Klient: Villa Potôň"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "children": [
+              {
+                "text": "Víkend na Žitnom ostrove alebo len stôl na večeru? Pre Villa Potôň som navrhol a naprogramoval web, na ktorom si hostia naplánujú oboje. K izbám som priradil raňajky a tipy na výlety po okolí. Reštaurácia má vlastnú stránku, z ktorej sa dá rovno rezervovať stôl. Na mobile som nechal veľa priestoru fotografiám izieb aj jedál."
+              }
+            ]
+          },
+          {
+            "type": "website",
+            "children": [
+              {
+                "text": "villapoton.com",
+                "href": "https://villapoton.com/"
+              }
+            ]
+          }
+        ]
+      },
+      "mediaLinks": {
+        "file:ad1e0dec6e071926b813fd83ad13b177": 1,
+        "file:877c2e8ec73709ecbcaf8f90c4247bd5": 2,
+        "file:cf13e73736569e4e15b56f26a3e53ff8": 3,
+        "file:1034f87033083ec7ba14bf807f5f1744": 4,
+        "file:cbd9e33bb8c8eb952bac04823c77d143": 5,
+        "file:aeb6b2d85c5ba2d9acfe62361b92ebbb": 6,
+        "file:95d92b74b5420578e8f9ac3bd8f8e4be": 7
+      }
+    },
+    {
+      "id": "29cb2448018800ab65a9de297548b6e0",
+      "slug": "alfred",
+      "title": "Alfred",
+      "year": "2026, ongoing",
+      "categories": [
+        "Product design",
+        "UX/UI design",
+        "Web development"
+      ],
+      "cover": {
+        "name": "alfred-iphone-screen-mockup-v3.png",
+        "type": "image/png",
+        "url": "/media/dv/alfred-iphone-screen-mockup-v3.png",
+        "id": "74d74f90220961033706c84d961689a9",
+        "size": 898881
+      },
+      "files": [
+        {
+          "name": "alfred-iphone-screen-mockup-with-copy-v4.png",
+          "type": "image/png",
+          "url": "/media/dv/alfred-iphone-screen-mockup-with-copy-v4.png",
+          "id": "130909a29c72b7400e1deaf0a32cdc75",
+          "size": 2125930,
+          "alt": {
+            "en": "Alfred and its mobile dashboard",
+            "sk": "Alfred a jeho hlavná obrazovka na mobile"
+          }
+        },
+        {
+          "name": "alfred-app-icon-mockup-v3.png",
+          "type": "image/png",
+          "url": "/media/dv/alfred-app-icon-mockup-v3.png",
+          "id": "6299053bc42946a7bf1ca9a23ee1238b",
+          "size": 813753,
+          "alt": {
+            "en": "The Alfred icon on a phone’s home screen",
+            "sk": "Ikona aplikácie Alfred na ploche telefónu"
+          }
+        },
+        {
+          "name": "alfred-product-income.mp4",
+          "type": "video/mp4",
+          "url": "/media/dv/alfred-product-income.mp4",
+          "id": "30f814ae36f029462e3efd7aa2f7040e",
+          "size": 1212744,
+          "alt": {
+            "en": "Annual total and monthly income chart with sample figures",
+            "sk": "Ročný súčet a mesačný graf príjmov s ukážkovými údajmi"
+          }
+        },
+        {
+          "name": "alfred-editorial-screen-grid-v3.png",
+          "type": "image/png",
+          "url": "/media/dv/alfred-editorial-screen-grid-v3.png",
+          "id": "5eea195d1ae7712bfbed88df6a2dd105",
+          "size": 985471,
+          "alt": {
+            "en": "Overview of projects, hours and estimates in Alfred",
+            "sk": "Prehľad projektov, hodín a odhadov v aplikácii Alfred"
+          }
+        },
+        {
+          "name": "alfred-product-project.jpg",
+          "type": "image/jpeg",
+          "url": "/media/dv/alfred-product-project.jpg",
+          "id": "ad68ae11783e11de10497ed67e53ca10",
+          "size": 420926,
+          "alt": {
+            "en": "Partial payment on an example project for North Studio",
+            "sk": "Čiastočná úhrada na ukážkovom projekte North Studio"
+          }
+        },
+        {
+          "name": "alfred-three-iphone-mockup-v3.png",
+          "type": "image/png",
+          "url": "/media/dv/alfred-three-iphone-mockup-v3.png",
+          "id": "70733c859641f08045c6ba1f202a0a21",
+          "size": 1064445,
+          "alt": {
+            "en": "Three mobile views of income, time tracking and project payments",
+            "sk": "Príjmy, odpracované hodiny a platby na troch obrazovkách"
+          }
+        },
+        {
+          "name": "alfred-product-trend.mp4",
+          "type": "video/mp4",
+          "url": "/media/dv/alfred-product-trend.mp4",
+          "id": "f1f61673915d3f17e6a9372e6f1fa3a2",
+          "size": 769916,
+          "alt": {
+            "en": "A twelve-month trend in an illustrative home value estimate",
+            "sk": "Vývoj ukážkového odhadu hodnoty nehnuteľnosti za dvanásť mesiacov"
+          }
+        },
+        {
+          "name": "alfred-product-privacy.jpg",
+          "type": "image/jpeg",
+          "url": "/media/dv/alfred-product-privacy.jpg",
+          "id": "18c50b068195dd2c0064f287268b34fd",
+          "size": 307137,
+          "alt": {
+            "en": "Alfred’s second lock on the device",
+            "sk": "Druhé uzamknutie aplikácie Alfred na zariadení"
+          }
+        }
+      ],
+      "description": "I built Alfred to answer a question I kept piecing together from notes and invoices. How much of a project has actually been paid? I can log hours and partial payments on my phone, compare years, forecast income and follow an updated property estimate. I made the app installable, restricted access to myself and added a second lock on the device. All figures shown here are examples.",
+      "descriptions": {
+        "en": [
+          {
+            "type": "client",
+            "children": [
+              {
+                "text": "Client: Personal project"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "children": [
+              {
+                "text": "I built Alfred to answer a question I kept piecing together from notes and invoices. How much of a project has actually been paid? I can log hours and partial payments on my phone, compare years, forecast income and follow an updated property estimate. I made the app installable, restricted access to myself and added a second lock on the device. All figures shown here are examples."
+              }
+            ]
+          }
+        ],
+        "sk": [
+          {
+            "type": "client",
+            "children": [
+              {
+                "text": "Klient: Osobný projekt"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "children": [
+              {
+                "text": "Koľko mi už z tejto zákazky zaplatili? Odpoveď som vždy skladal z poznámok a faktúr, až som si navrhol a naprogramoval Alfreda. V mobile si zapisujem hodiny a čiastočné úhrady, porovnávam roky a sledujem odhad príjmov aj hodnoty nehnuteľnosti. Aplikáciu si môžem nainštalovať. Prístup mám len ja a na zariadení ju chráni ešte druhý zámok. Všetky údaje v ukážkach sú ilustračné."
+              }
+            ]
+          }
+        ]
+      },
+      "mediaLinks": {
+        "file:130909a29c72b7400e1deaf0a32cdc75": 1,
+        "file:6299053bc42946a7bf1ca9a23ee1238b": 2,
+        "file:5eea195d1ae7712bfbed88df6a2dd105": 3,
+        "file:70733c859641f08045c6ba1f202a0a21": 4,
+        "file:30f814ae36f029462e3efd7aa2f7040e": 5,
+        "file:ad68ae11783e11de10497ed67e53ca10": 6,
+        "file:f1f61673915d3f17e6a9372e6f1fa3a2": 7,
+        "file:18c50b068195dd2c0064f287268b34fd": 8
       }
     },
     {
