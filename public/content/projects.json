@@ -212,6 +212,166 @@
       }
     },
     {
+      "id": "934b6abf0b5109feb7f380fe47ecc5c4",
+      "slug": "hasta-fund",
+      "title": "Hasta Fund",
+      "year": "2026",
+      "categories": [
+        "Web design and development",
+        "Creative direction"
+      ],
+      "cover": {
+        "name": "hasta-motion.mp4",
+        "type": "video/mp4",
+        "url": "/media/dv/hasta-motion.mp4",
+        "id": "fc5e0e754637c3c23aac706bb775490b",
+        "size": 1485650
+      },
+      "files": [
+        {
+          "name": "hasta-motion.mp4",
+          "type": "video/mp4",
+          "url": "/media/dv/hasta-motion.mp4",
+          "id": "fc5e0e754637c3c23aac706bb775490b",
+          "size": 1485650,
+          "alt": {
+            "en": "The Hasta logo, moving Bauhaus shapes and the words “Built in Europe”",
+            "sk": "Logo Hasta, pohyblivé tvary v štýle Bauhausu a nápis „Built in Europe“"
+          }
+        },
+        {
+          "name": "hasta-desktop.jpg",
+          "type": "image/jpeg",
+          "url": "/media/dv/hasta-desktop.jpg",
+          "id": "3cbae1795126a9087a4629d14ee6a2ea",
+          "size": 585165,
+          "alt": {
+            "en": "Hasta Fund homepage on a desktop monitor between blue panelling and a red disc",
+            "sk": "Úvodná stránka Hasta Fund na monitore medzi modrým obkladom a červeným kruhom"
+          }
+        },
+        {
+          "name": "hasta-web-tour.mp4",
+          "type": "video/mp4",
+          "url": "/media/dv/hasta-web-tour.mp4",
+          "id": "7fff31c4205f3d4466f296206852631d",
+          "size": 13178509,
+          "alt": {
+            "en": "Hasta website tour from the animated loading counter through the investment criteria, process, Founders and Store pages",
+            "sk": "Prehliadka webu Hasta od animovaného počítadla cez kritériá a priebeh investovania až po stránky Founders a Store"
+          }
+        },
+        {
+          "name": "hasta-mobile.jpg",
+          "type": "image/jpeg",
+          "url": "/media/dv/hasta-mobile.jpg",
+          "id": "dd914c61262e159125a09bc76033cda1",
+          "size": 1222321,
+          "alt": {
+            "en": "Investment process, homepage and network section on three mobile screens",
+            "sk": "Investičný proces, úvodná stránka a sekcia o sieti partnerov na troch mobiloch"
+          }
+        },
+        {
+          "name": "hasta-studies.mp4",
+          "type": "video/mp4",
+          "url": "/media/dv/hasta-studies.mp4",
+          "id": "4fc208f71bbc254bd270d84ca78e8e11",
+          "size": 1102054,
+          "alt": {
+            "en": "Three poster motifs in motion with orbiting circles, turning triangles and nested squares",
+            "sk": "Tri motívy z plagátov v pohybe s obiehajúcimi kruhmi, otáčajúcimi sa trojuholníkmi a vnorenými štvorcami"
+          }
+        },
+        {
+          "name": "hasta-posters.jpg",
+          "type": "image/jpeg",
+          "url": "/media/dv/hasta-posters.jpg",
+          "id": "41960b33a69161ed3265bfcc0ba08e68",
+          "size": 617120,
+          "alt": {
+            "en": "Three Hasta poster concepts on a concrete wall, one for each investment theme",
+            "sk": "Tri návrhy plagátov Hasta na betónovej stene, každý pre jednu investičnú tému"
+          }
+        },
+        {
+          "name": "hasta-print.jpg",
+          "type": "image/jpeg",
+          "url": "/media/dv/hasta-print.jpg",
+          "id": "e4868f8e9d3b79cb9b0504e922e79188",
+          "size": 473510,
+          "alt": {
+            "en": "Print proof for the Built in Europe poster with colour swatches and crop marks",
+            "sk": "Nátlačok plagátu Built in Europe s farebnou škálou a orezovými značkami"
+          }
+        }
+      ],
+      "description": "I led the creative direction for Hasta Fund, a European investment syndicate, and designed and built its website. Drawing on the Bauhaus, I paired black-and-white workshop photography with oversized type and simple geometric forms.\n\nRed, blue and yellow appear as the opening counter rolls from 000 to 100. I carried those colours into a series of poster concepts, giving each investment theme its own shape and motion.",
+      "descriptions": {
+        "en": [
+          {
+            "type": "client",
+            "children": [
+              {
+                "text": "Client: Hasta Fund"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "children": [
+              {
+                "text": "I led the creative direction for Hasta Fund, a European investment syndicate, and designed and built its website. Drawing on the Bauhaus, I paired black-and-white workshop photography with oversized type and simple geometric forms."
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "children": [
+              {
+                "text": "Red, blue and yellow appear as the opening counter rolls from 000 to 100. I carried those colours into a series of poster concepts, giving each investment theme its own shape and motion."
+              }
+            ]
+          }
+        ],
+        "sk": [
+          {
+            "type": "client",
+            "children": [
+              {
+                "text": "Klient: Hasta Fund"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "children": [
+              {
+                "text": "Pre európsky investičný syndikát Hasta Fund som navrhol a naprogramoval web. Mal som na starosti aj kreatívne smerovanie značky. Inšpiroval som sa Bauhausom a čiernobiele zábery z dielní som spojil s výrazným písmom a jednoduchými geometrickými tvarmi."
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "children": [
+              {
+                "text": "Červená, modrá a žltá sa objavia už pri načítaní webu, keď počítadlo prebehne od 000 po 100. Tieto farby som preniesol aj na návrhy plagátov. Každej investičnej téme som dal vlastný tvar a rozhýbal ho."
+              }
+            ]
+          }
+        ]
+      },
+      "mediaLinks": {
+        "file:fc5e0e754637c3c23aac706bb775490b": 1,
+        "file:3cbae1795126a9087a4629d14ee6a2ea": 2,
+        "file:7fff31c4205f3d4466f296206852631d": 3,
+        "file:dd914c61262e159125a09bc76033cda1": 4,
+        "file:4fc208f71bbc254bd270d84ca78e8e11": 5,
+        "file:41960b33a69161ed3265bfcc0ba08e68": 6,
+        "file:e4868f8e9d3b79cb9b0504e922e79188": 7
+      }
+    },
+    {
       "id": "baba327d241746ee0829e7e88117d4d5",
       "slug": "jay",
       "title": "JAY - Booking System",
@@ -4400,6 +4560,98 @@
         {
           "width": 1800,
           "url": "/media/dv/fridhaim-web-tour.jpg"
+        }
+      ]
+    },
+    "/media/dv/hasta-motion.mp4": {
+      "width": 1800,
+      "height": 1260,
+      "images": [
+        {
+          "width": 1800,
+          "url": "/media/dv/hasta-motion.jpg"
+        }
+      ],
+      "video": {
+        "gallery": {
+          "url": "/assets/dv/hasta-motion-gallery.mp4",
+          "poster": "/assets/dv/hasta-motion-gallery.jpg"
+        }
+      }
+    },
+    "/media/dv/hasta-desktop.jpg": {
+      "width": 2240,
+      "height": 1568,
+      "images": [
+        {
+          "width": 1180,
+          "url": "/assets/dv/hasta-desktop-1180.jpg"
+        },
+        {
+          "width": 2240,
+          "url": "/media/dv/hasta-desktop.jpg"
+        }
+      ]
+    },
+    "/media/dv/hasta-web-tour.mp4": {
+      "width": 1800,
+      "height": 1200,
+      "images": [
+        {
+          "width": 1800,
+          "url": "/media/dv/hasta-web-tour.jpg"
+        }
+      ]
+    },
+    "/media/dv/hasta-mobile.jpg": {
+      "width": 2240,
+      "height": 1568,
+      "images": [
+        {
+          "width": 1180,
+          "url": "/assets/dv/hasta-mobile-1180.jpg"
+        },
+        {
+          "width": 2240,
+          "url": "/media/dv/hasta-mobile.jpg"
+        }
+      ]
+    },
+    "/media/dv/hasta-studies.mp4": {
+      "width": 1920,
+      "height": 640,
+      "images": [
+        {
+          "width": 1920,
+          "url": "/media/dv/hasta-studies.jpg"
+        }
+      ]
+    },
+    "/media/dv/hasta-posters.jpg": {
+      "width": 2304,
+      "height": 1330,
+      "images": [
+        {
+          "width": 1180,
+          "url": "/assets/dv/hasta-posters-1180.jpg"
+        },
+        {
+          "width": 2304,
+          "url": "/media/dv/hasta-posters.jpg"
+        }
+      ]
+    },
+    "/media/dv/hasta-print.jpg": {
+      "width": 2220,
+      "height": 1440,
+      "images": [
+        {
+          "width": 1180,
+          "url": "/assets/dv/hasta-print-1180.jpg"
+        },
+        {
+          "width": 2220,
+          "url": "/media/dv/hasta-print.jpg"
         }
       ]
     }
